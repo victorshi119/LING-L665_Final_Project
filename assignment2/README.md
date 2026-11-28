@@ -50,7 +50,7 @@ $VENV/bin/python scripts/to_turtle.py
 $VENV/bin/python scripts/graph_query.py
 ```
 
-Open `graphs/spacy_output.ttl` and `graphs/llm_output.ttl` in Turtle Graph Studio (`code/graphs/turtle-visualizer` in the course repo) and in Protégé. Both are free. `evaluation/screenshots/` has the studio and Protégé views from this run, and `evaluation/inspection_notes.md` records the counts, the SPARQL query, and the label-search subgraphs.
+Open `graphs/spacy_output.ttl` and `graphs/llm_output.ttl` in Turtle Graph Studio (`code/graphs/turtle-visualizer` in the course repo) and in Protégé. Both are free. `tools.md` explains the three tools, the license for each, and the screenshot steps. `evaluation/screenshots/` has the studio and Protégé views from this run, and `evaluation/inspection_notes.md` records the counts, the SPARQL query, and the label-search subgraphs.
 
 ## Assignment 1, for the same submission set
 
