@@ -1,6 +1,6 @@
 # Assignment 2 report
 
-Team: Victor Shi, Shintaro Sakai, and Zhanerke Asset, L665 (Fall 2026).
+Team: Victor Shi and Shintaro Sakai, L665 (Fall 2026).
 
 This builds a small knowledge graph from six papers in the Assignment 1 CP-dysarthria corpus. The schema, with examples, is `schema.md`. Provenance for the six documents is `sources_sample.csv`. The paper texts and the NER weights are not in git. Paths and the exact commands are in `README.md`.
 

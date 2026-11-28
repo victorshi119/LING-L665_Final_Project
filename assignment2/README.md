@@ -1,6 +1,6 @@
 # Assignment 2: corpus to knowledge graph
 
-Team: Victor Shi, Shintaro Sakai, and Zhanerke Asset, L665 (Fall 2026).
+Team: Victor Shi and Shintaro Sakai, L665 (Fall 2026).
 
 Instructions: [Assignment 2](https://github.com/dcavar/L665/blob/main/doc/Assignment%202%20-%20Corpus-to-Knowledge-Graph%20Assignment.md). The same file is on Quartz at `/N/project/ontology_learning/L665/L665/doc/Assignment 2 - Corpus-to-Knowledge-Graph Assignment.md`.
 
@@ -54,4 +54,4 @@ Open `graphs/spacy_output.ttl` and `graphs/llm_output.ttl` in Turtle Graph Studi
 
 ## Assignment 1, for the same submission set
 
-Canvas files for Assignment 1 are the three files in `/N/project/CoRSAL/L665_Assignment1_submit/`: `submission.zip`, `model-best.zip`, and `report.docx`. Upload those. Do not add the zip or the model to this repo. The report lists the same team.
+Canvas files for Assignment 1 are the three files in `/N/project/CoRSAL/L665_Assignment1_submit/`: `submission.zip`, `model-best.zip`, and `report.docx`. Upload those. Do not add the zip or the model to this repo.

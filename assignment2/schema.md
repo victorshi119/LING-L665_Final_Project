@@ -1,6 +1,6 @@
 # Domain schema
 
-Team: Victor Shi, Shintaro Sakai, and Zhanerke Asset, L665 (Fall 2026).
+Team: Victor Shi and Shintaro Sakai, L665 (Fall 2026).
 
 The entity types are the six labels from Assignment 1. A triple is a typed subject, one predicate from the list below, and a typed object. The subject and object are mentions in one source document. The predicate is a relation we defined, not a string copied out of the sentence.
 

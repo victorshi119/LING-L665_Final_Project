@@ -1,6 +1,6 @@
 # Evaluation
 
-Team: Victor Shi, Shintaro Sakai, and Zhanerke Asset. Both extractors ran on the same six documents. A reviewer judged 16 triples, 8 from each system, against the quoted sentence and the source text. The sheet is `reviewed_sample.csv`.
+Team: Victor Shi and Shintaro Sakai. Both extractors ran on the same six documents. A reviewer judged 16 triples, 8 from each system, against the quoted sentence and the source text. The sheet is `reviewed_sample.csv`.
 
 ## What counts as correct
 
