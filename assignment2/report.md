@@ -18,7 +18,7 @@ Negated or modal statements are `rdf:Statement` nodes with `ex:polarity` and `ex
 - `graphs/spacy_search_subgraph.ttl` and `graphs/llm_search_subgraph.ttl`, from a case-insensitive label search for dysarthria
 - `evaluation/inspection_notes.md` has the triple counts and the `has_feature` SPARQL query
 
-Open the Turtle files in Turtle Graph Studio and Protégé to see the same graphs. The notes are the inspection record from this run. A Turtle file that Protégé can open is not, by itself, an OWL ontology.
+Both Turtle files were opened in Turtle Graph Studio and Protégé. Screenshots are in `evaluation/screenshots/`, and the notes are the written inspection record from this run. A Turtle file that Protégé can open is not, by itself, an OWL ontology.
 
 ## Evaluation
 

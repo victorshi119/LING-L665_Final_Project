@@ -68,4 +68,9 @@ SPARQL `has_feature` statements:
 
 Label search for 'dysarthria' wrote 378 triples to `llm_search_subgraph.ttl`.
 
-Open `graphs/spacy_output.ttl` and `graphs/llm_output.ttl` in Turtle Graph Studio and Protégé. The files parse as RDF. A Turtle file is not by itself an OWL ontology.
+Both Turtle files were opened in Turtle Graph Studio and in Protégé 5.6.9. Literals are turned off in the studio shots so the entity graph is visible, and `dysarthria` is selected. Protégé is on the Active ontology tab. The files parse as RDF. A Turtle file is not by itself an OWL ontology.
+
+- `evaluation/screenshots/turtle_studio_spacy_output.png` — 418 triples, 87 entities, 213 relations
+- `evaluation/screenshots/turtle_studio_llm_output.png` — 2,407 triples, 383 entities, 1,276 relations
+- `evaluation/screenshots/protege_spacy_output.png` — 331 axioms, 68 individuals
+- `evaluation/screenshots/protege_llm_output.png` — 1,849 axioms, 364 individuals
