@@ -1,8 +1,17 @@
-Hi guys, for the 665 assignment 2, I think I did most of the assignment. It is pushed in https://github.com/victorshi119/LING-L665_Final_Project, in the `assignment2` folder. The model and the paper texts are not in the repo. You can get those on BigRed200 in `/N/project/CoRSAL/L665_Assignment2_work/`. `README.md` in that folder says how to rerun it.
+Hey Shintaro, quick update on 665.
 
-For the eval, this was discussed in class and basically Damir says we don't expect to have any benchmark test sets that we can use to run (essentially we don't have gold labeled data to justify whether a model is doing better or not, and instead we are using another AI pathway to evaluate whether our model does better than let's say another preexisting models, unless we see a human-made exam about Dysarthria that we get to scrape from some university SLP program) I have these two ideas: 1) make a small dysarthria Q&A set and give the exact same questions to a text-based model and to the graph-based model, so the comparison is fair. To keep the set from just repeating our own graph, the questions should come from papers or notes that were not in the six documents we extracted, and we should include some questions the graph cannot answer from its triples. The two of us can each mark a sample of the answers afterward.
-2) If we can find real speech-pathology quizzes or midterms on dysarthria, with an answer key, that is even better than questions we write ourselves. Quizlet is worth a look, but only if the answers are actually there. A deck of terms with no key does not help.
+Assignment 2 is still in https://github.com/victorshi119/LING-L665_Final_Project under `assignment2/`. The Canvas zip is `/N/project/CoRSAL/L665_Assignment2_submit/assignment2_submission.zip`. Model and paper texts stay on BigRed200 at `/N/project/CoRSAL/L665_Assignment2_work/`.
 
-For embedding the graph nodes, use Damir’s code in the course repo: `code/NER/graph_ner_model.py` and `code/NER/train_transformer_ner_graph_2.py` on Quartz under `/N/project/ontology_learning/L665/L665/`. That tunes graph embeddings from the spaCy vectors.
+We found public dysarthria quizzes with answer keys (Quizlet chapter 9, CETP practice items, one Praxis item) and drafted 17 questions in `evaluation/external_questions.csv`. The six papers are training only. The test questions are outside them.
 
-It seems like we still don't have permission for Prodigy?? I also don't know how we would use it so if anyone researches on this, that would be great! The course example is `code/NER/prodigy_active_learning/`. With a license we can pull up our NER spans, fix them by hand, and save the corrections back to a DocBin. The key comes from the license email and should not go in the GitHub repo. If nobody has the class key, we have to ask Damir.
+I ran the 14 items that already have a published key on three systems with the same REALLMS model `qwen3.8-27b`:
+
+- closed-book text (question only): 12/14
+- spaCy graph only: 5/14, abstained 8 times
+- LLM graph only: 2/14, abstained 10 times
+
+Abstained means the system said `NOT_IN_GRAPH` instead of guessing. That is what we want when the graph does not contain the textbook fact. Details are in `evaluation/qa_results.md` and `evaluation/qa_plan.md`.
+
+Explosion wrote back about Prodigy. They did not send a key. They said to use Ellf instead, which includes Prodigy: https://ellf.ai/prodigy. One free account is solo. We have not set that up yet. Notes are in `prodigy_license.md`.
+
+Still open if you want to pick one up: score the three Manipal exam prompts by hand, try an open-book text baseline that retrieves from the six papers only, or look at Damir’s graph-embedding NER code. Say if you want to split any of that.

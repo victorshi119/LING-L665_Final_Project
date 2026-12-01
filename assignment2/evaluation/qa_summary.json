@@ -1,0 +1,30 @@
+{
+  "model": "qwen3.8-27b",
+  "systems": [
+    {
+      "system": "text_closed",
+      "n": 14,
+      "exam_correct": 12,
+      "exam_accuracy": 0.857,
+      "abstained": 0,
+      "graph_abstain_when_wrong": ""
+    },
+    {
+      "system": "graph_spacy",
+      "n": 14,
+      "exam_correct": 5,
+      "exam_accuracy": 0.357,
+      "abstained": 8,
+      "graph_abstain_when_wrong": 8
+    },
+    {
+      "system": "graph_llm",
+      "n": 14,
+      "exam_correct": 2,
+      "exam_accuracy": 0.143,
+      "abstained": 10,
+      "graph_abstain_when_wrong": 10
+    }
+  ],
+  "n_questions": 14
+}

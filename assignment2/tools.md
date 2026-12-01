@@ -65,5 +65,5 @@ Rerun the extractors from `README.md`. The model and the six papers are on BigRe
 
 - New Turtle output goes in `graphs/`. Open it in Turtle Graph Studio and Protégé the same way as above, and keep a screenshot with the notes.
 - NER correction, once we use it, goes through Ellf rather than a standalone Prodigy key. Do not commit an account token.
-- The external exam questions are drafted in `evaluation/external_questions.csv`. The comparison is in `evaluation/qa_plan.md`: a closed-book text model, the spaCy graph, and the LLM graph, scored separately. Those models have not been run.
-- Graph-node embeddings with Damir's `code/NER/graph_ner_model.py` and `code/NER/train_transformer_ner_graph_2.py` are still not run. That code trains NER vectors. It does not answer the exam questions.
+- The external exam questions are in `evaluation/external_questions.csv`. The first run is in `evaluation/qa_results.md`: closed-book text 12/14, spaCy graph 5/14, LLM graph 2/14. Rerun with `scripts/run_qa_eval.py`.
+- Still open: hand-score the three Manipal prompts, an open-book text baseline over the six papers, and Damir's graph-embedding NER code. That embedding code trains NER vectors. It does not answer the exam questions.
