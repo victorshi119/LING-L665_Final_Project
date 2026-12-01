@@ -9,7 +9,7 @@ These are three different things, plus the Turtle file format. Turtle and Proté
 | Turtle (`.ttl`) | A text file of RDF triples | None. The files are already in `graphs/`. |
 | Turtle Graph Studio | The course web page that draws a `.ttl` file | None. It runs on your own computer. |
 | Protégé | Stanford's free desktop app for RDF and OWL | None. Download it and open the file. |
-| Prodigy | Explosion's paid app for correcting NER spans by hand | A license key. See `prodigy_license.md`. |
+| Prodigy | Explosion's app for correcting NER spans by hand | No key was sent. They pointed us to a free Ellf account, which includes Prodigy. See `prodigy_license.md`. |
 
 The screenshots from this run are in `evaluation/screenshots/`. The Canvas zip is `/N/project/CoRSAL/L665_Assignment2_submit/assignment2_submission.zip`.
 
@@ -57,12 +57,13 @@ Screenshot each window. That is what `protege_spacy_output.png` and `protege_llm
 
 Prodigy is for a later NER step: load our spans, correct them by hand, and write the corrections back to a DocBin. The course example is `code/NER/prodigy_active_learning/` in the L665 course repo. It is not part of the Assignment 2 submission.
 
-There is no key on this account. A graduate student can ask Explosion for a free interim research license. The page that says to email them is https://prodigy.ai/industries/research-education. The steps, the install command, and the rule that the key stays out of GitHub are in `prodigy_license.md`. Ask Damir as well, in case the course already has a class key.
+Explosion did not send a license key. They recommended Ellf, which includes Prodigy. A single account is free, and the annotation cluster can run on BigRed200. The reply, the Solo-plan limit, and the install command to use only if a key arrives later are in `prodigy_license.md`. Start at https://ellf.ai/prodigy.
 
 ## Continuing the project
 
 Rerun the extractors from `README.md`. The model and the six papers are on BigRed200 at `/N/project/CoRSAL/L665_Assignment2_work/`, not in this repo.
 
 - New Turtle output goes in `graphs/`. Open it in Turtle Graph Studio and Protégé the same way as above, and keep a screenshot with the notes.
-- Prodigy, once there is a key, is how we correct the Assignment 1 NER spans. Do not commit the key.
-- Still not done, and not required for the Assignment 2 zip: a dysarthria question set from outside the six papers, a speech-pathology quiz with an answer key, and graph-node embeddings with Damir's `code/NER/graph_ner_model.py` and `code/NER/train_transformer_ner_graph_2.py`.
+- NER correction, once we use it, goes through Ellf rather than a standalone Prodigy key. Do not commit an account token.
+- The external exam questions are drafted in `evaluation/external_questions.csv`. The comparison is in `evaluation/qa_plan.md`: a closed-book text model, the spaCy graph, and the LLM graph, scored separately. Those models have not been run.
+- Graph-node embeddings with Damir's `code/NER/graph_ner_model.py` and `code/NER/train_transformer_ner_graph_2.py` are still not run. That code trains NER vectors. It does not answer the exam questions.
