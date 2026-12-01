@@ -110,6 +110,14 @@ The knowledge-graph code and the teammate replication notes are in
 See `assignment2/README.md` for the Quartz paths, the six-document sample,
 and the REALLMS client (`qwen3.8-27b`).
 
+## Final project
+
+After Assignment 2, the evaluation and presentation track is
+`assignment2/final_project.md`: external dysarthria exams with answer keys,
+closed-book text versus each knowledge graph, and the next training options
+(open-book text RAG, graph-aware NER, Ellf/Prodigy). First exam run:
+`assignment2/evaluation/qa_results.md`.
+
 ## Licensing
 
 The code in this repo is MIT-licensed (see `LICENSE`). The corpus is not part of

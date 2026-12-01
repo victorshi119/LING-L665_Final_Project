@@ -2,7 +2,9 @@
 
 Team: Victor Shi and Shintaro Sakai, L665 (Fall 2026).
 
-The six papers are the training corpus. They are not the test. The questions in `external_questions.csv` come from public Quizlet cards, CETP practice items, one Praxis practice item, and a published university exam. None of those sources is one of the six extracted papers.
+This is final-project work, not Assignment 2. Assignment 2 built the graphs. This file is how we compare a text-based model and the graph-based models for the final presentation. See `final_project.md`.
+
+The six papers are the graph-construction corpus. They are not the test. The questions in `external_questions.csv` come from public Quizlet cards, CETP practice items, one Praxis practice item, and a published university exam. None of those sources is one of the six extracted papers.
 
 ## What closed-book means
 
