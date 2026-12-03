@@ -52,7 +52,7 @@ $VENV/bin/python scripts/graph_query.py
 
 Open `graphs/spacy_output.ttl` and `graphs/llm_output.ttl` in Turtle Graph Studio (`code/graphs/turtle-visualizer` in the course repo) and in Protégé. Both are free. `tools.md` explains the three tools, the license for each, and the screenshot steps. `evaluation/screenshots/` has the studio and Protégé views from this run, and `evaluation/inspection_notes.md` records the counts, the SPARQL query, and the label-search subgraphs.
 
-Final project continuation, after Assignment 2: `final_project.md`. External exam comparison for the presentation is `evaluation/qa_plan.md`, questions in `evaluation/external_questions.csv`, runner `scripts/run_qa_eval.py`, first results in `evaluation/qa_results.md`. Closed-book text (`text_closed`) is the text-based baseline. The two graphs are scored separately. `prodigy_license.md` records Explosion's reply: use Ellf, which includes Prodigy, rather than a separate key.
+Final project continuation, after Assignment 2: `final_project.md`. Corpus expansion plan: `expand_corpus_plan.md`. Step-by-step expansion + N=6 vs N=378 QA procedure: `evaluation/expand_and_qa_procedure.md`. External exam plan: `evaluation/qa_plan.md`, questions in `evaluation/external_questions.csv`, runner `scripts/run_qa_eval.py --mode compare`. First six-paper results: `evaluation/qa_results.md`. Compare results: `evaluation/qa_compare_n6_n378.md`. `prodigy_license.md` records Explosion's reply: use Ellf, which includes Prodigy, rather than a separate key.
 
 ## Assignment 1, for the same submission set
 

@@ -1,18 +1,57 @@
-Hey Shintaro, this is for the final project and the presentation, not Assignment 2. A2 is done. The zip is still `/N/project/CoRSAL/L665_Assignment2_submit/assignment2_submission.zip`, and the code is in https://github.com/victorshi119/LING-L665_Final_Project under `assignment2/`.
+Hey Shintaro — final-project update (not Assignment 2). A2 is still done; zip unchanged at `/N/project/CoRSAL/L665_Assignment2_submit/assignment2_submission.zip`. Code: https://github.com/victorshi119/LING-L665_Final_Project under `assignment2/`.
 
-For the final project we started the evaluation track Damir talked about: human-made dysarthria quizzes with answer keys, outside the six papers. The draft is `evaluation/external_questions.csv`. Sources are Quizlet chapter 9, CETP practice items, one Praxis item, plus three Manipal prompts with no key yet.
+## What we did
 
-I ran the 14 keyed questions on three systems with the same REALLMS model `qwen3.8-27b`:
-- closed-book text (text-based, question only, not fine-tuned on our stuff): 12/14
-- spaCy graph only: 5/14, abstained 8 times
-- LLM graph only: 2/14, abstained 10 times
+We expanded the knowledge graphs from the **6 A2 papers** to the **full 378-text corpus** (363 used for the graph; **15 held out** for later open-book text RAG). Then we scored the **same 14 exam questions** on both sizes.
 
-Abstained = answered `NOT_IN_GRAPH` instead of guessing. That is what we want when the graph does not have the textbook fact. Write-up is `final_project.md`, `evaluation/qa_plan.md`, and `evaluation/qa_results.md`.
+**Read this first:** `evaluation/expand_and_qa_procedure.md` (how to rerun) and `evaluation/qa_compare_n6_n378.md` (results).
 
-Next steps for the final / presentation, if you want to split:
-1. Open-book text baseline that retrieves from our papers only, same questions
-2. Hand-score the three Manipal prompts together
-3. Damir’s graph-embedding NER training code, if we want stronger spans
-4. Ellf for Prodigy: Explosion said use https://ellf.ai/prodigy instead of a separate key. Free account is solo. We have not set it up.
+## Headline scores (same exams, same model `qwen3.8-27b`)
 
-Model and papers remain at `/N/project/CoRSAL/L665_Assignment2_work/`.
+| System | Score |
+|---|---|
+| Closed-book text (question only) | **12/14** |
+| spaCy graph, 6 papers → full corpus | 5/14 → **4/14** |
+| LLM graph, 6 papers → full corpus | 2/14 → **7/14** |
+
+So: scaling helped the **LLM** graph a lot; it did **not** help the spaCy cue graph (more triples made retrieval noisier). Closed-book text still wins on these textbook items. Abstaining (`NOT_IN_GRAPH`) is still correct when the graph has no fact (e.g. swallowing questions).
+
+## Where things live on BigRed200
+
+| What | Path |
+|---|---|
+| Expanded texts (not in git) | `/N/project/CoRSAL/L665_Assignment2_work/texts_expand/` |
+| A2 six texts + NER model + venv | `/N/project/CoRSAL/L665_Assignment2_work/` |
+| Manifest (graph vs RAG holdout) | `sources_expand_n378.csv` |
+| Graphs in git | `graphs/*_n378.*` plus the old six-paper `graphs/*_triples.jsonl` |
+| REALLMS key | `~/.reallms_secrets` → `REALLMS_API_KEY` |
+
+## Docs map
+
+| File | What it is |
+|---|---|
+| `expand_corpus_plan.md` | Decisions (N=378, holdouts, Slurm) |
+| `evaluation/expand_and_qa_procedure.md` | Step-by-step to reproduce |
+| `evaluation/qa_compare_n6_n378.md` | N=6 vs N=378 table + takeaway |
+| `final_project.md` | Overall final-project status |
+| `evaluation/qa_plan.md` | How we define the exam systems |
+
+## Rerun (short)
+
+```bash
+cd /N/project/CoRSAL/L665_Victor_Shintaro/code/assignment2
+VENV=/N/project/CoRSAL/L665_Assignment2_work/venv
+# spaCy / LLM already finished; to resume LLM if needed:
+sbatch llm_extract_n378.slurm
+# QA compare again:
+set -a; source ~/.reallms_secrets; set +a
+$VENV/bin/python scripts/run_qa_eval.py --mode compare --out-prefix qa_compare_n6_n378
+```
+
+## Still open for us
+
+1. Open-book text baseline on the 15 `rag_holdout` papers  
+2. Hand-score the three Manipal prompts  
+3. Optional: Damir’s graph-embedding NER; Ellf/Prodigy setup  
+
+— Victor

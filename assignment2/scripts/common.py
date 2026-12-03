@@ -11,8 +11,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 WORK = Path("/N/project/CoRSAL/L665_Assignment2_work")
 TEXT_DIR = WORK / "texts"
+TEXT_DIR_EXPAND = WORK / "texts_expand"
 MODEL_DIR = WORK / "model-best"
 SOURCES = ROOT / "sources_sample.csv"
+SOURCES_EXPAND = ROOT / "sources_expand_n378.csv"
 
 PREDICATES = {
     "has_feature": ("DISORDER", "SPEECH_FEATURE"),
@@ -30,13 +32,16 @@ def slug(text: str) -> str:
     return cleaned or "entity"
 
 
-def load_sources(path: Path = SOURCES) -> list[dict[str, str]]:
+def load_sources(path: Path = SOURCES, split: str | None = None) -> list[dict[str, str]]:
     with path.open(newline="", encoding="utf-8") as handle:
-        return list(csv.DictReader(handle))
+        rows = list(csv.DictReader(handle))
+    if split is None:
+        return rows
+    return [row for row in rows if row.get("split", "graph") == split]
 
 
-def read_text(doc_id: str) -> str:
-    return (TEXT_DIR / f"{doc_id}.txt").read_text(encoding="utf-8")
+def read_text(doc_id: str, text_dir: Path = TEXT_DIR) -> str:
+    return (text_dir / f"{doc_id}.txt").read_text(encoding="utf-8")
 
 
 def _rdf():
@@ -58,24 +63,57 @@ def document_uri(doc_id: str):
     return URIRef(ex[f"doc/{doc_id}"])
 
 
-def triples_path(extractor: str) -> Path:
-    return ROOT / "graphs" / f"{extractor}_triples.jsonl"
+def _tag_part(tag: str | None) -> str:
+    return f"_{tag}" if tag else ""
 
 
-def load_triples(extractor: str) -> list[dict]:
-    path = triples_path(extractor)
+def triples_path(extractor: str, tag: str | None = None) -> Path:
+    return ROOT / "graphs" / f"{extractor}_triples{_tag_part(tag)}.jsonl"
+
+
+def checkpoint_dir(extractor: str, tag: str | None = None) -> Path:
+    name = f"{extractor}{_tag_part(tag)}"
+    path = ROOT / "graphs" / "checkpoints" / name
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+def load_triples(extractor: str, tag: str | None = None) -> list[dict]:
+    path = triples_path(extractor, tag)
     if not path.exists():
         return []
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
 
 
-def write_triples(extractor: str, rows: list[dict]) -> Path:
-    path = triples_path(extractor)
+def write_triples(extractor: str, rows: list[dict], tag: str | None = None) -> Path:
+    path = triples_path(extractor, tag)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as handle:
         for row in rows:
             handle.write(json.dumps(row, ensure_ascii=False) + "\n")
     return path
+
+
+def write_doc_checkpoint(extractor: str, doc_id: str, rows: list[dict], tag: str | None = None) -> Path:
+    path = checkpoint_dir(extractor, tag) / f"{doc_id}.jsonl"
+    with path.open("w", encoding="utf-8") as handle:
+        for row in rows:
+            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+    return path
+
+
+def load_doc_checkpoint(extractor: str, doc_id: str, tag: str | None = None) -> list[dict] | None:
+    path = checkpoint_dir(extractor, tag) / f"{doc_id}.jsonl"
+    if not path.exists():
+        return None
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def merge_checkpoints(extractor: str, tag: str | None = None) -> Path:
+    rows: list[dict] = []
+    for path in sorted(checkpoint_dir(extractor, tag).glob("*.jsonl")):
+        rows.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
+    return write_triples(extractor, rows, tag)
 
 
 def add_documents(graph, sources: list[dict[str, str]]) -> None:
@@ -139,20 +177,26 @@ def add_statements(graph, rows: list[dict]) -> None:
             graph.add((statement, ex.entitySource, Literal(row["entity_source"])))
 
 
-def build_graph(extractor: str):
+def build_graph(extractor: str, tag: str | None = None, sources_path: Path | None = None, split: str | None = None):
     Graph, _, Namespace, _, DCTERMS, PROV, _, _ = _rdf()
     graph = Graph()
     ex = Namespace("http://example.org/cp-dysarthria/")
     graph.bind("ex", ex)
     graph.bind("prov", PROV)
     graph.bind("dcterms", DCTERMS)
-    add_documents(graph, load_sources())
-    add_statements(graph, load_triples(extractor))
+    sources = load_sources(sources_path or SOURCES, split=split)
+    add_documents(graph, sources)
+    add_statements(graph, load_triples(extractor, tag))
     return graph
 
 
-def write_turtle(extractor: str) -> Path:
-    path = ROOT / "graphs" / f"{extractor}_output.ttl"
+def write_turtle(
+    extractor: str,
+    tag: str | None = None,
+    sources_path: Path | None = None,
+    split: str | None = None,
+) -> Path:
+    path = ROOT / "graphs" / f"{extractor}_output{_tag_part(tag)}.ttl"
     path.parent.mkdir(parents=True, exist_ok=True)
-    build_graph(extractor).serialize(path, format="turtle")
+    build_graph(extractor, tag=tag, sources_path=sources_path, split=split).serialize(path, format="turtle")
     return path

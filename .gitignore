@@ -7,6 +7,7 @@ __pycache__/
 processing/pdf_folder_to_markdown.py
 # Assignment 2 weights and paper texts live outside this repo
 assignment2/local/
+assignment2/graphs/checkpoints/
 # NER assignment (ner/): course code, corpus texts/DocBins (licenses), model weights and the report stay on Quartz
 ner/build_ner_corpus.py
 ner/train_transformer_ner.py

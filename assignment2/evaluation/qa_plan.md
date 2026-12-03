@@ -26,6 +26,10 @@ Common metrics are exact match for short answers. Multi-hop and unanswerable ite
 
 Use the same generator for every system, `qwen3.8-27b` on IU REALLMS, temperature 0. The only thing that changes is the context.
 
+After the corpus expansion, rerun with `scripts/run_qa_eval.py --mode compare` so one table includes `text_closed`, the Assignment 2 six-paper graphs (`graph_*_n6`), and the expanded graphs (`graph_*_n378`). That is the N=6 vs N=378 coverage comparison for the presentation.
+
+**Done:** results in `qa_compare_n6_n378.md` / `.csv` / `_summary.json`. Procedure in `expand_and_qa_procedure.md`. Headline: LLM graph 2/14 → 7/14; spaCy 5/14 → 4/14; closed-book text still 12/14.
+
 | System | What it may read |
 |---|---|
 | `text_closed` | The question only. No paper and no graph. |

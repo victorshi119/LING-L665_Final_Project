@@ -8,6 +8,7 @@ REALLMS_API_KEY. The key is never written to disk.
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import re
@@ -17,7 +18,17 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from common import ENTITY_TYPES, PREDICATES, load_sources, read_text, write_triples
+from common import (
+    ENTITY_TYPES,
+    PREDICATES,
+    SOURCES,
+    TEXT_DIR,
+    load_doc_checkpoint,
+    load_sources,
+    merge_checkpoints,
+    read_text,
+    write_doc_checkpoint,
+)
 
 REALLMS_BASE_URL = "https://reallms.rescloud.iu.edu/direct/v1"
 MODEL_ID = "qwen3.8-27b"
@@ -108,16 +119,37 @@ def system_prompt() -> str:
     return "\n".join(lines)
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sources", type=Path, default=SOURCES)
+    parser.add_argument("--text-dir", type=Path, default=TEXT_DIR)
+    parser.add_argument("--tag", default=None, help="Output tag, e.g. n378")
+    parser.add_argument("--split", default=None, help="If set, only process this split (e.g. graph)")
+    parser.add_argument("--resume", action="store_true", help="Skip docs that already have a checkpoint")
+    parser.add_argument("--max-docs", type=int, default=0, help="Optional cap for this job (0 = no cap)")
+    return parser.parse_args()
+
+
 def main() -> None:
     from openai import OpenAI
 
+    args = parse_args()
     client = OpenAI(base_url=REALLMS_BASE_URL, api_key=load_api_key())
     prompt = system_prompt()
-    rows = []
-    for source in load_sources():
+    sources = load_sources(args.sources, split=args.split)
+    done = 0
+    skipped = 0
+    for source in sources:
+        if args.max_docs and done >= args.max_docs:
+            print(f"hit --max-docs={args.max_docs}; stopping this job", flush=True)
+            break
         doc_id = source["doc_id"]
+        if args.resume and load_doc_checkpoint("llm", doc_id, args.tag) is not None:
+            skipped += 1
+            print(f"{doc_id}: skip (checkpoint)", flush=True)
+            continue
         doc_rows = []
-        for index, passage in enumerate(chunks(read_text(doc_id)), start=1):
+        for index, passage in enumerate(chunks(read_text(doc_id, args.text_dir)), start=1):
             response = client.chat.completions.create(
                 model=MODEL_ID,
                 temperature=0,
@@ -150,9 +182,11 @@ def main() -> None:
                 )
             print(f"{doc_id} chunk {index}: {len(doc_rows)} kept so far", flush=True)
             time.sleep(0.5)
-        rows.extend(doc_rows)
-    path = write_triples("llm", rows)
-    print(f"wrote {len(rows)} triples to {path}")
+        write_doc_checkpoint("llm", doc_id, doc_rows, args.tag)
+        done += 1
+        print(f"{doc_id}: checkpoint {len(doc_rows)} triples", flush=True)
+    path = merge_checkpoints("llm", args.tag)
+    print(f"processed={done} skipped={skipped} wrote {path}")
 
 
 if __name__ == "__main__":

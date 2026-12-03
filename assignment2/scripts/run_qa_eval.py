@@ -1,7 +1,12 @@
-"""Run the external exam questions against closed-book text and both graphs."""
+"""Run external exam questions: closed-book text vs N=6 and N=378 graphs.
+
+Compares the small A2 sample graphs against the expanded corpus graphs on the
+same held-out Quizlet/CETP items so the presentation can show the result gap.
+"""
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import re
@@ -111,16 +116,60 @@ def ask(client: OpenAI, system: str, question: str, context: str | None) -> str:
     return normalize(response.choices[0].message.content or "")
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--mode",
+        choices=("n6", "n378", "compare"),
+        default="compare",
+        help="n6 = A2 baselines only; n378 = expanded graphs only; compare = both + text_closed",
+    )
+    parser.add_argument("--out-prefix", default="qa_results", help="evaluation/{prefix}.csv|.md|.json")
+    return parser.parse_args()
+
+
+def selected_systems(mode: str) -> list[str]:
+    if mode == "n6":
+        return ["text_closed", "graph_spacy_n6", "graph_llm_n6"]
+    if mode == "n378":
+        return ["text_closed", "graph_spacy_n378", "graph_llm_n378"]
+    return [
+        "text_closed",
+        "graph_spacy_n6",
+        "graph_llm_n6",
+        "graph_spacy_n378",
+        "graph_llm_n378",
+    ]
+
+
+def load_graphs(systems: list[str]) -> dict[str, list[dict]]:
+    mapping = {
+        "graph_spacy_n6": ("spacy", None),
+        "graph_llm_n6": ("llm", None),
+        "graph_spacy_n378": ("spacy", "n378"),
+        "graph_llm_n378": ("llm", "n378"),
+    }
+    graphs: dict[str, list[dict]] = {}
+    for system in systems:
+        if not system.startswith("graph_"):
+            continue
+        extractor, tag = mapping[system]
+        rows = load_triples(extractor, tag)
+        if not rows:
+            raise SystemExit(f"No triples for {system} at {extractor}/{tag}")
+        graphs[system] = rows
+        print(f"loaded {system}: {len(rows)} triples", flush=True)
+    return graphs
+
+
 def main() -> None:
+    args = parse_args()
+    systems = selected_systems(args.mode)
     client = OpenAI(api_key=load_api_key(), base_url=REALLMS_BASE_URL)
     with QUESTIONS.open(newline="", encoding="utf-8") as handle:
         rows = [row for row in csv.DictReader(handle) if row["key_type"] == "published_key"]
 
-    graphs = {
-        "graph_spacy": load_triples("spacy"),
-        "graph_llm": load_triples("llm"),
-    }
-    systems = ["text_closed", "graph_spacy", "graph_llm"]
+    graphs = load_graphs(systems)
     results = []
 
     for row in rows:
@@ -136,7 +185,7 @@ def main() -> None:
                 n_hits = len(hits)
                 context = format_context(hits)
             try:
-                pred = ask(client, system, question, context)
+                pred = ask(client, system if system == "text_closed" else "graph", question, context)
             except Exception as exc:  # noqa: BLE001
                 pred = f"ERROR: {exc}"
             exam_ok = score_match(pred, gold)
@@ -157,7 +206,7 @@ def main() -> None:
             print(f"  {system}: {pred[:120]} | exam={exam_ok} abstain={abstained} hits={n_hits}")
             time.sleep(0.4)
 
-    out_csv = OUT_DIR / "qa_results.csv"
+    out_csv = OUT_DIR / f"{args.out_prefix}.csv"
     with out_csv.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(results[0].keys()))
         writer.writeheader()
@@ -168,10 +217,6 @@ def main() -> None:
         subset = [r for r in results if r["system"] == system]
         exam = sum(r["exam_correct"] for r in subset)
         abstain = sum(r["abstained"] for r in subset)
-        # For graph systems, abstention is the desired behavior when the graph has no fact.
-        # We treat out_of_domain and textbook items as "should abstain" for graphs.
-        should_abstain = [r for r in subset if r["system"].startswith("graph_")]
-        good_abstain = sum(1 for r in should_abstain if r["abstained"] and not r["exam_correct"])
         summary.append(
             {
                 "system": system,
@@ -179,17 +224,31 @@ def main() -> None:
                 "exam_correct": exam,
                 "exam_accuracy": round(exam / len(subset), 3) if subset else 0,
                 "abstained": abstain,
-                "graph_abstain_when_wrong": good_abstain if system.startswith("graph_") else "",
             }
         )
 
-    out_json = OUT_DIR / "qa_summary.json"
-    out_json.write_text(json.dumps({"model": MODEL_ID, "systems": summary, "n_questions": len(rows)}, indent=2), encoding="utf-8")
+    out_json = OUT_DIR / f"{args.out_prefix}_summary.json"
+    out_json.write_text(
+        json.dumps(
+            {
+                "model": MODEL_ID,
+                "mode": args.mode,
+                "systems": summary,
+                "n_questions": len(rows),
+                "note": "Compare graph_spacy_n6/graph_llm_n6 (A2 sample) vs graph_*_n378 (expanded corpus).",
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
 
     lines = [
         "# External exam run",
         "",
-        f"Model: `{MODEL_ID}` on REALLMS, temperature 0. Questions: {len(rows)} items with a published key from `external_questions.csv`.",
+        f"Model: `{MODEL_ID}` on REALLMS, temperature 0. Mode: `{args.mode}`. "
+        f"Questions: {len(rows)} items with a published key from `external_questions.csv`.",
+        "",
+        "Systems include the Assignment 2 six-paper graphs (`*_n6`) and the expanded corpus graphs (`*_n378`) so we can compare coverage after scaling.",
         "",
         "| System | Exam correct | Exam accuracy | Abstained |",
         "|---|---:|---:|---:|",
@@ -203,13 +262,14 @@ def main() -> None:
             "",
             "The closed-book text model may answer from pretraining. Graph systems may only use retrieved triples; `NOT_IN_GRAPH` is required when those triples do not support the answer.",
             "",
-            "Detailed answers are in `qa_results.csv`.",
+            f"Detailed answers are in `{out_csv.name}`.",
         ]
     )
-    (OUT_DIR / "qa_results.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    out_md = OUT_DIR / f"{args.out_prefix}.md"
+    out_md.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("wrote", out_csv)
     print("wrote", out_json)
-    print("wrote", OUT_DIR / "qa_results.md")
+    print("wrote", out_md)
 
 
 if __name__ == "__main__":

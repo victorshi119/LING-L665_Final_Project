@@ -1,0 +1,43 @@
+{
+  "model": "qwen3.8-27b",
+  "mode": "compare",
+  "systems": [
+    {
+      "system": "text_closed",
+      "n": 14,
+      "exam_correct": 12,
+      "exam_accuracy": 0.857,
+      "abstained": 0
+    },
+    {
+      "system": "graph_spacy_n6",
+      "n": 14,
+      "exam_correct": 5,
+      "exam_accuracy": 0.357,
+      "abstained": 8
+    },
+    {
+      "system": "graph_llm_n6",
+      "n": 14,
+      "exam_correct": 2,
+      "exam_accuracy": 0.143,
+      "abstained": 9
+    },
+    {
+      "system": "graph_spacy_n378",
+      "n": 14,
+      "exam_correct": 4,
+      "exam_accuracy": 0.286,
+      "abstained": 9
+    },
+    {
+      "system": "graph_llm_n378",
+      "n": 14,
+      "exam_correct": 7,
+      "exam_accuracy": 0.5,
+      "abstained": 5
+    }
+  ],
+  "n_questions": 14,
+  "note": "Compare graph_spacy_n6/graph_llm_n6 (A2 sample) vs graph_*_n378 (expanded corpus)."
+}
