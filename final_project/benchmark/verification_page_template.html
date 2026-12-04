@@ -1,0 +1,261 @@
+<title>Benchmark Verification</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one reading column; each card is a question, its proposed answer, the quoted evidence, then the reviewer's verdict. */
+:root {
+  --bg: #f5f6f8; --surface: #ffffff; --ink: #1c2230; --muted: #596273; --line: #d8dce4; --accent: #34558b;
+  --keep: #2e7d4f; --fix: #a86b00; --drop: #b3402e;
+  --keep-bg: #e5f2ea; --fix-bg: #f8eed9; --drop-bg: #f7e4e0; --quote-bg: #f0f2f6;
+  --serif: "Source Serif 4", Georgia, serif; --sans: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12151c; --surface: #1a1f29; --ink: #e3e7ef; --muted: #98a2b4; --line: #2e3544; --accent: #8fb0e6;
+  --keep: #6fcf97; --fix: #e3b25a; --drop: #ef8a78;
+  --keep-bg: #1d3327; --fix-bg: #3a2f17; --drop-bg: #3d221d; --quote-bg: #222836; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12151c; --surface: #1a1f29; --ink: #e3e7ef; --muted: #98a2b4; --line: #2e3544; --accent: #8fb0e6;
+  --keep: #6fcf97; --fix: #e3b25a; --drop: #ef8a78;
+  --keep-bg: #1d3327; --fix-bg: #3a2f17; --drop-bg: #3d221d; --quote-bg: #222836; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 900px; margin: 0 auto; padding-block: 24px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 18px; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 1.75rem; margin: 0; text-wrap: balance }
+.lede { color: var(--muted); margin: 4px 0 0; max-width: 68ch }
+.who { font-size: .9rem; color: var(--muted) }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  padding-block: 10px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px; align-items: center }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+.progress { flex: 1 1 220px; min-width: 0 }
+.meter { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: 4px }
+.meter span { display: block; height: 100%; background: var(--accent); width: 0; transition: width .2s }
+.status { font-size: .85rem; color: var(--muted) }
+label.toggle { display: flex; gap: 6px; align-items: center; font-size: .9rem; color: var(--muted); cursor: pointer }
+details.guide { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px }
+details.guide summary { cursor: pointer; font-weight: 700 }
+.guide dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 10px 0 0 }
+.guide dt { font-weight: 700 } .guide dd { margin: 0; color: var(--muted) }
+.guide p { margin: 8px 0 0; color: var(--muted); max-width: 70ch }
+.banner { background: var(--fix-bg); border: 1px solid var(--fix); border-radius: 8px; padding: 10px 14px }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 12px; min-width: 0 }
+.card[hidden] { display: none }
+.meta { font-family: var(--mono); font-size: .75rem; color: var(--muted); letter-spacing: .02em; display: flex; gap: 10px; flex-wrap: wrap }
+.meta .id { color: var(--accent); font-weight: 600 }
+.question { font-family: var(--serif); font-size: 1.1rem; font-weight: 600; margin: 0; max-width: 72ch }
+.label { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; margin: 0 0 4px }
+.answer { margin: 0; max-width: 72ch }
+.answer ul { margin: 0; padding-left: 20px }
+.evidence { display: grid; gap: 8px }
+.ev-src { font-size: .8rem; color: var(--muted) }
+blockquote { margin: 2px 0 0; padding: 8px 12px; background: var(--quote-bg); border-radius: 6px; font-family: var(--serif);
+  overflow-wrap: anywhere }
+.small { font-size: .88rem; color: var(--muted); margin: 0; max-width: 72ch }
+details.hits summary { cursor: pointer; font-size: .88rem; color: var(--accent) }
+.hits ol { margin: 6px 0 0; padding-left: 20px; font-size: .82rem; color: var(--muted); display: grid; gap: 4px }
+.hits code { font-family: var(--mono); font-size: .75rem }
+.choices { display: flex; flex-wrap: wrap; gap: 6px }
+.choices button { font: inherit; font-size: .9rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 6px; padding: 6px 14px; cursor: pointer }
+.choices button:focus-visible, textarea:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.choices button[aria-pressed="true"][data-v="keep"] { background: var(--keep-bg); border-color: var(--keep); color: var(--keep); font-weight: 700 }
+.choices button[aria-pressed="true"][data-v="fix"] { background: var(--fix-bg); border-color: var(--fix); color: var(--fix); font-weight: 700 }
+.choices button[aria-pressed="true"][data-v="drop"] { background: var(--drop-bg); border-color: var(--drop); color: var(--drop); font-weight: 700 }
+textarea { width: 100%; font: inherit; font-size: .9rem; color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-height: 2.6em; resize: vertical }
+.field label { font-size: .85rem; font-weight: 700; display: block; margin-bottom: 4px }
+.field[hidden] { display: none }
+.backup { display: flex; flex-wrap: wrap; gap: 10px; align-items: center }
+.backup button { font: inherit; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 6px; padding: 6px 12px; cursor: pointer }
+.backup textarea { min-height: 6em; font-family: var(--mono); font-size: .75rem }
+@media (prefers-reduced-motion: reduce) { .meter span { transition: none } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Benchmark Verification</h1>
+    <p class="lede">Check each draft question against its evidence and mark it Keep, Fix or Drop. Your verdicts are saved as you go, and you can stop and come back at any time.</p>
+    <p class="who" id="who">Connecting…</p>
+  </header>
+
+  <div class="bar" role="region" aria-label="Progress">
+    <div class="progress">
+      <div class="status" id="progress-text">0 of 0 questions checked</div>
+      <div class="meter" aria-hidden="true"><span id="meter"></span></div>
+    </div>
+    <label class="toggle"><input type="checkbox" id="only-open"> Show only unchecked questions</label>
+    <span class="status" id="save-status" aria-live="polite"></span>
+  </div>
+
+  <div class="banner" id="banner" hidden></div>
+
+  <details class="guide" open>
+    <summary>How to check a question</summary>
+    <dl>
+      <dt>Keep</dt><dd>The question is clear, and the proposed answer is correct and complete according to the quoted evidence.</dd>
+      <dt>Fix</dt><dd>Something is wrong but fixable: write the corrected answer (or question) in the box.</dd>
+      <dt>Drop</dt><dd>The question is unclear, has no single defensible answer, or is not useful. Say why in the comment.</dd>
+    </dl>
+    <p>For each question ask: does the quoted sentence really say this? Is a list complete (open "search hits" to see every matching line in the six papers)? Could a careful reader of the papers give a different answer? For NOT_IN_CORPUS questions: is it plausible that no paper answers it? The notes list known ambiguities and acceptable alternatives.</p>
+    <p>You only judge what the papers say, not whether it is medically true. Line numbers refer to <code>final_project/benchmark/texts/</code> on Quartz, where you can read more context around any quote.</p>
+  </details>
+
+  <main id="cards" style="display:grid; gap:16px"></main>
+
+  <section class="card" aria-label="Backup">
+    <p class="label">Backup</p>
+    <p class="small">If saving does not work, copy your verdicts and paste them into the chat with Claude.</p>
+    <div class="backup"><button type="button" id="copy-btn">Copy my verdicts</button><span class="status" id="copy-status"></span></div>
+    <textarea id="copy-box" readonly hidden aria-label="Your verdicts as text"></textarea>
+  </section>
+</div>
+
+<script id="bench-data" type="application/json">__BENCH_DATA__</script>
+<script>
+const DATA = JSON.parse(document.getElementById("bench-data").textContent);
+const VERDICTS = [["keep", "Keep"], ["fix", "Fix"], ["drop", "Drop"]];
+const LOCAL_KEY = "bench-verification-v1";
+let state = {};            // qid -> {verdict, correction, comment, updated}
+let db = null, uid = null, canSave = false;
+const $ = (s, el = document) => el.querySelector(s);
+
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v; else if (k === "text") n.textContent = v; else n.setAttribute(k, v);
+  }
+  for (const c of kids) if (c) n.append(c);
+  return n;
+}
+
+function loadLocal() { try { return JSON.parse(localStorage.getItem(LOCAL_KEY) || "{}"); } catch (e) { return {}; } }
+function saveLocal() { try { localStorage.setItem(LOCAL_KEY, JSON.stringify(state)); } catch (e) {} }
+
+function renderCard(q) {
+  const v = state[q.id] || {};
+  const card = el("section", { class: "card", id: "card-" + q.id, "aria-label": q.id });
+  card.append(el("div", { class: "meta" }, el("span", { class: "id", text: q.id }), el("span", { text: q.type.replace(/_/g, " ") }),
+    el("span", { text: "graph relation: " + (q.graph_relation || "none") })));
+  card.append(el("p", { class: "question", text: q.question }));
+
+  const ans = el("div", {}, el("p", { class: "label", text: "Proposed answer" }));
+  if (Array.isArray(q.answer)) { const ul = el("ul"); q.answer.forEach(a => ul.append(el("li", { text: a }))); ans.append(el("div", { class: "answer" }, ul)); }
+  else ans.append(el("p", { class: "answer", text: q.answer }));
+  card.append(ans);
+
+  if (q.evidence.length) {
+    const evs = el("div", { class: "evidence" }, el("p", { class: "label", text: "Evidence" }));
+    for (const e of q.evidence) {
+      evs.append(el("div", {}, el("div", { class: "ev-src", text: `${e.paper} · ${e.doc} · line ${e.line} · ${e.section}` }),
+        el("blockquote", { text: e.quote })));
+    }
+    card.append(evs);
+  }
+  card.append(el("p", { class: "small", text: "How found: " + q.how_found }));
+  if (q.notes) card.append(el("p", { class: "small", text: "Notes: " + q.notes }));
+  if (q.search_terms && q.search_terms.length) {
+    const d = el("details", { class: "hits" }, el("summary", { text: `Search hits: ${q.search_hits.length} matching lines for ${q.search_terms.map(t => "“" + t + "”").join(", ")}` }));
+    const ol = el("ol");
+    for (const h of q.search_hits) ol.append(el("li", {}, el("code", { text: `${h.doc}:${h.line} [${h.terms.join(", ")}] ` }), document.createTextNode(h.context)));
+    if (!q.search_hits.length) ol.append(el("li", { text: "No matches in any of the six papers." }));
+    d.append(ol); card.append(d);
+  }
+
+  const choices = el("div", { class: "choices", role: "group", "aria-label": "Verdict for " + q.id });
+  for (const [value, label] of VERDICTS) {
+    const b = el("button", { type: "button", "data-v": value, "aria-pressed": String(v.verdict === value), text: label });
+    b.addEventListener("click", () => update(q.id, { verdict: value }));
+    choices.append(b);
+  }
+  card.append(choices);
+
+  const fix = el("div", { class: "field" }, el("label", { for: "fix-" + q.id, text: "Corrected answer or question" }));
+  const fixBox = el("textarea", { id: "fix-" + q.id, placeholder: "Write the correction here" });
+  fixBox.value = v.correction || ""; fix.hidden = v.verdict !== "fix";
+  fixBox.addEventListener("change", () => update(q.id, { correction: fixBox.value }));
+  fix.append(fixBox); card.append(fix);
+
+  const com = el("div", { class: "field" }, el("label", { for: "com-" + q.id, text: "Comment (optional; required for Drop)" }));
+  const comBox = el("textarea", { id: "com-" + q.id, placeholder: "Why, or anything the team should know" });
+  comBox.value = v.comment || "";
+  comBox.addEventListener("change", () => update(q.id, { comment: comBox.value }));
+  com.append(comBox); card.append(com);
+  return card;
+}
+
+function render() {
+  const cards = $("#cards"); cards.replaceChildren();
+  for (const q of DATA.questions) cards.append(renderCard(q));
+  applyFilter(); updateProgress();
+}
+
+function rerenderCard(qid) {
+  const q = DATA.questions.find(x => x.id === qid), old = $("#card-" + qid);
+  if (q && old) old.replaceWith(renderCard(q));
+  applyFilter(); updateProgress();
+}
+
+function done(qid) { const v = state[qid]; return !!(v && v.verdict); }
+function updateProgress() {
+  const n = DATA.questions.filter(q => done(q.id)).length, t = DATA.questions.length;
+  $("#progress-text").textContent = `${n} of ${t} questions checked`;
+  $("#meter").style.width = (t ? 100 * n / t : 0) + "%";
+}
+function applyFilter() {
+  const only = $("#only-open").checked;
+  for (const q of DATA.questions) { const c = $("#card-" + q.id); if (c) c.hidden = only && done(q.id); }
+}
+function setStatus(t) { $("#save-status").textContent = t; }
+
+async function update(qid, patch) {
+  state[qid] = { ...(state[qid] || {}), ...patch, updated: new Date().toISOString() };
+  saveLocal();
+  if ("verdict" in patch) rerenderCard(qid); else updateProgress();
+  if (!canSave) { setStatus("Saved in this browser only. Use “Copy my verdicts” below."); return; }
+  setStatus("Saving…");
+  try { await db.collection("reviews/" + uid + "/items").doc(qid).set(state[qid]); setStatus("Saved"); }
+  catch (e) {
+    if (e && e.code === "invalid_argument") { canSave = false; showBanner("This page cannot save your verdicts here, so they are kept in this browser. When you finish, use “Copy my verdicts” and paste the text into the chat with Claude."); setStatus("Saved in this browser only."); }
+    else setStatus("Could not save (" + ((e && e.code) || "error") + "); your verdict is kept in this browser. Try again in a moment.");
+  }
+}
+
+function showBanner(t) { const b = $("#banner"); b.textContent = t; b.hidden = false; }
+
+$("#only-open").addEventListener("change", applyFilter);
+$("#copy-btn").addEventListener("click", () => {
+  const text = JSON.stringify({ reviewer: uid, exported: new Date().toISOString(), verdicts: state }, null, 1);
+  const box = $("#copy-box"); box.value = text; box.hidden = false;
+  const done = () => { $("#copy-status").textContent = "Copied. Paste it into the chat with Claude."; };
+  try {
+    navigator.clipboard.writeText(text).then(done, () => { box.select(); $("#copy-status").textContent = "Select the text below and copy it."; });
+  } catch (e) { box.select(); $("#copy-status").textContent = "Select the text below and copy it."; }
+});
+
+state = loadLocal();
+render();
+
+(async () => {
+  const user = window.claude && window.claude.use ? await window.claude.use("user") : null;
+  db = window.claude && window.claude.use ? await window.claude.use("db") : null;
+  const me = user ? await user.me() : null;
+  uid = me ? me.id : null;
+  $("#who").textContent = me && me.id ? `Reviewing as ${me.name || "you"}.` : "Not signed in here: verdicts are kept in this browser only.";
+  if (!db || !uid) { showBanner("Saving is not available in this view. Your verdicts are kept in this browser; when you finish, use “Copy my verdicts” and paste the text into the chat with Claude."); return; }
+  canSave = true;
+  const timer = setTimeout(() => showBanner("Your saved verdicts could not be loaded yet. You can keep working; they will appear when the connection returns."), 10000);
+  db.collection("reviews/" + uid + "/items").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(timer); }
+    let changed = false;
+    for (const d of snap.docs) {
+      const remote = d.data();
+      const local = state[d.id];
+      if (!local || (remote.updated || "") >= (local.updated || "")) { state[d.id] = { ...remote }; changed = true; }
+    }
+    if (changed) { saveLocal(); for (const d of snap.docs) rerenderCard(d.id); }
+  }, e => { clearTimeout(timer); showBanner("Saved verdicts are unavailable (" + e.code + "). Your verdicts are kept in this browser; use “Copy my verdicts” at the end."); canSave = false; });
+})();
+</script>

@@ -1,0 +1,7 @@
+doc_id,source,title,year,url,doi,license,date_accessed,n_words
+pubmed_32604092,PubMed,Pausing and Sentence Stress in Children with Dysarthria due to Cerebral Palsy,2021,https://pubmed.ncbi.nlm.nih.gov/32604092/,10.1159/000508097,cc by-nc,2026-10-14,5679
+pubmed_29184336,PubMed,Speech Signal Analysis and Pattern Recognition in Diagnosis of Dysarthria,2017,https://pubmed.ncbi.nlm.nih.gov/29184336/,10.4103/aian.AIAN_130_17,cc by-nc-sa,2026-10-14,2779
+pubmed_33190131,PubMed,Evaluation of an Automatic Speech Recognition Platform for Dysarthric Speech,2021,https://pubmed.ncbi.nlm.nih.gov/33190131/,10.1159/000511042,publisher copyright (no open license recorded),2026-10-14,4654
+arxiv_1506.02170,arXiv,Hybridized Feature Extraction and Acoustic Modelling Approach for Dysarthric Speech Recognition,2015,http://arxiv.org/abs/1506.02170v1,,http://arxiv.org/licenses/nonexclusive-distrib/1.0/,2026-10-13,3061
+arxiv_1811.11101,arXiv,Learning to detect dysarthria from raw speech,2018,http://arxiv.org/abs/1811.11101v2,,http://arxiv.org/licenses/nonexclusive-distrib/1.0/,2026-10-13,2674
+arxiv_1907.04743,arXiv,Interpretable Deep Learning Model for the Detection and Reconstruction of Dysarthric Speech,2019,http://arxiv.org/abs/1907.04743v1,,http://arxiv.org/licenses/nonexclusive-distrib/1.0/,2026-10-13,3324
