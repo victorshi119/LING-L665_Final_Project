@@ -1,0 +1,979 @@
+[
+ {
+  "id": "Q01",
+  "type": "single_fact",
+  "question": "In Kuschmann and Lowit's study of children with CP, which instrument was used to measure speech intelligibility?",
+  "answer": "Children's Speech Intelligibility Measure (CSIM)",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "Speech intelligibility was measured using the Children's Speech Intelligibility Measure (CSIM) [40], indicating a mild to moderate range of dysarthria severity (Table 1)."
+   }
+  ],
+  "how_found": "Read the Methods (Participants) section.",
+  "graph_relation": "measures"
+ },
+ {
+  "id": "Q02",
+  "type": "single_fact",
+  "question": "In Thoppil et al.'s own acoustic analysis, which pitch pattern was found in spastic dysarthria?",
+  "answer": "F0 jitter",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "quote": "F0 jitter was found in spastic dysarthria, pitch break with ataxic dysarthria, and pitch monotonicity with extrapyramidal dysarthria."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "Spastic dysarthria - F0 jitter [Figure 1]"
+   }
+  ],
+  "how_found": "Read the Abstract (Results) and the Discussion, which lists the pattern per type.",
+  "notes": "The paper's background section, citing Darley et al., says 'Pitch break can be seen' in spastic dysarthria; that is cited work, not the study's own result.",
+  "graph_relation": "has_feature"
+ },
+ {
+  "id": "Q03",
+  "type": "single_fact",
+  "question": "In Thoppil et al., which acoustic measure was significantly correlated with the severity of dysarthria?",
+  "answer": "formant range",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "quote": "There was a significant correlation between the severity of dysarthria and formant range."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "In our study, it was found that formant range and F2/F1 range decrease when severity increases [Figure 4]."
+   }
+  ],
+  "how_found": "Read the Abstract (Results) and the Discussion.",
+  "notes": "The paper also reports that the F2/F1 range decreases and speech duration increases with severity, without calling either significant. Answers naming formant range are correct.",
+  "graph_relation": null
+ },
+ {
+  "id": "Q04",
+  "type": "single_fact",
+  "question": "Which clinical scale was used to assess the participants with dysarthria in the study of the mPASS speech recognition platform?",
+  "answer": "the Robertson Dysarthria Profile (RDP), Italian version",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "quote": "All individuals with dysarthria were assessed with the Italian version of the Robertson Dysarthria Profile (RDP) [18, 19] by an experienced speech and language therapist, as it represents the current clinical practice in the hospital."
+   }
+  ],
+  "how_found": "Read Methods section B (Robertson Dysarthria Profile).",
+  "graph_relation": null
+ },
+ {
+  "id": "Q05",
+  "type": "single_fact",
+  "question": "Which commercial speaker-independent ASR software was the mPASS platform compared with?",
+  "answer": "Pocketsphinx (CMUSphinx, Carnegie Mellon University)",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "quote": "Pocketsphinx (Pocketsphinx, CMUSphinx, Carnegie Mellon University) [24]."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "In this study, mPASS achieved significantly higher accuracy rates than commercial ASR (Pocketsphinx) when used by individuals with dysarthria."
+   }
+  ],
+  "how_found": "Read Methods section F (Commercial ASR software) and the Discussion.",
+  "graph_relation": null
+ },
+ {
+  "id": "Q06",
+  "type": "single_fact",
+  "question": "What kind of acoustic model did the mPASS platform build for each user in the Calvo et al. study?",
+  "answer": "HMM-based: a speaker-dependent ASR built on Hidden Markov models, with each phoneme represented by a single HMM with three states and four or eight mixtures per state",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "quote": "Therefore, in the present study, the mPASS platform was used to create a speaker-dependent ASR based on Hidden Markov models (HMMs)."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "Phonemes were used as a basic recognition unit that is represented by a single HMM with three states and four or eight mixtures per state."
+   }
+  ],
+  "how_found": "Read Methods section C (mPASS platform).",
+  "notes": "Accept either the system-level answer (speaker-dependent, HMM-based) or the acoustic-model detail.",
+  "graph_relation": null
+ },
+ {
+  "id": "Q07",
+  "type": "single_fact",
+  "question": "Which database did Rughani and Shivakrishna use for their dysarthric speech recognition experiments?",
+  "answer": "the UA Speech (UA-Speech) database",
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "Database which is used in the research work is UA Speech database which is described briefly."
+   }
+  ],
+  "how_found": "Read section III (Methods & Materials).",
+  "graph_relation": "evaluated_on"
+ },
+ {
+  "id": "Q08",
+  "type": "single_fact",
+  "question": "What optimization did Rughani and Shivakrishna add to their baseline hybrid system, and what was its effect?",
+  "answer": "a genetic algorithm, which improved recognition (word recognition accuracy) for all four systems",
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "It is observed that system performance is boosted by genetic algorithm."
+   },
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "Also, optimization of posterior probability through GA improves the performance."
+   }
+  ],
+  "how_found": "Read the Abstract and section IV (Result & Discussion).",
+  "notes": "The paper names the optimized parameters differently ('posterior probability', 'HMM parameter', 'observation probabilities'); any of these is fine. The hybrid approach and fewer feature vectors are also said to help, but they are not additions to the baseline.",
+  "graph_relation": null
+ },
+ {
+  "id": "Q09",
+  "type": "single_fact",
+  "question": "Which feature extraction method did Rughani and Shivakrishna select for dysarthric speech?",
+  "answer": "Log RASTA PLP (Log RASTA Perceptive Linear Prediction; the paper calls the selected setting '12-Log RASTA PLP'), hybridized with an artificial neural network",
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "After performing several experiments by using various feature extraction techniques 12-Log RASTA PLP method with frame length equal to 12 is selected for Dysarthric speech having 25ms of frame size and 10ms of overlap."
+   },
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "Here Log RASTA Perceptive Linear Prediction (Log RASTA PLP) hybridized with Artificial Neural Network (ANN) is used for feature extraction which are acoustically modelled using hybrid Hidden Markov Model (HMM) /Artificial Neural Network (ANN) technique."
+   }
+  ],
+  "how_found": "Read section I (Introduction) and section III.A (System Description).",
+  "notes": "The paper's own arithmetic is inconsistent (it says 13 features x 12 frames = 126).",
+  "graph_relation": null
+ },
+ {
+  "id": "Q10",
+  "type": "single_fact",
+  "question": "Which database did Millet and Zeghidour use for their dysarthria detection experiments?",
+  "answer": "the TORGO database",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "We carry experiments on the TORGO database [29]."
+   }
+  ],
+  "how_found": "Read section 3 (Experimental setup).",
+  "graph_relation": "evaluated_on"
+ },
+ {
+  "id": "Q11",
+  "type": "single_fact",
+  "question": "Which metric did Millet and Zeghidour use to evaluate dysarthria detection, and why?",
+  "answer": "Unweighted Average Recall (UAR), because it is better than accuracy for unbalanced datasets",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "We use the Unweighted Average Recall (UAR) to evaluate our results."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "It is a better metric when dealing with unbalanced datasets than the accuracy, since it is reweighting the results depending on the size of each class."
+   }
+  ],
+  "how_found": "Read section 3 (Experimental setup).",
+  "graph_relation": null
+ },
+ {
+  "id": "Q12",
+  "type": "single_fact",
+  "question": "In Millet and Zeghidour's experiments, which input representation gave the best test result?",
+  "answer": "Time-Domain filterbanks (test UAR 82.4 ± 0.4%)",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "Time-Domain filterbanks ; 93.7 ± 1.2 ; 82.4 ± 0.4"
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "Moreover, an even bigger increase is noticed when replacing mel-filterbanks by equivalent TDfilterbanks (10% in absolute)."
+   }
+  ],
+  "how_found": "Read Table 3 and Table 4 (the best value in Table 4 is 76.4) and section 4 (Results).",
+  "notes": "Table row quoted as converted from the PDF (columns separated by ';').",
+  "graph_relation": null
+ },
+ {
+  "id": "Q13",
+  "type": "single_fact",
+  "question": "Which baseline did Korzekwa et al. compare their dysarthria detection model with?",
+  "answer": "the model of Gillespie et al., based on a Support Vector Machine classifier",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "As a baseline, we use the Gillespie's et al. model that is based on Support Vector Machine classifier [11]."
+   }
+  ],
+  "how_found": "Read section 4.2 (Automatic detection of dysarthria).",
+  "notes": "At speaker level all three systems reach 0.929 accuracy; the model is better only at word level.",
+  "graph_relation": null
+ },
+ {
+  "id": "Q14",
+  "type": "single_fact",
+  "question": "Which database did Korzekwa et al. use in their experiments?",
+  "answer": "the UA-Speech database from the University of Illinois",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "In our experiments we use the UA-Speech database from the University of Illinois [31]."
+   }
+  ],
+  "how_found": "Read section 4.1 (Dysarthric speech database).",
+  "graph_relation": "evaluated_on"
+ },
+ {
+  "id": "Q15",
+  "type": "single_fact",
+  "question": "Which perceptual test did Korzekwa et al. use to evaluate the reconstructed speech, and what did listeners rate?",
+  "answer": "a MUSHRA perceptual test; listeners rated the fluency of speech on a scale from 0 to 100",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "We conducted MUSHRA perceptual test [37]."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "We asked listeners to evaluate the fluency of speech on a scale from 0 to 100."
+   }
+  ],
+  "how_found": "Read section 4.4 (Reconstruction of dysarthric speech).",
+  "graph_relation": "measures"
+ },
+ {
+  "id": "Q16",
+  "type": "single_fact",
+  "question": "Did the children with CP in Kuschmann and Lowit's study pause longer than the typically developing children?",
+  "answer": "Yes, as a group, in each of the three pause positions (the study's own finding); one child (CP7) had a mean pause duration within the typically developing range.",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "We did observe, though, that children with CP paused for longer in each position than the TD children."
+   },
+   {
+    "doc": "pubmed_32604092",
+    "quote": "Table 4 displays individual results on pause duration across all 3 pause positions, showing that all children with CP (except CP7) had mean pause durations above the range of the TD children."
+   }
+  ],
+  "how_found": "Read the Results (Duration of Pauses) and the Discussion.",
+  "graph_relation": null
+ },
+ {
+  "id": "Q17",
+  "type": "single_fact",
+  "question": "In Thoppil et al.'s own acoustic analysis, which pitch pattern was found in extrapyramidal dysarthria?",
+  "answer": "pitch (F0) monotonicity",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "quote": "F0 jitter was found in spastic dysarthria, pitch break with ataxic dysarthria, and pitch monotonicity with extrapyramidal dysarthria."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "Extrapyramidal dysarthria - F0 monotonicity [Figure 3]."
+   }
+  ],
+  "how_found": "Read the Abstract (Results) and the Discussion.",
+  "graph_relation": "has_feature"
+ },
+ {
+  "id": "L01",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which run their own experiments on the UA-Speech database?",
+  "answer": [
+   "arxiv_1506.02170 (Rughani and Shivakrishna)",
+   "arxiv_1907.04743 (Korzekwa et al.)"
+  ],
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "Database which is used in the research work is UA Speech database which is described briefly."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "In our experiments we use the UA-Speech database from the University of Illinois [31]."
+   }
+  ],
+  "search_terms": [
+   "UA Speech",
+   "UA-Speech",
+   "UASpeech",
+   "UASPEECH",
+   "UA-Corpus"
+  ],
+  "how_found": "Read all six papers and searched them for the listed spellings.",
+  "notes": "arxiv_1811.11101 mentions UASPEECH only as data used by earlier work ([17]); it runs its experiments on TORGO, so it is not in the answer.",
+  "graph_relation": "evaluated_on",
+  "scope": "the six named papers",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers in the corpus run their own experiments on the UA-Speech database?"
+  }
+ },
+ {
+  "id": "L02",
+  "type": "list",
+  "question": "Which speech data did each of these six papers use for its own experiments: Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019)?",
+  "answer": [
+   "pubmed_32604092: its own recordings of children with CP and typically developing children (English sentence material)",
+   "pubmed_29184336: its own recordings of 70 subjects reading a Malayalam paragraph",
+   "pubmed_33190131: its own recordings of Italian words and sentences (35 people recorded, 34 analysed)",
+   "arxiv_1506.02170: UA-Speech",
+   "arxiv_1811.11101: TORGO",
+   "arxiv_1907.04743: UA-Speech"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "Six children with CP and 8 typically developing children produced utterances with stresses on target words in 2 different positions."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "Patients were asked to read one Malayalam (local language) paragraph and their speech was recorded using a Sony voice recorder"
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "Dysarthric speech and normal speech participants utilized the mPASS online platform for the recording and testing of 24 words and 5 sentences in a clinical environment."
+   },
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "Database which is used in the research work is UA Speech database which is described briefly."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "We carry experiments on the TORGO database [29]."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "In our experiments we use the UA-Speech database from the University of Illinois [31]."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "Speech of seventy subjects were recorded, both normal subjects and the dysarthric patients who attended the outpatient department/admitted in AIMS."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "Thirty-five subjects, twenty with normal speech production and fifteen individuals with dysarthric speech were enrolled in this study."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "The words, listed in Table 2, comprised the principal phonemes and consonant clusters of the Italian language."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "One individual with dysarthria (participant #5), who completed the mPASS data collection, was however excluded from the final analysis as Italian was not his mother tongue."
+   }
+  ],
+  "how_found": "Read the Methods / Experimental setup section of each paper.",
+  "notes": "Score per paper: own recordings vs. a named database. The language of the Kuschmann and Lowit recordings is inferred from their English carrier sentences (e.g. 'The yellow cow jumped out').",
+  "graph_relation": null,
+  "scope": "the six named papers",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which speech data did each paper use for its own experiments?"
+  }
+ },
+ {
+  "id": "L03",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which used Praat, and which version of it?",
+  "answer": [
+   "pubmed_32604092 (Kuschmann and Lowit): Praat v5.3.39",
+   "pubmed_29184336 (Thoppil et al.): Praat vocal toolkit version 5.3.53"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "The elicited phrases were prepared for pausing data analysis using Praat speech analysis software v5.3.39 [41]."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "speech waveforms were exported to Praat vocal toolkit version (5.3.53)"
+   }
+  ],
+  "search_terms": [
+   "Praat"
+  ],
+  "how_found": "Read the Methods sections and searched all six papers for 'Praat'.",
+  "graph_relation": null,
+  "scope": "the six named papers",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers used Praat, and which version of it?"
+  }
+ },
+ {
+  "id": "L04",
+  "type": "list",
+  "question": "Which diseases or conditions do these six papers name as causes of dysarthria: Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019)?",
+  "answer": [
+   "cerebral palsy",
+   "Parkinson's disease",
+   "amyotrophic lateral sclerosis (ALS)",
+   "Huntington's disease",
+   "stroke",
+   "dementia",
+   "brain tumour",
+   "brain cyst",
+   "head injury",
+   "hereditary ataxia",
+   "lower motor neuron (LMN) paralysis"
+  ],
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "It is caused due to brain tumour, celebral palsy, Parkinson diseases, head injury and many more."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "It can happen as an effect of multiple possible neurological disorders such as cerebral palsy, brain stroke, dementia or brain cyst [2, 3]."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "It consists of sound recordings, sampled at 16kHz, from speakers with either cerebral palsy or amyotrophic lateral sclerosis, which are two of the prevalent causes of speech disability or dysarthria."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "3. Hypokinetic dysarthria seen in parkinsons disease is characterized by hoarse speech with low volume and compulsive repetition of syllables with on monopitch and monoloudness"
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "4. Hyperkinetic dysarthria seen in Huntingtons disease is associated with harsh sounding, hypernasality, and frequent pauses."
+   },
+   {
+    "doc": "pubmed_32604092",
+    "quote": "Pausing and Sentence Stress in Children with Dysarthria due to Cerebral Palsy"
+   },
+   {
+    "doc": "pubmed_32604092",
+    "quote": "a group of 10 adults with dysarthria due to hereditary ataxia"
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "5. Flaccid dysarthria due to lower motor neuron (LMN) paralysis of vocal cord shows harsh voice, low volume with inspirational stridency"
+   }
+  ],
+  "search_terms": [
+   "caus*",
+   "due to",
+   "seen in"
+  ],
+  "how_found": "Read the introductions and searched for causal wording.",
+  "notes": "Inclusion rule: a named disease or condition that a paper links to dysarthria with causal wording ('caused by', 'due to', 'causes of', 'seen in'). Several are background statements attributed to cited work. Acceptable but not required, because the text lists them only as groups who have dysarthria: brain injuries (pubmed_32604092) and parkinsonism (pubmed_29184336). Not acceptable: 'motor neuron diseases' (pubmed_33190131 says they affect limb motor function, not speech) and the general mechanism 'damage of the central or peripheral nervous system'. 'Seen in' (Parkinson's and Huntington's disease in Thoppil et al.) is weaker than 'caused by'.",
+  "graph_relation": null,
+  "scope": "the six named papers",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which diseases or conditions do the corpus papers name as causes of dysarthria?"
+  }
+ },
+ {
+  "id": "L05",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which used MFCC features in their own systems (not only in related work)?",
+  "answer": [
+   "pubmed_33190131 (Calvo et al.): 39-dimensional MFCC feature vectors in the mPASS ASR",
+   "arxiv_1811.11101 (Millet and Zeghidour): 12 MFCCs within the OpenSmile low-level descriptor baseline"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "quote": "Mel Frequency Cepstral Coefficients (MFCC) were used for calculating feature vectors of the speech signal."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "For each 25ms window of the recordings (strided by 10ms), 32 features are extracted (12 MFCCs, root mean square energy, zero-crossing rate, harmonics-to-noise ratio, F0 and their ∆)."
+   }
+  ],
+  "search_terms": [
+   "MFCC*",
+   "Mel Frequency Cepstral",
+   "Mel-Frequency Cepstral",
+   "Mel Cepstrum"
+  ],
+  "how_found": "Searched all six papers for the terms and checked each hit.",
+  "notes": "arxiv_1907.04743 mentions MFCC only for earlier statistical models and uses mel-spectrograms itself; arxiv_1506.02170 mentions MFCC only for earlier work (Shahamiri & Salim) and uses Log RASTA PLP.",
+  "graph_relation": null,
+  "scope": "the six named papers",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers used MFCC features in their own systems (not only in related work)?"
+  }
+ },
+ {
+  "id": "L06",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which state that their own experimental data include speakers with cerebral palsy?",
+  "answer": [
+   "pubmed_32604092 (Kuschmann and Lowit): children with dysarthria due to CP",
+   "arxiv_1811.11101 (Millet and Zeghidour): TORGO speakers with CP or ALS"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "Six children with CP and 8 typically developing children produced utterances with stresses on target words in 2 different positions."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "It consists of sound recordings, sampled at 16kHz, from speakers with either cerebral palsy or amyotrophic lateral sclerosis, which are two of the prevalent causes of speech disability or dysarthria."
+   }
+  ],
+  "search_terms": [
+   "cerebral palsy",
+   "celebral palsy",
+   "CP"
+  ],
+  "how_found": "Searched all six papers for the terms and checked whether each mention describes the paper's own participants.",
+  "notes": "Calvo et al. mention one person with CP only in an earlier proof-of-concept study. The two UA-Speech papers do not say that their speakers have CP; a system that answers from background knowledge about UA-Speech would add them wrongly.",
+  "graph_relation": null,
+  "scope": "the six named papers",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers state that their own experimental data include speakers with cerebral palsy?"
+  }
+ },
+ {
+  "id": "L07",
+  "type": "list",
+  "question": "What are the six categories of the Mayo Clinic classification of dysarthria, as listed by Thoppil et al.?",
+  "answer": [
+   "flaccid",
+   "spastic and unilateral upper motor neuron (UMN)",
+   "ataxic",
+   "hypokinetic",
+   "hyperkinetic",
+   "mixed"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "quote": "The Mayo Clinic classification of dysarthria includes six categories: (1) FLACCID, (2) spastic and \"unilateral upper motor neuron (UMN),\" (3) ataxic, (4) hypokinetic, (5) hyperkinetic, and (6) mixed dysarthria. [2]"
+   }
+  ],
+  "how_found": "Read the Introduction.",
+  "graph_relation": null
+ },
+ {
+  "id": "L08",
+  "type": "list",
+  "question": "According to Kuschmann and Lowit, which acoustic parameters mark sentence stress in West-Germanic languages such as English?",
+  "answer": [
+   "duration",
+   "intensity",
+   "fundamental frequency (F0) range"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "It is well-established that in West-Germanic languages including English sentence stress is marked by increases in duration and intensity, as well as an expanded fundamental frequency (F0) range on the highlighted word [e.g., 3-5]."
+   }
+  ],
+  "how_found": "Read the Introduction.",
+  "notes": "Background attributed to cited work.",
+  "graph_relation": null
+ },
+ {
+  "id": "L09",
+  "type": "list",
+  "question": "According to Kuschmann and Lowit, which speech characteristics are common in dysarthria due to cerebral palsy?",
+  "answer": [
+   "shallow, irregular breathing",
+   "reduced vocal quality",
+   "inappropriate loudness levels",
+   "reduced pitch variation",
+   "hypernasality",
+   "a slower speech rate",
+   "imprecise articulation"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "Common speech characteristics associated with dysarthria due to CP are shallow, irregular breathing, reduced vocal quality, inappropriate loudness levels, reduced pitch variation, hypernasality, a slower speech rate, and imprecise articulation [35-39]."
+   }
+  ],
+  "how_found": "Read the Introduction.",
+  "notes": "Attributed to cited work [35-39].",
+  "graph_relation": "has_feature"
+ },
+ {
+  "id": "L10",
+  "type": "list",
+  "question": "According to the background in Thoppil et al., which speech characteristics does hyperkinetic dysarthria (seen in Huntington's disease) have?",
+  "answer": [
+   "harsh sounding voice",
+   "hypernasality",
+   "frequent pauses"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "quote": "4. Hyperkinetic dysarthria seen in Huntingtons disease is associated with harsh sounding, hypernasality, and frequent pauses."
+   }
+  ],
+  "how_found": "Read the Introduction ('Dysarthric speech characteristics', citing Darley et al.).",
+  "notes": "Attributed to cited work [4]. The next sentence adds 'associated dystonia with lack of intelligibility'; answers that also list lack of intelligibility are acceptable.",
+  "graph_relation": "has_feature"
+ },
+ {
+  "id": "L11",
+  "type": "list",
+  "question": "Which categories of speech and oral-motor function does the Robertson Dysarthria Profile assess, according to Calvo et al.?",
+  "answer": [
+   "respiration",
+   "phonation",
+   "facial muscles",
+   "diadochokinesis",
+   "reflexes",
+   "articulation",
+   "intelligibility",
+   "prosody"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "quote": "RDP is a scale used for the assessment of the clinical features of dysarthria."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "It is comprised of 71 items divided into different categories: respiration, phonation, facial muscles, diadochokinesis, reflexes, articulation, intelligibility and prosody."
+   }
+  ],
+  "how_found": "Read Methods section B (Robertson Dysarthria Profile).",
+  "graph_relation": "measures"
+ },
+ {
+  "id": "L12",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which build or evaluate automatic speech recognition (ASR) systems for dysarthric speech?",
+  "answer": [
+   "arxiv_1506.02170 (Rughani and Shivakrishna): a hybrid HMM/ANN ASR system",
+   "pubmed_33190131 (Calvo et al.): the mPASS platform, compared with Pocketsphinx"
+  ],
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "Hybridized Feature Extraction and Acoustic Modelling Approach for Dysarthric Speech Recognition"
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "To overcome this issue a Mobile and Personal Speech Assistant (mPASS) platform was developed, using a speaker-dependent ASR software."
+   }
+  ],
+  "search_terms": [
+   "speech recognition",
+   "ASR"
+  ],
+  "how_found": "Searched all six papers for the terms and checked whether each paper builds or evaluates an ASR system itself.",
+  "notes": "The other four papers detect or classify dysarthria, analyse acoustics, or reconstruct speech; they mention ASR only as background (Thoppil et al., Korzekwa et al.).",
+  "graph_relation": "applied_to",
+  "scope": "the six named papers",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers in the corpus build or evaluate automatic speech recognition (ASR) systems for dysarthric speech?"
+  }
+ },
+ {
+  "id": "M01",
+  "type": "multi_hop",
+  "question": "Which dysarthric speech database is used both by Rughani & Shivakrishna (2015) and by Korzekwa et al. (2019), and how many dysarthric speakers does Korzekwa et al. say it contains?",
+  "answer": "UA-Speech; 15 dysarthric speakers (11 male, 4 female), plus 13 control speakers",
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "quote": "Database which is used in the research work is UA Speech database which is described briefly."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "It contains 11 male and 4 female dysarthric speakers of different dysarthria severity levels and 13 control speakers."
+   }
+  ],
+  "how_found": "Combined the datasets of the two papers (see L01) with section 4.1 of arxiv_1907.04743.",
+  "notes": "The 2015 paper describes the same database differently ('19 subjects that have been recorded so far', with 16 listed in its table). The question asks for the 2019 paper's figure to keep one gold answer.",
+  "graph_relation": "evaluated_on",
+  "scope": "the six named papers",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which dysarthric speech database is used both by the 2015 ASR paper and by the 2019 detection-and-reconstruction paper in the corpus, and how many dysarthric speakers does the 2019 paper say it contains?"
+  }
+ },
+ {
+  "id": "M02",
+  "type": "multi_hop",
+  "question": "In Kuschmann and Lowit's study, only one child had a particular type of cerebral palsy. Which pitch pattern did Thoppil et al.'s own analysis identify for the corresponding type of dysarthria?",
+  "answer": "pitch break (F0 break), found in 6 of 7 cases of ataxic dysarthria; the child had ataxic CP",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "Three children with CP had been diagnosed with dyskinetic CP, 2 with spastic-type CP, and 1 with ataxic CP."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "Ataxic dysarthria - F0 break [Figure 2]"
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "In ataxic dysarthria, pitch break was found in 6 out of 7 subjects."
+   }
+  ],
+  "how_found": "Linked the participant description in pubmed_32604092 with the Discussion of pubmed_29184336.",
+  "notes": "Requires two steps: find the CP type with one child (ataxic), then Thoppil et al.'s pattern for ataxic dysarthria. Not correct: 'pronounced pitch fluctuations' (cited from Ackermann) and monotonicity (found in 57% of ataxic cases, but the study identifies it as the extrapyramidal pattern). Neither paper states the link between ataxic CP and ataxic dysarthria; the question links them by name.",
+  "graph_relation": "has_feature"
+ },
+ {
+  "id": "M03",
+  "type": "multi_hop",
+  "question": "Which conditions do the speakers in the database used by Millet and Zeghidour have?",
+  "answer": "cerebral palsy or amyotrophic lateral sclerosis (TORGO), plus a control group",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "We carry experiments on the TORGO database [29]."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "It consists of sound recordings, sampled at 16kHz, from speakers with either cerebral palsy or amyotrophic lateral sclerosis, which are two of the prevalent causes of speech disability or dysarthria."
+   }
+  ],
+  "how_found": "Read section 3 (Experimental setup): paper -> database -> speakers.",
+  "notes": "A chain within one paper: the answer needs one fact to identify the entity and a second fact about it.",
+  "graph_relation": null
+ },
+ {
+  "id": "M04",
+  "type": "multi_hop",
+  "question": "In the study that compared mPASS with a commercial ASR system, how did the total score of the clinical scale used to assess the participants relate to recognition accuracy?",
+  "answer": "The Robertson Dysarthria Profile total score showed only a weak correlation with recognition accuracy (rho 0.10 for mPASS, 0.02 for the commercial ASR).",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "quote": "RDPTOT presented a weak correlation with both ASR systems accuracy (rhomPASS=0.10, rhocomm=0.02)"
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "However, in this study population, RDP total score showed a weak correlation with percentage of recognition accuracy."
+   }
+  ],
+  "how_found": "Linked Q04 (the scale) with Results section C and the Discussion.",
+  "notes": "A chain within one paper: the answer needs one fact to identify the entity and a second fact about it.",
+  "graph_relation": null
+ },
+ {
+  "id": "N01",
+  "type": "qualifier",
+  "question": "Did the children with CP in Kuschmann and Lowit's study use pause location or duration to signal which word was stressed?",
+  "answer": "No. Neither the children with CP nor the typically developing children did so systematically.",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "However, neither group used pause location or duration in a systematic manner to signal the position of the words stressed."
+   }
+  ],
+  "how_found": "Read the Abstract and the Clinical Implications and Conclusions section.",
+  "notes": "Tests negation: a system must not turn this into 'children with CP use pauses to mark stress'.",
+  "graph_relation": null
+ },
+ {
+  "id": "N03",
+  "type": "qualifier",
+  "question": "Do Thoppil et al. state as a firm result that mixed dysarthria is more common than clinicians expect, or do they hedge it?",
+  "answer": "They hedge it ('can be more common'; 'It could be possible that these patients had mixed dysarthria').",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "quote": "Mixed dysarthria can be more common than clinically expected."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "It could be possible that these patients had mixed dysarthria by pattern recognition although clinically there appeared to be pure spastic or extrapyramidal dysarthria."
+   }
+  ],
+  "how_found": "Read the Abstract (Conclusions) and the Discussion.",
+  "notes": "Tests modality.",
+  "graph_relation": null
+ },
+ {
+  "id": "N04",
+  "type": "qualifier",
+  "question": "In Calvo et al., is the claim that speaker-independent ASR systems are inadequate for dysarthric speech the authors' own finding or attributed to earlier work?",
+  "answer": "It is attributed to earlier work (references 9 and 10) in the introduction; the study's own result (mPASS more accurate than Pocketsphinx) is presented as confirming it.",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "quote": "Speaker-independent systems are generally considered inadequate for the recognition of dysarthric speech, with recognition accuracy being inversely proportional to dysarthria severity [9, 10]."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "quote": "This finding confirms that ASR performance is better with speaker-dependent software than speaker-independent ones for the recognition of dysarthric"
+   }
+  ],
+  "how_found": "Read the Introduction and the Discussion.",
+  "notes": "Tests attribution.",
+  "graph_relation": null
+ },
+ {
+  "id": "N05",
+  "type": "qualifier",
+  "question": "In Millet and Zeghidour's experiments, did learning the Time-Domain filterbanks and the PCEN parameters jointly beat learning only one of them?",
+  "answer": "No. Learning only one of them gave better results than learning both jointly, although the joint model was still similar to or better than fixed features.",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "Learning only the Time-Domain filterbanks or the PCEN parameters gives better results than learning them jointly, but learning both still gives similar to better performance than using fixed features, which constitutes a proof of concept for fully learnable audio frontends."
+   }
+  ],
+  "how_found": "Read section 4.1 (Fully learnable frontend) and the Conclusion.",
+  "notes": "Tests a negative comparison that the abstract does not state.",
+  "graph_relation": null
+ },
+ {
+  "id": "N06",
+  "type": "qualifier",
+  "question": "Did Korzekwa et al. manage to separate the timbre of the voice from dysarthria in their latent space?",
+  "answer": "No.",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "We replaced a deterministic dysarthric latent space with a Gaussian variable and trained the model with an additional Kullback-Leibler loss [19, 38] but we did not manage to separate the timbre of voice from dysarthria."
+   }
+  ],
+  "how_found": "Read section 4.4 (Reconstruction of dysarthric speech).",
+  "notes": "Tests negation.",
+  "graph_relation": null
+ },
+ {
+  "id": "N07",
+  "type": "qualifier",
+  "question": "Did Korzekwa et al.'s reconstruction of healthy speech work when the model was trained on all speakers?",
+  "answer": "No. The multi-speaker model gave poor, almost unintelligible reconstructions; reconstruction worked only in a narrowed setup with one dysarthric speaker (M05) and a control speaker.",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "First we trained a supervised multi-speaker model with all dysarthric and control speakers but we achieved poor reconstruction results with almost unintelligible speech."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "To better understand the potential for speech reconstruction, we narrowed the experiment down to two speakers, male speaker M05 and a corresponding control speaker."
+   }
+  ],
+  "how_found": "Read section 4.4 (Reconstruction of dysarthric speech).",
+  "graph_relation": null
+ },
+ {
+  "id": "R01",
+  "type": "out_of_schema",
+  "question": "How many subjects took part in Thoppil et al.'s study, and how many had each type of dysarthria?",
+  "answer": "70 subjects: 25 normal subjects and 45 with dysarthria (24 extrapyramidal, 14 spastic, 7 ataxic)",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "quote": "Study population included 25 normal subjects and 45 dysarthric patients."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "quote": "Dysarthric subjects included 24 patients with extrapyramidal dysarthria, 14 cases of spastic dysarthria, and 7 cases of ataxic dysarthria."
+   }
+  ],
+  "how_found": "Read the Abstract (Results); the Results section gives the same numbers.",
+  "notes": "Numbers are outside the graph schema.",
+  "graph_relation": null
+ },
+ {
+  "id": "R02",
+  "type": "out_of_schema",
+  "question": "What word recognition accuracy did mPASS and the commercial ASR reach for the participants with dysarthria?",
+  "answer": "mPASS 88.7 ± 12.2% vs. commercial ASR 63.7 ± 21.0%",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "quote": "The left panel shows values for individuals with dysarthric speech using both the mPASS (ACCmPASS) and the commercial ASR software (ACCcomm): 88.7±12.2% (range 58.3-100%) and 63.7±21.0% (range 8.387.5%) respectively."
+   }
+  ],
+  "how_found": "Read Results section B (Accuracy rates).",
+  "notes": "The Discussion reports the mPASS value as 88.6%; accept 88.6 or 88.7.",
+  "graph_relation": null
+ },
+ {
+  "id": "R03",
+  "type": "out_of_schema",
+  "question": "In Millet and Zeghidour's experiments, what test UAR did the baseline trained on low-level descriptors (LLDs) reach?",
+  "answer": "65.5 ± 3.6% (the text rounds it to 66%)",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "LLDs ; 64.8 ± 1.2 ; 65.5 ± 3.6"
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "quote": "The attention based-model trained on LLDs features reaches an accuracy of 66% and is our baseline system."
+   }
+  ],
+  "how_found": "Read Table 3 and section 4 (Results).",
+  "graph_relation": null
+ },
+ {
+  "id": "R04",
+  "type": "out_of_schema",
+  "question": "What word-level dysarthria detection accuracy did Korzekwa et al.'s multi-task model reach, compared with the classifier-only model?",
+  "answer": "85.3% for the multi-task model vs. 82% (0.820) for the classifier-only model",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "By training the multi-task model, in which both targets, i.e. mel-spectrogram and dysarthric labels, are observed, the accuracy on the word level increased by 3 percents to the value of 85.3% (Table 2)."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "quote": "In our first model, only dysarthric labels are observed and we achieved an accuracy on the word and speaker levels of 82% and 93% respectively."
+   }
+  ],
+  "how_found": "Read section 4.2 and Table 2.",
+  "graph_relation": null
+ },
+ {
+  "id": "R05",
+  "type": "out_of_schema",
+  "question": "How well did Thoppil et al.'s pattern recognition agree with the clinical diagnosis of dysarthria type?",
+  "answer": "an accuracy of 62.7%",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "quote": "The agreement of diagnosis by pattern recognition was compared with that of clinical diagnosis, it was found out that there is an accuracy of 62.7%."
+   }
+  ],
+  "how_found": "Read the Results section.",
+  "graph_relation": null
+ },
+ {
+  "id": "R06",
+  "type": "out_of_schema",
+  "question": "How many children with CP and how many typically developing children were analyzed in Kuschmann and Lowit's study?",
+  "answer": "6 children with CP and 8 typically developing children",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "quote": "Six children with CP and 8 typically developing children produced utterances with stresses on target words in 2 different positions."
+   }
+  ],
+  "how_found": "Read the Abstract (Methods) and the Participants section (8 children with CP took part; 2 were excluded).",
+  "graph_relation": null
+ }
+]

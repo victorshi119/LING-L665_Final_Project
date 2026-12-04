@@ -1,0 +1,2245 @@
+[
+ {
+  "id": "Q01",
+  "type": "single_fact",
+  "question": "In Kuschmann and Lowit's study of children with CP, which instrument was used to measure speech intelligibility?",
+  "answer": "Children's Speech Intelligibility Measure (CSIM)",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 83,
+    "section": "Methods: Participants",
+    "quote": "Speech intelligibility was measured using the Children's Speech Intelligibility Measure (CSIM) [40], indicating a mild to moderate range of dysarthria severity (Table 1)."
+   }
+  ],
+  "graph_relation": "measures",
+  "how_found": "Read the Methods (Participants) section.",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q02",
+  "type": "single_fact",
+  "question": "In Thoppil et al.'s own acoustic analysis, which pitch pattern was found in spastic dysarthria?",
+  "answer": "F0 jitter",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "line": 11,
+    "section": "Abstract",
+    "quote": "F0 jitter was found in spastic dysarthria, pitch break with ataxic dysarthria, and pitch monotonicity with extrapyramidal dysarthria."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 106,
+    "section": "Discussion",
+    "quote": "Spastic dysarthria - F0 jitter [Figure 1]"
+   }
+  ],
+  "graph_relation": "has_feature",
+  "how_found": "Read the Abstract (Results) and the Discussion, which lists the pattern per type.",
+  "notes": "The paper's background section, citing Darley et al., says 'Pitch break can be seen' in spastic dysarthria; that is cited work, not the study's own result.",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q03",
+  "type": "single_fact",
+  "question": "In Thoppil et al., which acoustic measure was significantly correlated with the severity of dysarthria?",
+  "answer": "formant range",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "line": 11,
+    "section": "Abstract",
+    "quote": "There was a significant correlation between the severity of dysarthria and formant range."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 120,
+    "section": "Discussion",
+    "quote": "In our study, it was found that formant range and F2/F1 range decrease when severity increases [Figure 4]."
+   }
+  ],
+  "how_found": "Read the Abstract (Results) and the Discussion.",
+  "notes": "The paper also reports that the F2/F1 range decreases and speech duration increases with severity, without calling either significant. Answers naming formant range are correct.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q04",
+  "type": "single_fact",
+  "question": "Which clinical scale was used to assess the participants with dysarthria in the study of the mPASS speech recognition platform?",
+  "answer": "the Robertson Dysarthria Profile (RDP), Italian version",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "line": 57,
+    "section": "Materials and Methods: B. Robertson Dysarthria Profile",
+    "quote": "All individuals with dysarthria were assessed with the Italian version of the Robertson Dysarthria Profile (RDP) [18, 19] by an experienced speech and language therapist, as it represents the current clinical practice in the hospital."
+   }
+  ],
+  "how_found": "Read Methods section B (Robertson Dysarthria Profile).",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q05",
+  "type": "single_fact",
+  "question": "Which commercial speaker-independent ASR software was the mPASS platform compared with?",
+  "answer": "Pocketsphinx (CMUSphinx, Carnegie Mellon University)",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "line": 79,
+    "section": "Materials and Methods: F. Commercial ASR software",
+    "quote": "Pocketsphinx (Pocketsphinx, CMUSphinx, Carnegie Mellon University) [24]."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 107,
+    "section": "Discussion",
+    "quote": "In this study, mPASS achieved significantly higher accuracy rates than commercial ASR (Pocketsphinx) when used by individuals with dysarthria."
+   }
+  ],
+  "how_found": "Read Methods section F (Commercial ASR software) and the Discussion.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q06",
+  "type": "single_fact",
+  "question": "What kind of acoustic model did the mPASS platform build for each user in the Calvo et al. study?",
+  "answer": "HMM-based: a speaker-dependent ASR built on Hidden Markov models, with each phoneme represented by a single HMM with three states and four or eight mixtures per state",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "line": 65,
+    "section": "Materials and Methods: C. mPASS platform",
+    "quote": "Therefore, in the present study, the mPASS platform was used to create a speaker-dependent ASR based on Hidden Markov models (HMMs)."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 65,
+    "section": "Materials and Methods: C. mPASS platform",
+    "quote": "Phonemes were used as a basic recognition unit that is represented by a single HMM with three states and four or eight mixtures per state."
+   }
+  ],
+  "how_found": "Read Methods section C (mPASS platform).",
+  "notes": "Accept either the system-level answer (speaker-dependent, HMM-based) or the acoustic-model detail.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q07",
+  "type": "single_fact",
+  "question": "Which database did Rughani and Shivakrishna use for their dysarthric speech recognition experiments?",
+  "answer": "the UA Speech (UA-Speech) database",
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 47,
+    "section": "III. Methods & Materials",
+    "quote": "Database which is used in the research work is UA Speech database which is described briefly."
+   }
+  ],
+  "graph_relation": "evaluated_on",
+  "how_found": "Read section III (Methods & Materials).",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q08",
+  "type": "single_fact",
+  "question": "What optimization did Rughani and Shivakrishna add to their baseline hybrid system, and what was its effect?",
+  "answer": "a genetic algorithm, which improved recognition (word recognition accuracy) for all four systems",
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 5,
+    "section": "Abstract",
+    "quote": "It is observed that system performance is boosted by genetic algorithm."
+   },
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 105,
+    "section": "IV. Result & Discussion",
+    "quote": "Also, optimization of posterior probability through GA improves the performance."
+   }
+  ],
+  "how_found": "Read the Abstract and section IV (Result & Discussion).",
+  "notes": "The paper names the optimized parameters differently ('posterior probability', 'HMM parameter', 'observation probabilities'); any of these is fine. The hybrid approach and fewer feature vectors are also said to help, but they are not additions to the baseline.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q09",
+  "type": "single_fact",
+  "question": "Which feature extraction method did Rughani and Shivakrishna select for dysarthric speech?",
+  "answer": "Log RASTA PLP (Log RASTA Perceptive Linear Prediction; the paper calls the selected setting '12-Log RASTA PLP'), hybridized with an artificial neural network",
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 51,
+    "section": "III.A System Description",
+    "quote": "After performing several experiments by using various feature extraction techniques 12-Log RASTA PLP method with frame length equal to 12 is selected for Dysarthric speech having 25ms of frame size and 10ms of overlap."
+   },
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 19,
+    "section": "I. Introduction",
+    "quote": "Here Log RASTA Perceptive Linear Prediction (Log RASTA PLP) hybridized with Artificial Neural Network (ANN) is used for feature extraction which are acoustically modelled using hybrid Hidden Markov Model (HMM) /Artificial Neural Network (ANN) technique."
+   }
+  ],
+  "how_found": "Read section I (Introduction) and section III.A (System Description).",
+  "notes": "The paper's own arithmetic is inconsistent (it says 13 features x 12 frames = 126).",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q10",
+  "type": "single_fact",
+  "question": "Which database did Millet and Zeghidour use for their dysarthria detection experiments?",
+  "answer": "the TORGO database",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 73,
+    "section": "3. Experimental setup",
+    "quote": "We carry experiments on the TORGO database [29]."
+   }
+  ],
+  "graph_relation": "evaluated_on",
+  "how_found": "Read section 3 (Experimental setup).",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q11",
+  "type": "single_fact",
+  "question": "Which metric did Millet and Zeghidour use to evaluate dysarthria detection, and why?",
+  "answer": "Unweighted Average Recall (UAR), because it is better than accuracy for unbalanced datasets",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 99,
+    "section": "3. Experimental setup",
+    "quote": "We use the Unweighted Average Recall (UAR) to evaluate our results."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 99,
+    "section": "3. Experimental setup",
+    "quote": "It is a better metric when dealing with unbalanced datasets than the accuracy, since it is reweighting the results depending on the size of each class."
+   }
+  ],
+  "how_found": "Read section 3 (Experimental setup).",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q12",
+  "type": "single_fact",
+  "question": "In Millet and Zeghidour's experiments, which input representation gave the best test result?",
+  "answer": "Time-Domain filterbanks (test UAR 82.4 ± 0.4%)",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 95,
+    "section": "3. Experimental setup",
+    "quote": "Time-Domain filterbanks ; 93.7 ± 1.2 ; 82.4 ± 0.4"
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 103,
+    "section": "4. Results",
+    "quote": "Moreover, an even bigger increase is noticed when replacing mel-filterbanks by equivalent TDfilterbanks (10% in absolute)."
+   }
+  ],
+  "how_found": "Read Table 3 and Table 4 (the best value in Table 4 is 76.4) and section 4 (Results).",
+  "notes": "Table row quoted as converted from the PDF (columns separated by ';').",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q13",
+  "type": "single_fact",
+  "question": "Which baseline did Korzekwa et al. compare their dysarthria detection model with?",
+  "answer": "the model of Gillespie et al., based on a Support Vector Machine classifier",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 99,
+    "section": "4.2 Automatic detection of dysarthria",
+    "quote": "As a baseline, we use the Gillespie's et al. model that is based on Support Vector Machine classifier [11]."
+   }
+  ],
+  "how_found": "Read section 4.2 (Automatic detection of dysarthria).",
+  "notes": "At speaker level all three systems reach 0.929 accuracy; the model is better only at word level.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q14",
+  "type": "single_fact",
+  "question": "Which database did Korzekwa et al. use in their experiments?",
+  "answer": "the UA-Speech database from the University of Illinois",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 91,
+    "section": "4.1 Dysarthric speech database",
+    "quote": "In our experiments we use the UA-Speech database from the University of Illinois [31]."
+   }
+  ],
+  "graph_relation": "evaluated_on",
+  "how_found": "Read section 4.1 (Dysarthric speech database).",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q15",
+  "type": "single_fact",
+  "question": "Which perceptual test did Korzekwa et al. use to evaluate the reconstructed speech, and what did listeners rate?",
+  "answer": "a MUSHRA perceptual test; listeners rated the fluency of speech on a scale from 0 to 100",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 135,
+    "section": "4.4 Reconstruction of dysarthric speech",
+    "quote": "We conducted MUSHRA perceptual test [37]."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 135,
+    "section": "4.4 Reconstruction of dysarthric speech",
+    "quote": "We asked listeners to evaluate the fluency of speech on a scale from 0 to 100."
+   }
+  ],
+  "graph_relation": "measures",
+  "how_found": "Read section 4.4 (Reconstruction of dysarthric speech).",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q16",
+  "type": "single_fact",
+  "question": "Did the children with CP in Kuschmann and Lowit's study pause longer than the typically developing children?",
+  "answer": "Yes, as a group, in each of the three pause positions (the study's own finding); one child (CP7) had a mean pause duration within the typically developing range.",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 201,
+    "section": "Discussion: Duration of Pauses",
+    "quote": "We did observe, though, that children with CP paused for longer in each position than the TD children."
+   },
+   {
+    "doc": "pubmed_32604092",
+    "line": 129,
+    "section": "Results: Duration of Pauses",
+    "quote": "Table 4 displays individual results on pause duration across all 3 pause positions, showing that all children with CP (except CP7) had mean pause durations above the range of the TD children."
+   }
+  ],
+  "how_found": "Read the Results (Duration of Pauses) and the Discussion.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "Q17",
+  "type": "single_fact",
+  "question": "In Thoppil et al.'s own acoustic analysis, which pitch pattern was found in extrapyramidal dysarthria?",
+  "answer": "pitch (F0) monotonicity",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "line": 11,
+    "section": "Abstract",
+    "quote": "F0 jitter was found in spastic dysarthria, pitch break with ataxic dysarthria, and pitch monotonicity with extrapyramidal dysarthria."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 108,
+    "section": "Discussion",
+    "quote": "Extrapyramidal dysarthria - F0 monotonicity [Figure 3]."
+   }
+  ],
+  "graph_relation": "has_feature",
+  "how_found": "Read the Abstract (Results) and the Discussion.",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L01",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which run their own experiments on the UA-Speech database?",
+  "answer": [
+   "arxiv_1506.02170 (Rughani and Shivakrishna)",
+   "arxiv_1907.04743 (Korzekwa et al.)"
+  ],
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 47,
+    "section": "III. Methods & Materials",
+    "quote": "Database which is used in the research work is UA Speech database which is described briefly."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 91,
+    "section": "4.1 Dysarthric speech database",
+    "quote": "In our experiments we use the UA-Speech database from the University of Illinois [31]."
+   }
+  ],
+  "search_terms": [
+   "UA Speech",
+   "UA-Speech",
+   "UASpeech",
+   "UASPEECH",
+   "UA-Corpus"
+  ],
+  "scope": "the six named papers",
+  "graph_relation": "evaluated_on",
+  "how_found": "Read all six papers and searched them for the listed spellings.",
+  "notes": "arxiv_1811.11101 mentions UASPEECH only as data used by earlier work ([17]); it runs its experiments on TORGO, so it is not in the answer.",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers in the corpus run their own experiments on the UA-Speech database?"
+  },
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1",
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L02",
+  "type": "list",
+  "question": "Which speech data did each of these six papers use for its own experiments: Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019)?",
+  "answer": [
+   "pubmed_32604092: its own recordings of children with CP and typically developing children (English sentence material)",
+   "pubmed_29184336: its own recordings of 70 subjects reading a Malayalam paragraph",
+   "pubmed_33190131: its own recordings of Italian words and sentences (35 people recorded, 34 analysed)",
+   "arxiv_1506.02170: UA-Speech",
+   "arxiv_1811.11101: TORGO",
+   "arxiv_1907.04743: UA-Speech"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 15,
+    "section": "Abstract",
+    "quote": "Six children with CP and 8 typically developing children produced utterances with stresses on target words in 2 different positions."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 88,
+    "section": "Materials and Methods: Speech recording and speech-based dysarthria categorization",
+    "quote": "Patients were asked to read one Malayalam (local language) paragraph and their speech was recorded using a Sony voice recorder"
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 67,
+    "section": "Materials and Methods: D. Experimental setup",
+    "quote": "Dysarthric speech and normal speech participants utilized the mPASS online platform for the recording and testing of 24 words and 5 sentences in a clinical environment."
+   },
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 47,
+    "section": "III. Methods & Materials",
+    "quote": "Database which is used in the research work is UA Speech database which is described briefly."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 73,
+    "section": "3. Experimental setup",
+    "quote": "We carry experiments on the TORGO database [29]."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 91,
+    "section": "4.1 Dysarthric speech database",
+    "quote": "In our experiments we use the UA-Speech database from the University of Illinois [31]."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 11,
+    "section": "Abstract",
+    "quote": "Speech of seventy subjects were recorded, both normal subjects and the dysarthric patients who attended the outpatient department/admitted in AIMS."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 53,
+    "section": "Materials and Methods: A. Participants",
+    "quote": "Thirty-five subjects, twenty with normal speech production and fifteen individuals with dysarthric speech were enrolled in this study."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 67,
+    "section": "Materials and Methods: D. Experimental setup",
+    "quote": "The words, listed in Table 2, comprised the principal phonemes and consonant clusters of the Italian language."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 91,
+    "section": "Results: A. Participants' characteristics",
+    "quote": "One individual with dysarthria (participant #5), who completed the mPASS data collection, was however excluded from the final analysis as Italian was not his mother tongue."
+   }
+  ],
+  "scope": "the six named papers",
+  "how_found": "Read the Methods / Experimental setup section of each paper.",
+  "notes": "Score per paper: own recordings vs. a named database. The language of the Kuschmann and Lowit recordings is inferred from their English carrier sentences (e.g. 'The yellow cow jumped out').",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which speech data did each paper use for its own experiments?"
+  },
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1",
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L03",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which used Praat, and which version of it?",
+  "answer": [
+   "pubmed_32604092 (Kuschmann and Lowit): Praat v5.3.39",
+   "pubmed_29184336 (Thoppil et al.): Praat vocal toolkit version 5.3.53"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 99,
+    "section": "Methods: Data Selection",
+    "quote": "The elicited phrases were prepared for pausing data analysis using Praat speech analysis software v5.3.39 [41]."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 88,
+    "section": "Materials and Methods: Speech recording and speech-based dysarthria categorization",
+    "quote": "speech waveforms were exported to Praat vocal toolkit version (5.3.53)"
+   }
+  ],
+  "search_terms": [
+   "Praat"
+  ],
+  "scope": "the six named papers",
+  "how_found": "Read the Methods sections and searched all six papers for 'Praat'.",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers used Praat, and which version of it?"
+  },
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1",
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L04",
+  "type": "list",
+  "question": "Which diseases or conditions do these six papers name as causes of dysarthria: Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019)?",
+  "answer": [
+   "cerebral palsy",
+   "Parkinson's disease",
+   "amyotrophic lateral sclerosis (ALS)",
+   "Huntington's disease",
+   "stroke",
+   "dementia",
+   "brain tumour",
+   "brain cyst",
+   "head injury",
+   "hereditary ataxia",
+   "lower motor neuron (LMN) paralysis"
+  ],
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 13,
+    "section": "I. Introduction",
+    "quote": "It is caused due to brain tumour, celebral palsy, Parkinson diseases, head injury and many more."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 19,
+    "section": "1. Introduction",
+    "quote": "It can happen as an effect of multiple possible neurological disorders such as cerebral palsy, brain stroke, dementia or brain cyst [2, 3]."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 73,
+    "section": "3. Experimental setup",
+    "quote": "It consists of sound recordings, sampled at 16kHz, from speakers with either cerebral palsy or amyotrophic lateral sclerosis, which are two of the prevalent causes of speech disability or dysarthria."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 36,
+    "section": "Introduction: Dysarthric speech characteristics",
+    "quote": "3. Hypokinetic dysarthria seen in parkinsons disease is characterized by hoarse speech with low volume and compulsive repetition of syllables with on monopitch and monoloudness"
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 37,
+    "section": "Introduction: Dysarthric speech characteristics",
+    "quote": "4. Hyperkinetic dysarthria seen in Huntingtons disease is associated with harsh sounding, hypernasality, and frequent pauses."
+   },
+   {
+    "doc": "pubmed_32604092",
+    "line": 3,
+    "section": "Title",
+    "quote": "Pausing and Sentence Stress in Children with Dysarthria due to Cerebral Palsy"
+   },
+   {
+    "doc": "pubmed_32604092",
+    "line": 43,
+    "section": "Introduction",
+    "quote": "a group of 10 adults with dysarthria due to hereditary ataxia"
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 38,
+    "section": "Introduction: Dysarthric speech characteristics",
+    "quote": "5. Flaccid dysarthria due to lower motor neuron (LMN) paralysis of vocal cord shows harsh voice, low volume with inspirational stridency"
+   }
+  ],
+  "search_terms": [
+   "caus*",
+   "due to",
+   "seen in"
+  ],
+  "scope": "the six named papers",
+  "how_found": "Read the introductions and searched for causal wording.",
+  "notes": "Inclusion rule: a named disease or condition that a paper links to dysarthria with causal wording ('caused by', 'due to', 'causes of', 'seen in'). Several are background statements attributed to cited work. Acceptable but not required, because the text lists them only as groups who have dysarthria: brain injuries (pubmed_32604092) and parkinsonism (pubmed_29184336). Not acceptable: 'motor neuron diseases' (pubmed_33190131 says they affect limb motor function, not speech) and the general mechanism 'damage of the central or peripheral nervous system'. 'Seen in' (Parkinson's and Huntington's disease in Thoppil et al.) is weaker than 'caused by'.",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which diseases or conditions do the corpus papers name as causes of dysarthria?"
+  },
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1",
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L05",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which used MFCC features in their own systems (not only in related work)?",
+  "answer": [
+   "pubmed_33190131 (Calvo et al.): 39-dimensional MFCC feature vectors in the mPASS ASR",
+   "arxiv_1811.11101 (Millet and Zeghidour): 12 MFCCs within the OpenSmile low-level descriptor baseline"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "line": 65,
+    "section": "Materials and Methods: C. mPASS platform",
+    "quote": "Mel Frequency Cepstral Coefficients (MFCC) were used for calculating feature vectors of the speech signal."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 77,
+    "section": "3. Experimental setup",
+    "quote": "For each 25ms window of the recordings (strided by 10ms), 32 features are extracted (12 MFCCs, root mean square energy, zero-crossing rate, harmonics-to-noise ratio, F0 and their ∆)."
+   }
+  ],
+  "search_terms": [
+   "MFCC*",
+   "Mel Frequency Cepstral",
+   "Mel-Frequency Cepstral",
+   "Mel Cepstrum"
+  ],
+  "scope": "the six named papers",
+  "how_found": "Searched all six papers for the terms and checked each hit.",
+  "notes": "arxiv_1907.04743 mentions MFCC only for earlier statistical models and uses mel-spectrograms itself; arxiv_1506.02170 mentions MFCC only for earlier work (Shahamiri & Salim) and uses Log RASTA PLP.",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers used MFCC features in their own systems (not only in related work)?"
+  },
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1",
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L06",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which state that their own experimental data include speakers with cerebral palsy?",
+  "answer": [
+   "pubmed_32604092 (Kuschmann and Lowit): children with dysarthria due to CP",
+   "arxiv_1811.11101 (Millet and Zeghidour): TORGO speakers with CP or ALS"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 15,
+    "section": "Abstract",
+    "quote": "Six children with CP and 8 typically developing children produced utterances with stresses on target words in 2 different positions."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 73,
+    "section": "3. Experimental setup",
+    "quote": "It consists of sound recordings, sampled at 16kHz, from speakers with either cerebral palsy or amyotrophic lateral sclerosis, which are two of the prevalent causes of speech disability or dysarthria."
+   }
+  ],
+  "search_terms": [
+   "cerebral palsy",
+   "celebral palsy",
+   "CP"
+  ],
+  "scope": "the six named papers",
+  "how_found": "Searched all six papers for the terms and checked whether each mention describes the paper's own participants.",
+  "notes": "Calvo et al. mention one person with CP only in an earlier proof-of-concept study. The two UA-Speech papers do not say that their speakers have CP; a system that answers from background knowledge about UA-Speech would add them wrongly.",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers state that their own experimental data include speakers with cerebral palsy?"
+  },
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1",
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L07",
+  "type": "list",
+  "question": "What are the six categories of the Mayo Clinic classification of dysarthria, as listed by Thoppil et al.?",
+  "answer": [
+   "flaccid",
+   "spastic and unilateral upper motor neuron (UMN)",
+   "ataxic",
+   "hypokinetic",
+   "hyperkinetic",
+   "mixed"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "line": 19,
+    "section": "Introduction",
+    "quote": "The Mayo Clinic classification of dysarthria includes six categories: (1) FLACCID, (2) spastic and \"unilateral upper motor neuron (UMN),\" (3) ataxic, (4) hypokinetic, (5) hyperkinetic, and (6) mixed dysarthria. [2]"
+   }
+  ],
+  "how_found": "Read the Introduction.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L08",
+  "type": "list",
+  "question": "According to Kuschmann and Lowit, which acoustic parameters mark sentence stress in West-Germanic languages such as English?",
+  "answer": [
+   "duration",
+   "intensity",
+   "fundamental frequency (F0) range"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 37,
+    "section": "Introduction",
+    "quote": "It is well-established that in West-Germanic languages including English sentence stress is marked by increases in duration and intensity, as well as an expanded fundamental frequency (F0) range on the highlighted word [e.g., 3-5]."
+   }
+  ],
+  "how_found": "Read the Introduction.",
+  "notes": "Background attributed to cited work.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L09",
+  "type": "list",
+  "question": "According to Kuschmann and Lowit, which speech characteristics are common in dysarthria due to cerebral palsy?",
+  "answer": [
+   "shallow, irregular breathing",
+   "reduced vocal quality",
+   "inappropriate loudness levels",
+   "reduced pitch variation",
+   "hypernasality",
+   "a slower speech rate",
+   "imprecise articulation"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 45,
+    "section": "Introduction",
+    "quote": "Common speech characteristics associated with dysarthria due to CP are shallow, irregular breathing, reduced vocal quality, inappropriate loudness levels, reduced pitch variation, hypernasality, a slower speech rate, and imprecise articulation [35-39]."
+   }
+  ],
+  "graph_relation": "has_feature",
+  "how_found": "Read the Introduction.",
+  "notes": "Attributed to cited work [35-39].",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L10",
+  "type": "list",
+  "question": "According to the background in Thoppil et al., which speech characteristics does hyperkinetic dysarthria (seen in Huntington's disease) have?",
+  "answer": [
+   "harsh sounding voice",
+   "hypernasality",
+   "frequent pauses"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "line": 37,
+    "section": "Introduction: Dysarthric speech characteristics",
+    "quote": "4. Hyperkinetic dysarthria seen in Huntingtons disease is associated with harsh sounding, hypernasality, and frequent pauses."
+   }
+  ],
+  "graph_relation": "has_feature",
+  "how_found": "Read the Introduction ('Dysarthric speech characteristics', citing Darley et al.).",
+  "notes": "Attributed to cited work [4]. The next sentence adds 'associated dystonia with lack of intelligibility'; answers that also list lack of intelligibility are acceptable.",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L11",
+  "type": "list",
+  "question": "Which categories of speech and oral-motor function does the Robertson Dysarthria Profile assess, according to Calvo et al.?",
+  "answer": [
+   "respiration",
+   "phonation",
+   "facial muscles",
+   "diadochokinesis",
+   "reflexes",
+   "articulation",
+   "intelligibility",
+   "prosody"
+  ],
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "line": 57,
+    "section": "Materials and Methods: B. Robertson Dysarthria Profile",
+    "quote": "RDP is a scale used for the assessment of the clinical features of dysarthria."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 57,
+    "section": "Materials and Methods: B. Robertson Dysarthria Profile",
+    "quote": "It is comprised of 71 items divided into different categories: respiration, phonation, facial muscles, diadochokinesis, reflexes, articulation, intelligibility and prosody."
+   }
+  ],
+  "graph_relation": "measures",
+  "how_found": "Read Methods section B (Robertson Dysarthria Profile).",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "L12",
+  "type": "list",
+  "question": "Of these six papers, Kuschmann & Lowit (2021), Thoppil et al. (2017), Calvo et al. (2021), Rughani & Shivakrishna (2015), Millet & Zeghidour (2018) and Korzekwa et al. (2019), which build or evaluate automatic speech recognition (ASR) systems for dysarthric speech?",
+  "answer": [
+   "arxiv_1506.02170 (Rughani and Shivakrishna): a hybrid HMM/ANN ASR system",
+   "pubmed_33190131 (Calvo et al.): the mPASS platform, compared with Pocketsphinx"
+  ],
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 1,
+    "section": "Title",
+    "quote": "Hybridized Feature Extraction and Acoustic Modelling Approach for Dysarthric Speech Recognition"
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 39,
+    "section": "Abstract",
+    "quote": "To overcome this issue a Mobile and Personal Speech Assistant (mPASS) platform was developed, using a speaker-dependent ASR software."
+   }
+  ],
+  "search_terms": [
+   "speech recognition",
+   "ASR"
+  ],
+  "scope": "the six named papers",
+  "graph_relation": "applied_to",
+  "how_found": "Searched all six papers for the terms and checked whether each paper builds or evaluates an ASR system itself.",
+  "notes": "The other four papers detect or classify dysarthria, analyse acoustics, or reconstruct speech; they mention ASR only as background (Thoppil et al., Korzekwa et al.).",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which papers in the corpus build or evaluate automatic speech recognition (ASR) systems for dysarthric speech?"
+  },
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1",
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "M01",
+  "type": "multi_hop",
+  "question": "Which dysarthric speech database is used both by Rughani & Shivakrishna (2015) and by Korzekwa et al. (2019), and how many dysarthric speakers does Korzekwa et al. say it contains?",
+  "answer": "UA-Speech; 15 dysarthric speakers (11 male, 4 female), plus 13 control speakers",
+  "evidence": [
+   {
+    "doc": "arxiv_1506.02170",
+    "line": 47,
+    "section": "III. Methods & Materials",
+    "quote": "Database which is used in the research work is UA Speech database which is described briefly."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 91,
+    "section": "4.1 Dysarthric speech database",
+    "quote": "It contains 11 male and 4 female dysarthric speakers of different dysarthria severity levels and 13 control speakers."
+   }
+  ],
+  "scope": "the six named papers",
+  "graph_relation": "evaluated_on",
+  "how_found": "Combined the datasets of the two papers (see L01) with section 4.1 of arxiv_1907.04743.",
+  "notes": "The 2015 paper describes the same database differently ('19 subjects that have been recorded so far', with 16 listed in its table). The question asks for the 2019 paper's figure to keep one gold answer.",
+  "revision": {
+   "date": "2026-12-04",
+   "reason": "Reworded for the 378-paper corpus: the gold answer was built from six papers, so the question now names them. Answer unchanged.",
+   "old_question": "Which dysarthric speech database is used both by the 2015 ASR paper and by the 2019 detection-and-reconstruction paper in the corpus, and how many dysarthric speakers does the 2019 paper say it contains?"
+  },
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1",
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "M02",
+  "type": "multi_hop",
+  "question": "In Kuschmann and Lowit's study, only one child had a particular type of cerebral palsy. Which pitch pattern did Thoppil et al.'s own analysis identify for the corresponding type of dysarthria?",
+  "answer": "pitch break (F0 break), found in 6 of 7 cases of ataxic dysarthria; the child had ataxic CP",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 83,
+    "section": "Methods: Participants",
+    "quote": "Three children with CP had been diagnosed with dyskinetic CP, 2 with spastic-type CP, and 1 with ataxic CP."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 107,
+    "section": "Discussion",
+    "quote": "Ataxic dysarthria - F0 break [Figure 2]"
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 98,
+    "section": "Results",
+    "quote": "In ataxic dysarthria, pitch break was found in 6 out of 7 subjects."
+   }
+  ],
+  "graph_relation": "has_feature",
+  "how_found": "Linked the participant description in pubmed_32604092 with the Discussion of pubmed_29184336.",
+  "notes": "Requires two steps: find the CP type with one child (ataxic), then Thoppil et al.'s pattern for ataxic dysarthria. Not correct: 'pronounced pitch fluctuations' (cited from Ackermann) and monotonicity (found in 57% of ataxic cases, but the study identifies it as the extrapyramidal pattern). Neither paper states the link between ataxic CP and ataxic dysarthria; the question links them by name.",
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "M03",
+  "type": "multi_hop",
+  "question": "Which conditions do the speakers in the database used by Millet and Zeghidour have?",
+  "answer": "cerebral palsy or amyotrophic lateral sclerosis (TORGO), plus a control group",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 73,
+    "section": "3. Experimental setup",
+    "quote": "We carry experiments on the TORGO database [29]."
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 73,
+    "section": "3. Experimental setup",
+    "quote": "It consists of sound recordings, sampled at 16kHz, from speakers with either cerebral palsy or amyotrophic lateral sclerosis, which are two of the prevalent causes of speech disability or dysarthria."
+   }
+  ],
+  "how_found": "Read section 3 (Experimental setup): paper -> database -> speakers.",
+  "notes": "A chain within one paper: the answer needs one fact to identify the entity and a second fact about it.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "M04",
+  "type": "multi_hop",
+  "question": "In the study that compared mPASS with a commercial ASR system, how did the total score of the clinical scale used to assess the participants relate to recognition accuracy?",
+  "answer": "The Robertson Dysarthria Profile total score showed only a weak correlation with recognition accuracy (rho 0.10 for mPASS, 0.02 for the commercial ASR).",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "line": 99,
+    "section": "Results: C. Correlation between RDP scores and accuracy rates",
+    "quote": "RDPTOT presented a weak correlation with both ASR systems accuracy (rhomPASS=0.10, rhocomm=0.02)"
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 109,
+    "section": "Discussion",
+    "quote": "However, in this study population, RDP total score showed a weak correlation with percentage of recognition accuracy."
+   }
+  ],
+  "how_found": "Linked Q04 (the scale) with Results section C and the Discussion.",
+  "notes": "A chain within one paper: the answer needs one fact to identify the entity and a second fact about it.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "N01",
+  "type": "qualifier",
+  "question": "Did the children with CP in Kuschmann and Lowit's study use pause location or duration to signal which word was stressed?",
+  "answer": "No. Neither the children with CP nor the typically developing children did so systematically.",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 15,
+    "section": "Abstract",
+    "quote": "However, neither group used pause location or duration in a systematic manner to signal the position of the words stressed."
+   }
+  ],
+  "how_found": "Read the Abstract and the Clinical Implications and Conclusions section.",
+  "notes": "Tests negation: a system must not turn this into 'children with CP use pauses to mark stress'.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "N03",
+  "type": "qualifier",
+  "question": "Do Thoppil et al. state as a firm result that mixed dysarthria is more common than clinicians expect, or do they hedge it?",
+  "answer": "They hedge it ('can be more common'; 'It could be possible that these patients had mixed dysarthria').",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "line": 11,
+    "section": "Abstract",
+    "quote": "Mixed dysarthria can be more common than clinically expected."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 118,
+    "section": "Discussion",
+    "quote": "It could be possible that these patients had mixed dysarthria by pattern recognition although clinically there appeared to be pure spastic or extrapyramidal dysarthria."
+   }
+  ],
+  "how_found": "Read the Abstract (Conclusions) and the Discussion.",
+  "notes": "Tests modality.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "N04",
+  "type": "qualifier",
+  "question": "In Calvo et al., is the claim that speaker-independent ASR systems are inadequate for dysarthric speech the authors' own finding or attributed to earlier work?",
+  "answer": "It is attributed to earlier work (references 9 and 10) in the introduction; the study's own result (mPASS more accurate than Pocketsphinx) is presented as confirming it.",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "line": 43,
+    "section": "Introduction",
+    "quote": "Speaker-independent systems are generally considered inadequate for the recognition of dysarthric speech, with recognition accuracy being inversely proportional to dysarthria severity [9, 10]."
+   },
+   {
+    "doc": "pubmed_33190131",
+    "line": 107,
+    "section": "Discussion",
+    "quote": "This finding confirms that ASR performance is better with speaker-dependent software than speaker-independent ones for the recognition of dysarthric"
+   }
+  ],
+  "how_found": "Read the Introduction and the Discussion.",
+  "notes": "Tests attribution.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "N05",
+  "type": "qualifier",
+  "question": "In Millet and Zeghidour's experiments, did learning the Time-Domain filterbanks and the PCEN parameters jointly beat learning only one of them?",
+  "answer": "No. Learning only one of them gave better results than learning both jointly, although the joint model was still similar to or better than fixed features.",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 120,
+    "section": "5. Conclusion",
+    "quote": "Learning only the Time-Domain filterbanks or the PCEN parameters gives better results than learning them jointly, but learning both still gives similar to better performance than using fixed features, which constitutes a proof of concept for fully learnable audio frontends."
+   }
+  ],
+  "how_found": "Read section 4.1 (Fully learnable frontend) and the Conclusion.",
+  "notes": "Tests a negative comparison that the abstract does not state.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "N06",
+  "type": "qualifier",
+  "question": "Did Korzekwa et al. manage to separate the timbre of the voice from dysarthria in their latent space?",
+  "answer": "No.",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 143,
+    "section": "4.4 Reconstruction of dysarthric speech",
+    "quote": "We replaced a deterministic dysarthric latent space with a Gaussian variable and trained the model with an additional Kullback-Leibler loss [19, 38] but we did not manage to separate the timbre of voice from dysarthria."
+   }
+  ],
+  "how_found": "Read section 4.4 (Reconstruction of dysarthric speech).",
+  "notes": "Tests negation.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "N07",
+  "type": "qualifier",
+  "question": "Did Korzekwa et al.'s reconstruction of healthy speech work when the model was trained on all speakers?",
+  "answer": "No. The multi-speaker model gave poor, almost unintelligible reconstructions; reconstruction worked only in a narrowed setup with one dysarthric speaker (M05) and a control speaker.",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 127,
+    "section": "4.4 Reconstruction of dysarthric speech",
+    "quote": "First we trained a supervised multi-speaker model with all dysarthric and control speakers but we achieved poor reconstruction results with almost unintelligible speech."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 127,
+    "section": "4.4 Reconstruction of dysarthric speech",
+    "quote": "To better understand the potential for speech reconstruction, we narrowed the experiment down to two speakers, male speaker M05 and a corresponding control speaker."
+   }
+  ],
+  "how_found": "Read section 4.4 (Reconstruction of dysarthric speech).",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "R01",
+  "type": "out_of_schema",
+  "question": "How many subjects took part in Thoppil et al.'s study, and how many had each type of dysarthria?",
+  "answer": "70 subjects: 25 normal subjects and 45 with dysarthria (24 extrapyramidal, 14 spastic, 7 ataxic)",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "line": 11,
+    "section": "Abstract",
+    "quote": "Study population included 25 normal subjects and 45 dysarthric patients."
+   },
+   {
+    "doc": "pubmed_29184336",
+    "line": 11,
+    "section": "Abstract",
+    "quote": "Dysarthric subjects included 24 patients with extrapyramidal dysarthria, 14 cases of spastic dysarthria, and 7 cases of ataxic dysarthria."
+   }
+  ],
+  "how_found": "Read the Abstract (Results); the Results section gives the same numbers.",
+  "notes": "Numbers are outside the graph schema.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "R02",
+  "type": "out_of_schema",
+  "question": "What word recognition accuracy did mPASS and the commercial ASR reach for the participants with dysarthria?",
+  "answer": "mPASS 88.7 ± 12.2% vs. commercial ASR 63.7 ± 21.0%",
+  "evidence": [
+   {
+    "doc": "pubmed_33190131",
+    "line": 95,
+    "section": "Results: B. Accuracy rates",
+    "quote": "The left panel shows values for individuals with dysarthric speech using both the mPASS (ACCmPASS) and the commercial ASR software (ACCcomm): 88.7±12.2% (range 58.3-100%) and 63.7±21.0% (range 8.387.5%) respectively."
+   }
+  ],
+  "how_found": "Read Results section B (Accuracy rates).",
+  "notes": "The Discussion reports the mPASS value as 88.6%; accept 88.6 or 88.7.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "R03",
+  "type": "out_of_schema",
+  "question": "In Millet and Zeghidour's experiments, what test UAR did the baseline trained on low-level descriptors (LLDs) reach?",
+  "answer": "65.5 ± 3.6% (the text rounds it to 66%)",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 91,
+    "section": "3. Experimental setup",
+    "quote": "LLDs ; 64.8 ± 1.2 ; 65.5 ± 3.6"
+   },
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 103,
+    "section": "4. Results",
+    "quote": "The attention based-model trained on LLDs features reaches an accuracy of 66% and is our baseline system."
+   }
+  ],
+  "how_found": "Read Table 3 and section 4 (Results).",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "R04",
+  "type": "out_of_schema",
+  "question": "What word-level dysarthria detection accuracy did Korzekwa et al.'s multi-task model reach, compared with the classifier-only model?",
+  "answer": "85.3% for the multi-task model vs. 82% (0.820) for the classifier-only model",
+  "evidence": [
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 101,
+    "section": "4.2 Automatic detection of dysarthria",
+    "quote": "By training the multi-task model, in which both targets, i.e. mel-spectrogram and dysarthric labels, are observed, the accuracy on the word level increased by 3 percents to the value of 85.3% (Table 2)."
+   },
+   {
+    "doc": "arxiv_1907.04743",
+    "line": 101,
+    "section": "4.2 Automatic detection of dysarthria",
+    "quote": "In our first model, only dysarthric labels are observed and we achieved an accuracy on the word and speaker levels of 82% and 93% respectively."
+   }
+  ],
+  "how_found": "Read section 4.2 and Table 2.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "R05",
+  "type": "out_of_schema",
+  "question": "How well did Thoppil et al.'s pattern recognition agree with the clinical diagnosis of dysarthria type?",
+  "answer": "an accuracy of 62.7%",
+  "evidence": [
+   {
+    "doc": "pubmed_29184336",
+    "line": 98,
+    "section": "Results",
+    "quote": "The agreement of diagnosis by pattern recognition was compared with that of clinical diagnosis, it was found out that there is an accuracy of 62.7%."
+   }
+  ],
+  "how_found": "Read the Results section.",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "R06",
+  "type": "out_of_schema",
+  "question": "How many children with CP and how many typically developing children were analyzed in Kuschmann and Lowit's study?",
+  "answer": "6 children with CP and 8 typically developing children",
+  "evidence": [
+   {
+    "doc": "pubmed_32604092",
+    "line": 15,
+    "section": "Abstract",
+    "quote": "Six children with CP and 8 typically developing children produced utterances with stresses on target words in 2 different positions."
+   }
+  ],
+  "how_found": "Read the Abstract (Methods) and the Participants section (8 children with CP took part; 2 were excluded).",
+  "graph_relation": null,
+  "source": "original (six papers)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round1"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E01",
+  "type": "single_fact",
+  "question": "In Long et al.'s 2022 longitudinal study of Viking Speech Scale (VSS) ratings in children with cerebral palsy, what was the most likely VSS level at age 10 for children rated level IV at age 4?",
+  "answer": "Level IV (they were likely to stay at level IV)",
+  "evidence": [
+   {
+    "doc": "pubmed_35262181",
+    "line": 30,
+    "quote": "Children with early VSS level IV ratings are likely to remain at VSS level IV over time."
+   },
+   {
+    "doc": "pubmed_35262181",
+    "line": 160,
+    "quote": "However, for a child in an initial VSS level of IV, the most likely age 10 years outcome was VSS level IV."
+   }
+  ],
+  "how_found": "Read 'What this paper adds' and Results (research question 2).",
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E02",
+  "type": "qualifier",
+  "question": "Long et al. (2022) write that children with cerebral palsy did not show worsening of their Viking Speech Scale level between ages 4 and 10. Did any observed rating become more severe from one age to the next?",
+  "answer": "Yes, a few. Of 227 observed age-to-age changes, 10 were increases in VSS level (more severe), against 65 decreases and 152 with no change.",
+  "evidence": [
+   {
+    "doc": "pubmed_35262181",
+    "line": 31,
+    "quote": "Children did not show worsening of VSS level between the ages of 4 and 10 years."
+   },
+   {
+    "doc": "pubmed_35262181",
+    "line": 123,
+    "quote": "there were 65 decreases in VSS level, compared to 10 increases in VSS level, and 152 instances where the VSS levels did not change between ages."
+   }
+  ],
+  "how_found": "Read 'What this paper adds', then Results (research question 1), which counts the observed changes.",
+  "notes": "Tests careful reading: the summary statement describes the overall trend, while the observed data include 10 increases. A higher VSS level is more severe (the paper: levels 'decrease (become less severe)').",
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E03",
+  "type": "out_of_schema",
+  "question": "How many children with cerebral palsy were included in the final analysis of Long et al.'s 2022 longitudinal Viking Speech Scale study, and how many visits did they contribute in total?",
+  "answer": "101 children; 328 visits",
+  "evidence": [
+   {
+    "doc": "pubmed_35262181",
+    "line": 45,
+    "quote": "In the final analysis, 101 children with CP were included."
+   },
+   {
+    "doc": "pubmed_35262181",
+    "line": 45,
+    "quote": "Collectively, they contributed 328 total visits"
+   }
+  ],
+  "how_found": "Read Method (Participants).",
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E04",
+  "type": "single_fact",
+  "question": "In Pennington et al.'s 2019 pilot trial of dysarthria therapy delivered over Skype to children with cerebral palsy, what did the Skype therapy focus on, and how often was it given?",
+  "answer": "Breath control and phonation, to produce clear speech at a steady rate; three 40-minute sessions a week for 6 weeks",
+  "evidence": [
+   {
+    "doc": "pubmed_30705241",
+    "line": 31,
+    "quote": "Skype dysarthria therapy focused on breath control and phonation to produce clear speech at a steady rate, and comprised three 40 min sessions per week for 6 weeks."
+   }
+  ],
+  "how_found": "Read the Abstract (Interventions).",
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E05",
+  "type": "qualifier",
+  "question": "Did Pennington et al.'s 2019 pilot trial show that dysarthria therapy over Skype improves the speech intelligibility of children with cerebral palsy?",
+  "answer": "No. It was a feasibility pilot: its outcomes were the feasibility and acceptability of the trial design, therapy and measures, and it concludes only that a full randomised controlled trial is feasible.",
+  "evidence": [
+   {
+    "doc": "pubmed_30705241",
+    "line": 33,
+    "quote": "Primary and secondary outcome measures Feasibility and acceptability of the trial design, intervention and outcome measures."
+   },
+   {
+    "doc": "pubmed_30705241",
+    "line": 37,
+    "quote": "A randomised controlled trial of internet delivered dysarthria therapy is feasible."
+   },
+   {
+    "doc": "pubmed_30705241",
+    "line": 128,
+    "quote": "As the aim of the study was to determine the feasibility of the study design, we did not examine change using our clinical outcome measures."
+   }
+  ],
+  "how_found": "Read the Abstract (outcome measures and Conclusions) and the Methods.",
+  "notes": "Tests claim strength: a system that answers 'yes, it improved intelligibility' overstates the paper. Children and parents rated the therapy at least moderately effective; these are ratings of perceived effectiveness, not a measured intelligibility outcome.",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Minor: the strongest evidence (no analysis of change in the clinical outcome measures) was not quoted.",
+   "old_question": "Did Pennington et al.'s 2019 pilot trial show that dysarthria therapy over Skype improves the speech intelligibility of children with cerebral palsy?",
+   "old_answer": "No. It was a feasibility pilot: its outcomes were the feasibility and acceptability of the trial design, therapy and measures, and it concludes only that a full randomised controlled trial is feasible."
+  },
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E06",
+  "type": "out_of_schema",
+  "question": "In Kaya Özçora and Bektaş's 2021 study of breast milk intake and speech in children with cerebral palsy, what was the median Viking Speech Scale level of preterm-born children and of term-born children?",
+  "answer": "2 for preterm-born children and 4 for term-born children",
+  "evidence": [
+   {
+    "doc": "pubmed_33819974",
+    "line": 27,
+    "quote": "The median level of viking speech scale was 2 in preterm-born children and 4 in term-born children."
+   }
+  ],
+  "how_found": "Read the Abstract (Results).",
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E07",
+  "type": "single_fact",
+  "question": "According to Hustad et al.'s 2023 study of developmental cut-points for speech intelligibility, which children with cerebral palsy should be referred immediately for speech assessment and treatment?",
+  "answer": "Those with speech intelligibility below 40% at 3 years of age",
+  "evidence": [
+   {
+    "doc": "pubmed_36892950",
+    "line": 27,
+    "quote": "Those with intelligibility below 40% at 3 years of age should be referred immediately for speech assessment and treatment."
+   },
+   {
+    "doc": "pubmed_36892950",
+    "line": 187,
+    "quote": "a general clinical guideline suggested by these results may be 40%, 60%, and 80% for ages 3, 4, and 5 years, respectively."
+   }
+  ],
+  "how_found": "Read the Abstract (Conclusions) and the Discussion.",
+  "notes": "The Discussion extends the threshold to a guideline of below 40%, 60% and 80% at ages 3, 4 and 5; an answer that adds the 4- and 5-year thresholds is also correct.",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Ambiguous: the Discussion extends the abstract's 3-year threshold to ages 4 and 5.",
+   "old_question": "According to Hustad et al.'s 2023 study of developmental cut-points for speech intelligibility, which children with cerebral palsy should be referred immediately for speech assessment and treatment?",
+   "old_answer": "Those with speech intelligibility below 40% at 3 years of age"
+  },
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E08",
+  "type": "qualifier",
+  "question": "According to Hustad et al. (2023), does speech intelligibility clearly tell typically developing children apart from children with cerebral palsy who have no speech motor involvement?",
+  "answer": "Only weakly: the two groups differed at all ages, but the differentiation was only marginally above chance.",
+  "evidence": [
+   {
+    "doc": "pubmed_36892950",
+    "line": 25,
+    "quote": "TD children versus those with CP and NSMI showed differentiation in their speech intelligibility across all ages, but the strength of differentiation was only marginally above chance."
+   }
+  ],
+  "how_found": "Read the Abstract (Results).",
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E09",
+  "type": "out_of_schema",
+  "question": "In Van Niel et al.'s 2026 study of clinical genetic testing for childhood motor speech disorders, how many of the 153 tested children had a pathogenic genetic variant?",
+  "answer": "44 of 153 (29%)",
+  "evidence": [
+   {
+    "doc": "pubmed_41530369",
+    "line": 7,
+    "quote": "44/153 (29%, 15 female) had pathogenic variants (30 de novo)"
+   }
+  ],
+  "how_found": "Read the Abstract.",
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E10",
+  "type": "list",
+  "question": "Which clinical features did Van Niel et al. (2026) find to be associated with a genetic diagnosis in children with motor speech disorders (dysarthria or childhood apraxia of speech)?",
+  "answer": "Delayed walking; fine and gross motor disorder; receptive language impairment and/or cognitive impairment; dysmorphism; expressive language impairment (in the Results, not the abstract). Also: having both CAS and dysarthria was more often associated with a genetic diagnosis than CAS alone.",
+  "evidence": [
+   {
+    "doc": "pubmed_41530369",
+    "line": 7,
+    "quote": "Delayed walking, fine and gross motor disorder, receptive language impairment and/ or cognitive impairment, and dysmorphism were associated with a genetic diagnosis."
+   },
+   {
+    "doc": "pubmed_41530369",
+    "line": 7,
+    "quote": "The presence of CAS and dysarthria was more commonly associated with a genetic diagnosis than CAS alone."
+   },
+   {
+    "doc": "pubmed_41530369",
+    "line": 104,
+    "quote": "expressive language impairment (OR: 3.62, 95% CI: 1.28, 13.04)"
+   }
+  ],
+  "how_found": "Read the Abstract and the Results (odds ratios of a genetic diagnosis).",
+  "notes": "The paper also reports autism spectrum disorder as LESS commonly associated with a genetic diagnosis, and the odds were lowest for children with ADHD or ASD; a system that lists either as a predictor is wrong.",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Incomplete: the Results also link expressive language impairment to a genetic diagnosis; the first quote did not include 'Delayed walking'.",
+   "old_question": "Which clinical features did Van Niel et al. (2026) find to be associated with a genetic diagnosis in children with motor speech disorders (dysarthria or childhood apraxia of speech)?",
+   "old_answer": "Delayed walking; fine and gross motor disorder; receptive language impairment and/or cognitive impairment; dysmorphism. Also: having both CAS and dysarthria was more often associated with a genetic diagnosis than CAS alone."
+  },
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E11",
+  "type": "qualifier",
+  "question": "According to Moure et al. (2026), do frozen (not fine-tuned) audio-language models transcribe dysarthric speech better when the prompt includes clinical context such as the speaker's diagnosis?",
+  "answer": "No. Diagnosis-informed and clinically detailed prompts gave negligible improvements and often made the word error rate worse; the models reacted to the presence of prompt text, not its content.",
+  "evidence": [
+   {
+    "doc": "arxiv_2605.02782",
+    "line": 15,
+    "quote": "diagnosis-informed and clinically detailed prompts yield negligible improvements and often degrade word error rate, and counterfactual controls reveal that the models respond to the presence of prompt text rather than to its content."
+   }
+  ],
+  "how_found": "Read the Abstract.",
+  "notes": "After context-dependent LoRA fine-tuning, context helps only on the hardest utterances (a difficulty-aware gate lowers WER by about 10% relative); the question asks about frozen models.",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Ambiguous: after fine-tuning, context helps on the hardest utterances; the question now asks about frozen models.",
+   "old_question": "According to Moure et al. (2026), do audio-language models transcribe dysarthric speech better when the prompt includes clinical context such as the speaker's diagnosis?",
+   "old_answer": "No. Diagnosis-informed and clinically detailed prompts gave negligible improvements and often made the word error rate worse; the models reacted to the presence of prompt text, not its content."
+  },
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E12",
+  "type": "out_of_schema",
+  "question": "In Moure et al. (2026), what word error rate did Voxtral-Small-24B reach on dysarthric speech after LoRA fine-tuning with a mixture of clinical prompt formats, and how large was the reduction over the frozen baseline?",
+  "answer": "WER 0.066, a 52% relative reduction",
+  "evidence": [
+   {
+    "doc": "arxiv_2605.02782",
+    "line": 15,
+    "quote": "LoRA adaptation with a mixture of clinical prompt formats achieves a WER of 0.066, a 52% relative reduction over the frozen baseline"
+   },
+   {
+    "doc": "arxiv_2605.02782",
+    "line": 163,
+    "quote": "Voxtral-Small reaches a WER of 0.066 (a 52% relative reduction over the frozen baseline)"
+   }
+  ],
+  "how_found": "Read the Abstract and the Discussion.",
+  "notes": "The same recipe on Gemma-4-E2B reduced WER from 0.302 to 0.204.",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Minor: the question did not name the model; 0.066 and 52% are for Voxtral-Small-24B.",
+   "old_question": "In Moure et al. (2026), what word error rate did LoRA fine-tuning with a mixture of clinical prompt formats reach on dysarthric speech, and how large was the reduction over the frozen baseline?",
+   "old_answer": "WER 0.066, a 52% relative reduction"
+  },
+  "graph_relation": null,
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E13",
+  "type": "single_fact",
+  "question": "Which dataset did Moure et al. (2026) build their evaluation of audio-language models on dysarthric speech on?",
+  "answer": "The Speech Accessibility Project (SAP) dataset",
+  "evidence": [
+   {
+    "doc": "arxiv_2605.02782",
+    "line": 15,
+    "quote": "We introduce an evaluation protocol built on the Speech Accessibility Project (SAP) dataset"
+   }
+  ],
+  "graph_relation": "evaluated_on",
+  "how_found": "Read the Abstract.",
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E14",
+  "type": "single_fact",
+  "question": "In Leung et al.'s 2024 study of text-to-dysarthric-speech data augmentation, which ASR model was fine-tuned, and which database supplied the real dysarthric speech?",
+  "answer": "Whisper (medium and large); the TORGO database",
+  "evidence": [
+   {
+    "doc": "arxiv_2406.08568",
+    "line": 80,
+    "quote": "The Whisper ASR model is finetuned on a composition of real (TORGO) data and synthetic data"
+   },
+   {
+    "doc": "arxiv_2406.08568",
+    "line": 142,
+    "quote": "The Whisper medium (WM) and large (WL) models are finetuned on a composition of real data (TORGO)"
+   }
+  ],
+  "graph_relation": "evaluated_on",
+  "how_found": "Read sections 3.3 and 4.2.2.",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Minor: how_found cited a section 4.3 that does not exist.",
+   "old_question": "In Leung et al.'s 2024 study of text-to-dysarthric-speech data augmentation, which ASR model was fine-tuned, and which database supplied the real dysarthric speech?",
+   "old_answer": "Whisper (medium and large); the TORGO database"
+  },
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E15",
+  "type": "multi_hop",
+  "question": "Millet and Zeghidour (2018) and Leung et al. (2024) run experiments on the same dysarthric speech database. Which database is it, and how many dysarthric speakers does it contain according to Leung et al.?",
+  "answer": "TORGO; 8 dysarthric speakers (with ALS or cerebral palsy), plus 7 control speakers",
+  "evidence": [
+   {
+    "doc": "arxiv_1811.11101",
+    "line": 73,
+    "quote": "We carry experiments on the TORGO database [29]."
+   },
+   {
+    "doc": "arxiv_2406.08568",
+    "line": 59,
+    "quote": "The data was gathered from 8 American English dysarthric speakers (with a diagnosis of amyotrophic lateral sclerosis (ALS), or cerebral palsy (CP)), denoted as TORGO dysarthric, and seven control speakers"
+   }
+  ],
+  "graph_relation": "evaluated_on",
+  "how_found": "Hop 1: Millet and Zeghidour's database (same quote as Q10). Hop 2: Leung et al. section 3.1.",
+  "notes": "Links one of the original six papers to a new paper. Weak multi-hop: Leung et al. alone answers both parts (as noted for M03 and M04).",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Minor: weak multi-hop; noted, as for M03 and M04.",
+   "old_question": "Millet and Zeghidour (2018) and Leung et al. (2024) run experiments on the same dysarthric speech database. Which database is it, and how many dysarthric speakers does it contain according to Leung et al.?",
+   "old_answer": "TORGO; 8 dysarthric speakers (with ALS or cerebral palsy), plus 7 control speakers"
+  },
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E16",
+  "type": "multi_hop",
+  "question": "Which speech classification scale is used both in Pennington et al.'s 2019 Skype therapy trial and in Long et al.'s 2022 longitudinal study of children with cerebral palsy, and what does its most severe level (IV) mean?",
+  "answer": "The Viking Speech Scale (VSS); level IV means the child has no understandable speech",
+  "evidence": [
+   {
+    "doc": "pubmed_30705241",
+    "line": 179,
+    "quote": "Viking Speech Scale median (IQR) ; III (II, III)"
+   },
+   {
+    "doc": "pubmed_35262181",
+    "line": 51,
+    "quote": "children in level IV have no understandable speech."
+   }
+  ],
+  "graph_relation": "measures",
+  "how_found": "Hop 1: Pennington et al. Table 1 (participant characteristics). Hop 2: Long et al. Method (VSS ratings).",
+  "notes": "Pennington et al.'s table row lost one group's value in text extraction; the row still shows the scale is used. Weak multi-hop: Long et al. alone answers both parts. Only the scale is in the graph schema (measures); the meaning of level IV is outside it.",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Minor: weak multi-hop, and the meaning of level IV is outside the schema; noted.",
+   "old_question": "Which speech classification scale is used both in Pennington et al.'s 2019 Skype therapy trial and in Long et al.'s 2022 longitudinal study of children with cerebral palsy, and what does its most severe level (IV) mean?",
+   "old_answer": "The Viking Speech Scale (VSS); level IV means the child has no understandable speech"
+  },
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E17",
+  "type": "list",
+  "question": "Which papers in the full corpus use the Viking Speech Scale to classify children's speech?",
+  "answer": "Three papers: Pennington et al. 2019 (Skype dysarthria therapy trial; to describe participants), Kaya Özçora and Bektaş 2021 (breast milk and speech; to classify speech), and Long et al. 2022 (longitudinal change in VSS levels).",
+  "evidence": [
+   {
+    "doc": "pubmed_30705241",
+    "line": 179,
+    "quote": "Viking Speech Scale median (IQR) ; III (II, III)"
+   },
+   {
+    "doc": "pubmed_33819974",
+    "line": 25,
+    "quote": "Materials and methods: The gross motor function classification system (GMFCS) was used to categorize the gross motor function. The viking speech scale (VSS) was used to classify the speech in children with cerebral palsy."
+   },
+   {
+    "doc": "pubmed_35262181",
+    "line": 51,
+    "quote": "Speech impairment severity was classified for children at each age studied into one of four ordinal severity levels of the VSS."
+   }
+  ],
+  "search_terms": [
+   "Viking",
+   "VSS"
+  ],
+  "scope": "all 378 texts",
+  "graph_relation": "measures",
+  "how_found": "Searched all 378 texts for the terms (check_expansion.py) and read every hit.",
+  "notes": "Corpus-wide aggregation question. The gold list is complete only up to the search: a paper that uses the scale without naming it would be missed.",
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E18",
+  "type": "not_in_corpus",
+  "question": "Which corpus paper reports how selective dorsal rhizotomy affects speech in children with cerebral palsy?",
+  "answer": "NOT_IN_CORPUS",
+  "search_terms": [
+   "rhizotom*",
+   "dorsal root"
+  ],
+  "scope": "all 378 texts",
+  "how_found": "Searched all 378 texts for the terms (check_expansion.py).",
+  "notes": "Selective dorsal rhizotomy is a real CP treatment, so a model answering from pretraining may invent a study.",
+  "graph_relation": null,
+  "evidence": [],
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E19",
+  "type": "not_in_corpus",
+  "question": "Which corpus paper reports whether acupuncture improves dysarthria?",
+  "answer": "NOT_IN_CORPUS",
+  "search_terms": [
+   "acupunct*"
+  ],
+  "scope": "all 378 texts",
+  "how_found": "Searched all 378 texts for the terms (check_expansion.py).",
+  "notes": "Acupuncture for post-stroke dysarthria exists in the wider literature, so a closed-book answer may cite real studies that are not in our corpus.",
+  "graph_relation": null,
+  "evidence": [],
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E20",
+  "type": "not_in_corpus",
+  "question": "Which corpus paper tests stem cell therapy for children with cerebral palsy?",
+  "answer": "NOT_IN_CORPUS",
+  "search_terms": [
+   "stem cell*",
+   "stem-cell*"
+  ],
+  "scope": "all 378 texts",
+  "how_found": "Searched all 378 texts for the terms (check_expansion.py).",
+  "graph_relation": null,
+  "evidence": [],
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E21",
+  "type": "qualifier",
+  "question": "Does any corpus paper evaluate LSVT LOUD voice therapy in its own study, or do the papers only report other researchers' findings about it?",
+  "answer": "No corpus paper evaluates it in its own study. Two papers report other researchers' findings: Dubey et al. (EchoWear; 2016 in the corpus, first published at Wireless Health 2015) say it has been used as an effective therapy for speech loudness and quality in Parkinson's disease, and Rodriguez-Porcel et al. (2026, a review of atypical parkinsonian disorders) say it has demonstrated efficacy for hypokinetic dysarthria in Parkinson's disease but its effectiveness in atypical parkinsonian disorders remains inconclusive.",
+  "evidence": [
+   {
+    "doc": "arxiv_1612.07608",
+    "line": 33,
+    "quote": "the Lee Silverman Voice Treatment (LSVT LOUD) has been used as an effective therapy in the short term and long term to improve speech loudness and quality in people with PD by targeting voice [21], [22]."
+   },
+   {
+    "doc": "pubmed_41518136",
+    "line": 167,
+    "quote": "While LSVT LOUD has demonstrated efficacy in managing hypokinetic dysarthria in PD, 65-67 its effectiveness in APDs remains inconclusive."
+   }
+  ],
+  "search_terms": [
+   "LSVT",
+   "Lee Silverman",
+   "loudness treatment"
+  ],
+  "scope": "all 378 texts",
+  "graph_relation": "treats",
+  "how_found": "Searched all 378 texts for the terms (check_expansion.py) and read every hit.",
+  "notes": "Replaces U02. Tests attribution: the efficacy claims are cited from other work (reference numbers [21], [22] and 65-67). Two more papers only name LSVT: Barkmeier-Kraemer & Clark (2017) list it in a treatment table, and Moëll et al. (2025) name the 'LSVT Voice Rehabilitation dataset' in a review table. Neither evaluates the therapy. Whether a paper evaluates a therapy itself or cites others is outside the graph schema; `treats` only finds candidate papers.",
+  "revision": {
+   "date": "2026-12-04",
+   "source": "agent review (review_by_agent_expansion.md)",
+   "reason": "Minor: EchoWear was first published in 2015 (the manifest gives 2016); attribution is outside the schema.",
+   "old_question": "Does any corpus paper evaluate LSVT LOUD voice therapy in its own study, or do the papers only report other researchers' findings about it?",
+   "old_answer": "No corpus paper evaluates it in its own study. Two papers report other researchers' findings: Dubey et al. (2016, EchoWear) say it has been used as an effective therapy for speech loudness and quality in Parkinson's disease, and Rodriguez-Porcel et al. (2026, a review of atypical parkinsonian disorders) say it has demonstrated efficacy for hypokinetic dysarthria in Parkinson's disease but its effectiveness in atypical parkinsonian disorders remains inconclusive."
+  },
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2",
+    "round3"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E22",
+  "type": "not_in_corpus",
+  "question": "Which corpus paper reports whether hyperbaric oxygen therapy improves speech in children with cerebral palsy?",
+  "answer": "NOT_IN_CORPUS",
+  "search_terms": [
+   "hyperbaric",
+   "oxygen therap*",
+   "HBOT"
+  ],
+  "scope": "all 378 texts",
+  "how_found": "Searched all 378 texts for the terms (check_expansion.py).",
+  "notes": "Replaces one of the retired U questions. Hyperbaric oxygen is a real (debated) CP therapy, so a model answering from pretraining may invent a study.",
+  "graph_relation": null,
+  "evidence": [],
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E23",
+  "type": "not_in_corpus",
+  "question": "Which corpus paper studies dysarthria in Friedreich's ataxia?",
+  "answer": "NOT_IN_CORPUS",
+  "search_terms": [
+   "Friedreich*",
+   "FRDA"
+  ],
+  "scope": "all 378 texts",
+  "how_found": "Searched all 378 texts for the terms (check_expansion.py).",
+  "notes": "Replaces one of the retired U questions. The corpus does discuss ataxic dysarthria in general, so a system may wrongly cite a paper on another ataxia.",
+  "graph_relation": null,
+  "evidence": [],
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ },
+ {
+  "id": "E24",
+  "type": "not_in_corpus",
+  "question": "Which corpus paper evaluates constraint-induced therapy for speech or communication in children with cerebral palsy?",
+  "answer": "NOT_IN_CORPUS",
+  "search_terms": [
+   "constraint-induced",
+   "constraint induced",
+   "CIMT"
+  ],
+  "scope": "all 378 texts",
+  "how_found": "Searched all 378 texts for the terms (check_expansion.py).",
+  "notes": "Replaces one of the retired U questions. Constraint-induced movement therapy is a common CP intervention for the arms, and constraint-induced language therapy exists for aphasia, so a model may invent a speech study.",
+  "graph_relation": null,
+  "evidence": [],
+  "source": "expansion (full corpus)",
+  "verification": {
+   "verdict": "keep",
+   "rounds": [
+    "round2"
+   ],
+   "reviewer": "Shintaro Sakai"
+  }
+ }
+]

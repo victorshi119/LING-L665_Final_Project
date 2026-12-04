@@ -1,0 +1,379 @@
+doc_id,label,surnames,year,title,split
+arxiv_1207.0117,Borgohain & Sanyal 2012,Borgohain; Sanyal,2012,Rule Based Expert System for Cerebral Palsy Diagnosis,graph
+arxiv_1207.2104,Borgohain & Sanyal 2012,Borgohain; Sanyal,2012,Rule Based Expert System for Diagnosis of Neuromuscular Disorders,graph
+arxiv_1407.7722,Vanschoren et al. 2014,Vanschoren; Rijn; Bischl; Torgo,2014,OpenML: networked science in machine learning,graph
+arxiv_1412.0436,Torgo 2014,Torgo,2014,An Infra-Structure for Performance Estimation and Experimental Comparison of Predictive Models in R,graph
+arxiv_1504.08164,Xu et al. 2015,Xu; Lee; Shi,2015,Automatic Detection of Significant Areas for Functional Data with Directional Error Control,graph
+arxiv_1505.01658,Branco et al. 2015,Branco; Torgo; Ribeiro,2015,A Survey of Predictive Modelling under Imbalanced Distributions,graph
+arxiv_1506.01743,Moniz et al. 2015,Moniz; Torgo; Eirinaki,2015,Socially Driven News Recommendation,graph
+arxiv_1506.02170,Rughani & Shivakrishna 2015,Rughani; Shivakrishna,2015,Hybridized Feature Extraction and Acoustic Modelling Approach for Dysarthric Speech Recognition,graph
+arxiv_1604.08079,Branco et al. 2016,Branco; Ribeiro; Torgo,2016,UBL: an R package for Utility-based Learning,graph
+arxiv_1605.06238,Dubey et al. 2016,Dubey; Goldberg; Mankodiya; Mahler,2016,A Multi-Smartwatch System for Assessing Speech Characteristics of People with Dysarthria in Group Settings,graph
+arxiv_1608.09005,Parmar & Morris 2016,Parmar; Morris,2016,Measuring the Quality of Exercises,graph
+arxiv_1612.06136,Moniz et al. 2016,Moniz; Torgo; Vinagre,2016,Data-Driven Relevance Judgments for Ranking Evaluation,graph
+arxiv_1612.07608,Dubey et al. 2016,Dubey; Goldberg; Abtahi; Mahler; Mankodiya,2016,EchoWear: Smartwatch Technology for Voice and Speech Treatments of Patients with Parkinson's Disease,graph
+arxiv_1701.00507,Niiler et al. 2017,Niiler; Henley; Miller,2017,Center of mass perturbation as a normalizable estimate of dynamic balance in gait: an application comparing typically developing children with spastic cerebral palsy,graph
+arxiv_1705.04790,Fiterau et al. 2017,Fiterau; Bhooshan; Fries; Bournhonesque; Hicks; Halilaj; Ré; Delp,2017,ShortFuse: Biomedical Time Series Representations in the Presence of Structured Information,graph
+arxiv_1705.05142,Martí et al. 2017,Martí; Butchart; Knight; Scheinberg; Wise; Sterling; McCarthy,2017,Adapting a General Purpose Social Robot for Paediatric Rehabilitation through In-situ Design,graph
+arxiv_1801.07055,Moniz & Torgo 2018,Moniz; Torgo,2018,Multi-Source Social Feedback of Online News Feeds,graph
+arxiv_1803.05160,Mozetič et al. 2018,Mozetič; Torgo; Cerqueira; Smailović,2018,How to evaluate sentiment classifiers for Twitter time-ordered data?,graph
+arxiv_1804.10325,Jiao et al. 2018,Jiao; Tu; Berisha; Liss,2018,Simulating dysarthric speech for training data augmentation in clinical speech applications,rag_holdout
+arxiv_1807.03216,Hebert et al. 2018,Hebert; Lewis; Cai; Venkatasubramanian; Provost; Charlebois,2018,Ballistocardiogram-based Authentication using Convolutional Neural Networks,graph
+arxiv_1807.10948,Yılmaz et al. 2018,Yılmaz; Mitra; Bartels; Franco,2018,Articulatory Features for ASR of Pathological Speech,graph
+arxiv_1809.08771,Kidziński & Hastie 2018,Kidziński; Hastie,2018,Modeling longitudinal data using matrix completion,graph
+arxiv_1811.11101,Millet & Zeghidour 2018,Millet; Zeghidour,2018,Learning to detect dysarthria from raw speech,graph
+arxiv_1811.12490,Curtis et al. 2018,Curtis; Holbrook; Bew; Ford; Butler,2018,Functional change in children with cerebral palsy,graph
+arxiv_1812.06090,Choudhury et al. 2018,Choudhury; Li; Greene; Perumalla,2018,Humanoid Robot-Application and Influence,graph
+arxiv_1902.08068,Gao et al. 2019,Gao; Long; Guan; Basu; Baggaley; Ploetz,2019,"Towards Reliable, Automated General Movement Assessment for Perinatal Stroke Screening in Infants Using Wearable Accelerometers",graph
+arxiv_1905.06533,Yılmaz et al. 2019,Yılmaz; Mitra; Sivaraman; Franco,2019,Articulatory and bottleneck features for speaker-independent ASR of dysarthric speech,graph
+arxiv_1905.11744,Cerqueira et al. 2019,Cerqueira; Torgo; Mozetic,2019,Evaluating time series forecasting models: An empirical study on performance estimation methods,graph
+arxiv_1907.04743,Korzekwa et al. 2019,Korzekwa; Barra-Chicote; Kostek; Drugman; Lajszczak,2019,Interpretable Deep Learning Model for the Detection and Reconstruction of Dysarthric Speech,graph
+arxiv_1907.13511,Shor et al. 2019,Shor; Emanuel; Lang; Tuval; Brenner; Cattiau; Vieira; McNally; Charbonneau; Nollstadt; Hassidim; Matias,2019,Personalizing ASR for Dysarthric and Accented Speech with Limited Data,graph
+arxiv_1908.02221,Lemire et al. 2019,Lemire; Laliberté; Turcot; Flamand; Campeau-Lecours,2019,Preliminary design of a device to assist handwriting in children with movement disorders,graph
+arxiv_1909.09823,Airaksinen et al. 2019,Airaksinen; Räsänen; Ilén; Häyrinen; Kivi; Marchi; Gallen; Blom; Varhe; Kaartinen; Haataja; Vanhatalo,2019,Automatic Posture and Movement Tracking of Infants with Wearable Movement Sensors,graph
+arxiv_1909.13316,Cerqueira et al. 2019,Cerqueira; Torgo; Soares,2019,Machine Learning vs Statistical Methods for Time Series Forecasting: Size Matters,graph
+arxiv_1910.01524,Balayla 2019,Balayla,2019,The Fourier Evaluation of Tracings and Acidosis in Labor: the FETAL Technique,graph
+arxiv_1911.11360,Saxon et al. 2019,Saxon; Tripathi; Jiao; Liss; Berisha,2019,Robust Estimation of Hypernasality in Dysarthria with Acoustic Model Likelihood Features,graph
+arxiv_2001.04260,Yang & Chung 2020,Yang; Chung,2020,Improving Dysarthric Speech Intelligibility Using Cycle-consistent Adversarial Training,graph
+arxiv_2003.10248,Etemad et al. 2020,Etemad; Etemad; Soares; Bogorny; Matwin; Torgo,2020,Wise Sliding Window Segmentation: A classification-aided approach for trajectory segmentation,graph
+arxiv_2007.08646,Ni et al. 2020,Ni; Xue; Zhang; Huang,2020,SiamParseNet: Joint Body Parsing and Label Propagation in Infant Movement Videos,graph
+arxiv_2007.08818,Hu et al. 2020,Hu; Xie; Liu; Cui; Geng; Liu; Meng,2020,Neural Architecture Search For LF-MMI Trained Time Delay Neural Networks,graph
+arxiv_2007.15445,Swanson 2020,Swanson,2020,Localizing differences in smooths with simultaneous confidence bounds on the true discovery proportion,graph
+arxiv_2010.03623,Woszczyk et al. 2020,Woszczyk; Petridis; Millard,2020,Domain Adversarial Neural Networks for Dysarthric Speech Recognition,graph
+arxiv_2010.06082,Clouatre et al. 2020,Clouatre; Campeau-Lecours; Flamand,2020,Preliminary Development of a Wearable Device to Help Children with Unilateral Cerebral Palsy Increase Their Consciousness of Their Upper Extremity,graph
+arxiv_2010.06752,Dubé et al. 2020,Dubé; Laliberté; Flamand; Routhier; Campeau-Lecours,2020,Mechanical Design Improvement of a Passive Device to Assist Eating in People Living with Movement Disorders,graph
+arxiv_2010.11595,Cerqueira et al. 2020,Cerqueira; Torgo; Soares,2020,Early Anomaly Detection in Time Series: A Hierarchical Approach for Predicting Critical Health Episodes,graph
+arxiv_2011.01678,Wang et al. 2020,Wang; Liu; Sun; Wu; Liu; Meng,2020,Learning Explicit Prosody Models and Deep Speaker Embeddings for Atypical Voice Conversion,graph
+arxiv_2011.01686,Wang et al. 2020,Wang; Yu; Wu; Sun; Liu; Meng,2020,Improved End-to-End Dysarthric Speech Recognition via Meta-learning Based Model Re-initialization,graph
+arxiv_2011.07542,Kodrasi et al. 2020,Kodrasi; Pernon; Laganaro; Bourlard,2020,"Automatic and perceptual discrimination between dysarthria, apraxia of speech, and neurotypical speech",graph
+arxiv_2011.07545,Janbakhshi et al. 2020,Janbakhshi; Kodrasi; Bourlard,2020,Automatic dysarthric speech detection exploiting pairwise distance-based convolutional neural networks,graph
+arxiv_2011.09307,Mitra 2020,Mitra,2020,Computational Challenges in Non-parametric Prediction of Bradycardia in Preterm Infants,graph
+arxiv_2101.00289,Zhang et al. 2021,Zhang; Huang; Jiao; MacLean; Zhu; Yu; Su,2021,Design and Actuator Optimization of Lightweight and Compliant Knee Exoskeleton for Mobility Assistance of Children with Crouch Gait,graph
+arxiv_2102.13433,Guimarães et al. 2021,Guimarães; Figueira; Torgo,2021,An organized review of key factors for fake news detection,graph
+arxiv_2103.00383,Krishna et al. 2021,Krishna; Carnahan; Shamapant; Surendranath; Jain; Ghosh; Tran; Millan; Tewfik,2021,"Brain Signals to Rescue Aphasia, Apraxia and Dysarthria Speech Recognition",graph
+arxiv_2103.00903,Cerqueira et al. 2021,Cerqueira; Gomes; Bifet; Torgo,2021,STUDD: A Student-Teacher Method for Unsupervised Concept Drift Detection,graph
+arxiv_2103.05332,Paez-Granados et al. 2021,Paez-Granados; Yamamoto; Kadone; Suzuki,2021,Passive Flow Control for Series Inflatable Actuators: Application on a Wearable Soft-Robot for Posture Assistance,graph
+arxiv_2103.06157,Tripathi et al. 2021,Tripathi; Bhosale; Kopparapu,2021,Automatic Speaker Independent Dysarthric Speech Intelligibility Assessment System,graph
+arxiv_2103.09883,Alam et al. 2021,Alam; Torgo; Bifet,2021,A Survey on Spatio-temporal Data Analytics Systems,graph
+arxiv_2104.00584,Cerqueira et al. 2021,Cerqueira; Torgo; Soares,2021,Model Selection for Time Series Forecasting: Empirical Analysis of Different Estimators,graph
+arxiv_2104.01830,Cerqueira et al. 2021,Cerqueira; Torgo; Soares; Bifet,2021,Model Compression for Dynamic Forecast Combination,graph
+arxiv_2104.02535,Turrisi & Badino 2021,Turrisi; Badino,2021,Optimal Transport-based Adaptation in Dysarthric Speech Tasks,graph
+arxiv_2104.02542,Turrisi et al. 2021,Turrisi; Braccia; Emanuele; Giulietti; Pugliatti; Sensi; Fadiga; Badino,2021,EasyCall corpus: a dysarthric speech dataset,graph
+arxiv_2105.09783,Nguyen-Thai et al. 2021,Nguyen-Thai; Le; Morgan; Badawi; Tran; Venkatesh,2021,A Spatio-temporal Attention-based Model for Infant Movement Assessment from Videos,graph
+arxiv_2106.01415,Huang et al. 2021,Huang; Kobayashi; Peng; Liu; Tsao; Wang; Toda,2021,A Preliminary Study of a Two-Stage Paradigm for Preserving Speaker Identity in Dysarthric Voice Conversion,graph
+arxiv_2106.04471,Zhu et al. 2021,Zhu; Men; Ho; Leung; Shum,2021,Interpreting Deep Learning based Cerebral Palsy Prediction with Channel Attention,graph
+arxiv_2106.04966,McCay et al. 2021,McCay; Ho; Sakkos; Woo; Marcroft; Dulson; Embleton,2021,Towards Explainable Abnormal Infant Movements Identification: A Body-part Based Prediction and Visualisation Framework,graph
+arxiv_2106.08313,Wang et al. 2021,Wang; BabaAli; hamme,2021,A Study into Pre-training Strategies for Spoken Language Understanding on Dysarthric Speech,graph
+arxiv_2106.08427,Illa et al. 2021,Illa; Halpern; Son; Moro-Velazquez; Scharenborg,2021,Pathological voice adaptation with autoencoder-based voice conversion,graph
+arxiv_2106.10127,Wang et al. 2021,Wang; Deng; Yeung; Chen; Liu; Meng,2021,Unsupervised Domain Adaptation for Dysarthric Speech Detection via Domain Adversarial Training and Mutual Information Minimization,graph
+arxiv_2107.00308,Halpern et al. 2021,Halpern; Fritsch; Hermann; Son; Scharenborg; -Doss,2021,An Objective Evaluation Framework for Pathological Speech Synthesis,graph
+arxiv_2107.07446,Dennler et al. 2021,Dennler; Yunis; Realmuto; Sanger; Nikolaidis; Matarić,2021,Personalizing User Engagement Dynamics in a Non-Verbal Communication Game for Cerebral Palsy,graph
+arxiv_2108.00899,Jin et al. 2021,Jin; Geng; Xie; Yu; Liu; Liu; Meng,2021,Adversarial Data Augmentation for Disordered Speech Recognition,graph
+arxiv_2108.06837,Seshan 2021,Seshan,2021,ALTo: Ad Hoc High-Accuracy Touch Interaction Using Acoustic Localization,graph
+arxiv_2108.06943,Liu et al. 2021,Liu; Penttilä; Ihalainen; Lintula; Convey; Räsänen,2021,Language-Independent Approach for Automatic Computation of Vowel Articulation Features in Dysarthric Speech Assessment,graph
+arxiv_2108.11153,Kodrasi 2021,Kodrasi,2021,Temporal envelope and fine structure cues for dysarthric speech detection using CNNs,graph
+arxiv_2109.08216,Torgo et al. 2021,Torgo; Azevedo; Areosa,2021,Beyond Average Performance -- exploring regions of deviating performance for black box classification models,graph
+arxiv_2109.09844,Svoboda et al. 2021,Svoboda; Bořil; Rusz; Tykalová; Horáková; Guttman; Blagoev; Hatabu; Valtchinov,2021,Assessing clinical utility of Machine Learning and Artificial Intelligence approaches to analyze speech recordings in Multiple Sclerosis: A Pilot Study,graph
+arxiv_2110.03283,Janbakhshi & Kodrasi 2021,Janbakhshi; Kodrasi,2021,Experimental investigation on STFT phase representations for deep learning-based dysarthric speech detection,graph
+arxiv_2110.03894,Yen et al. 2021,Yen; Ku; Yang; Hu; Siniscalchi; Chen; Tsao,2021,Neural Model Reprogramming with Similarity Based Mapping for Low-Resource Spoken Command Recognition,graph
+arxiv_2110.08213,Huang et al. 2021,Huang; Halpern; Violeta; Scharenborg; Toda,2021,Towards Identity Preserving Normal to Dysarthric Voice Conversion,graph
+arxiv_2111.01457,Kohler et al. 2021,Kohler; Ottenhoff; Goulis; Angrick; Colon; Wagner; Tousseyn; Kubben; Herff,2021,Synthesizing Speech from Intracranial Depth Electrodes using an Encoder-Decoder Framework,graph
+arxiv_2111.13273,Primožič et al. 2021,Primožič; Škrlj; Džeroski; Petković,2021,Unsupervised Feature Ranking via Attribute Networks,graph
+arxiv_2112.11514,Klumpp et al. 2021,Klumpp; Arias-Vergara; Vásquez-Correa; Pérez-Toro; Orozco-Arroyave; Batliner; Nöth,2021,The Phonetic Footprint of Parkinson's Disease,graph
+arxiv_2201.04908,Prananta et al. 2022,Prananta; Halpern; Feng; Scharenborg,2022,The Effectiveness of Time Stretching for Enhancing Dysarthric Speech for Improved Dysarthric Speech Recognition,graph
+arxiv_2201.05554,Geng et al. 2022,Geng; Liu; Yu; Xie; Hu; Ye; Jin; Liu; Meng,2022,Spectro-Temporal Deep Features for Disordered Speech Assessment and Recognition,rag_holdout
+arxiv_2201.05562,Geng et al. 2022,Geng; Xie; Liu; Yu; Hu; Liu; Meng,2022,Investigation of Data Augmentation Techniques for Disordered Speech Recognition,graph
+arxiv_2201.05845,Liu et al. 2022,Liu; Geng; Hu; Xie; Cui; Yu; Liu; Meng,2022,Recent Progress in the CUHK Dysarthric Speech Recognition System,graph
+arxiv_2201.09422,Xie et al. 2022,Xie; Ruzi; Liu; Wang,2022,Variational Auto-Encoder Based Variability Encoding for Dysarthric Speech Recognition,graph
+arxiv_2201.11571,Soleymanpour et al. 2022,Soleymanpour; Johnson; Soleymanpour; Berry,2022,Synthesizing Dysarthric Speech Using Multi-talker TTS for Dysarthric Speech Recognition,graph
+arxiv_2202.07750,Lea et al. 2022,Lea; Huang; Jain; Tooley; Liaghat; Thelapurath; Findlater; Bigham,2022,Nonverbal Sound Detection for Disordered Speech,graph
+arxiv_2202.09082,Wang et al. 2022,Wang; Liu; Wu; Lu; Sun; Liu; Meng,2022,Speaker Identity Preservation in Dysarthric Speech Reconstruction by Adversarial Speaker Adaptation,rag_holdout
+arxiv_2202.10290,Geng et al. 2022,Geng; Xie; Ye; Wang; Li; Hu; Liu; Meng,2022,Speaker Adaptation Using Spectro-Temporal Deep Features for Dysarthric and Elderly Speech Recognition,graph
+arxiv_2203.07143,Turrisi & Badino 2022,Turrisi; Badino,2022,Interpretable Dysarthric Speaker Adaptation based on Optimal-Transport,graph
+arxiv_2203.09295,Mekyska et al. 2022,Mekyska; Galaz; Mzourek; Smekal; Rektorova; Eliasova; Kostalova; Mrackova; Berankov; Faundez-Zanuy; Lopez-de-Ipiña; Alonso-Hernandez,2022,Assessing Progress of Parkinson s Disease Using Acoustic Analysis of Phonation,graph
+arxiv_2203.09880,Mucha et al. 2022,Mucha; Galaz; Mekyska; Kiska; Zvoncak; Smekal; Eliasova; Mrackova; Kostalova; Rektorova; Faundez-Zanuy; Alonso-Hernandez,2022,Identification of Hypokinetic Dysarthria Using Acoustic Analysis of Poem Recitation,graph
+arxiv_2203.10054,Mathad et al. 2022,Mathad; Liss; Chapman; Scherer; Berisha,2022,Consonant-Vowel Transition Models Based on Deep Learning for Objective Evaluation of Articulation,graph
+arxiv_2203.10274,Hu et al. 2022,Hu; Liu; Xie; Geng; Wang; Hu; Cui; Liu; Meng,2022,Exploiting Cross Domain Acoustic-to-articulatory Inverted Features For Disordered Speech Recognition,graph
+arxiv_2203.14593,Geng et al. 2022,Geng; Xie; Su; Yu; Jin; Wang; Hu; Ye; Meng; Liu,2022,On-the-Fly Feature Based Rapid Speaker Adaptation for Dysarthric and Elderly Speech Recognition,graph
+arxiv_2203.15431,Violeta et al. 2022,Violeta; Huang; Toda,2022,Investigating Self-supervised Pretraining Frameworks for Pathological Speech Recognition,graph
+arxiv_2204.00770,Baskar et al. 2022,Baskar; Herzig; Nguyen; Diez; Polzehl; Burget; Černocký,2022,Speaker adaptation for Wav2vec2 based dysarthric ASR,graph
+arxiv_2204.01670,Hernandez et al. 2022,Hernandez; Pérez-Toro; Nöth; Orozco-Arroyave; Maier; Yang,2022,Cross-lingual Self-Supervised Speech Representations for Improved Dysarthric Speech Recognition,graph
+arxiv_2204.01677,Hernandez et al. 2022,Hernandez; Pérez-Toro; Vásquez-Correa; Orozco-Arroyave; Maier; Yang,2022,Self-Supervised Speech Representations Preserve Speech Characteristics while Anonymizing Voices,graph
+arxiv_2204.04016,Weise et al. 2022,Weise; Klumpp; Demir; Maier; Noeth; Heismann; Schuster; Yang,2022,Disentangled Latent Speech Representation for Automatic Pathological Intelligibility Assessment,graph
+arxiv_2204.06450,Arasteh et al. 2022,Arasteh; Weise; Schuster; Noeth; Maier; Yang,2022,The effect of speech pathology on automatic speaker verification -- a large-scale study,graph
+arxiv_2204.10997,Zhang et al. 2022,Zhang; Shum; Ho,2022,Cerebral Palsy Prediction with Frequency Attention Informed Graph Convolutional Networks,graph
+arxiv_2204.11180,Li et al. 2022,Li; Wang; Chen; Cao; Li; He,2022,Few-Shot Speaker Identification Using Depthwise Separable Convolutional Network with Channel Attention,graph
+arxiv_2205.02553,Cerqueira et al. 2022,Cerqueira; Torgo; Branco; Bellinger,2022,Automated Imbalanced Classification via Layered Learning,graph
+arxiv_2205.06445,Jin et al. 2022,Jin; Geng; Deng; Wang; Hu; Li; Liu,2022,Personalized Adversarial Data Augmentation for Dysarthric and Elderly Speech Recognition,graph
+arxiv_2206.07327,Hu et al. 2022,Hu; Xie; Geng; Cui; Deng; Li; Wang; Liu; Meng,2022,Exploiting Cross-domain And Cross-Lingual Ultrasound Tongue Imaging Features For Elderly And Dysarthric Speech Recognition,graph
+arxiv_2206.09821,Cerqueira & Torgo 2022,Cerqueira; Torgo,2022,Exceedance Probability Forecasting via Regression for Significant Wave Height Prediction,graph
+arxiv_2207.11020,Marschik et al. 2022,Marschik; Kulvicius; Flügge; Widmann; Nielsen-Saines; Schulte-Rüther; Hüning; Bölte; Poustka; Sigafoos; Wörgötter; Einspieler; Zhang,2022,Open video data sharing in developmental and behavioural science,graph
+arxiv_2208.00884,Kulvicius et al. 2022,Kulvicius; Zhang; Nielsen-Saines; Bölte; Kraft; Einspieler; Poustka; Wörgötter; Marschik,2022,Infant movement classification through pressure distribution analysis,graph
+arxiv_2208.03648,Luo et al. 2022,Luo; Xiao; Zhang; Chen; Tian; Yu; Dang; Ding,2022,Weakly Supervised Online Action Detection for Infant General Movements,graph
+arxiv_2208.05232,Rind et al. 2022,Rind; Slijepčević; Zeppelzauer; Unglaube; Kranzl; Horsak,2022,Trustworthy Visual Analytics in Clinical Gait Analysis: A Case Study for Patients with Cerebral Palsy,graph
+arxiv_2209.02824,Zhang et al. 2022,Zhang; Ho; Shum,2022,CP-AGCN: Pytorch-based Attention Informed Graph Convolutional Network for Identifying Infants at Risk of Cerebral Palsy,graph
+arxiv_2209.06265,Korzekwa 2022,Korzekwa,2022,Automated detection of pronunciation errors in non-native English speech employing deep learning,graph
+arxiv_2209.08379,Miller et al. 2022,Miller; Vásquez-Correa; Orozco-Arroyave; Nöth,2022,Representation Learning Strategies to Model Pathological Speech: Effect of Multiple Spectral Resolutions,graph
+arxiv_2209.12942,Yeo et al. 2022,Yeo; Choi; Kim; Chung,2022,"Cross-lingual Dysarthria Severity Classification for English, Korean, and Tamil",graph
+arxiv_2209.13260,Yeo et al. 2022,Yeo; Kim; Chung,2022,"Multilingual analysis of intelligibility classification using English, Korean, and Tamil dysarthric speech datasets",graph
+arxiv_2210.08054,Ni et al. 2022,Ni; Xue; Ma; Zhang; Li; Huang,2022,Semi-supervised Body Parsing and Pose Estimation for Enhancing Infant General Movement Assessment,graph
+arxiv_2210.13144,Qi & hamme 2022,Qi; hamme,2022,Weak-Supervised Dysarthria-invariant Features for Spoken Language Understanding using an FHVAE and Adversarial Training,graph
+arxiv_2210.15387,Yeo et al. 2022,Yeo; Choi; Kim; Chung,2022,Automatic Severity Classification of Dysarthric speech by using Self-supervised Model with Multi-task Learning,graph
+arxiv_2211.00089,Tomanek et al. 2022,Tomanek; Seaver; Jiang; Cave; Harrel; Green,2022,An analysis of degenerating speech due to progressive dysarthria on ASR performance,graph
+arxiv_2211.01646,Jin et al. 2022,Jin; Xie; Geng; Wang; Hu; Deng; Li; Liu,2022,Adversarial Data Augmentation Using VAE-GAN for Disordered Speech Recognition,graph
+arxiv_2211.08833,Schu et al. 2022,Schu; Janbakhshi; Kodrasi,2022,On using the UA-Speech and TORGO databases to validate automatic dysarthric speech classification approaches,rag_holdout
+arxiv_2211.14711,Ramaraj et al. 2022,Ramaraj; Paralikar; Lee; Anwar; Monfaredi,2022,Development of a Modular Real-time Shared-control System for a Smart Wheelchair,graph
+arxiv_2302.14564,Hu et al. 2023,Hu; Xie; Jin; Geng; Wang; Cui; Deng; Liu; Meng,2023,Exploring Self-supervised Pre-trained ASR Models For Dysarthric and Elderly Speech Recognition,graph
+arxiv_2303.07533,Venugopalan et al. 2023,Venugopalan; Tobin; Yang; Seaver; Cave; Jiang; Zeghidour; Heywood; Green; Brenner,2023,Speech Intelligibility Classifiers from 550k Disordered Speech Samples,graph
+arxiv_2304.11318,Liu et al. 2023,Liu; Boukouvalas; Japkowicz,2023,A Semi-Supervised Framework for Misinformation Detection,graph
+arxiv_2305.02407,Gomes et al. 2023,Gomes; Sordo; Torgo,2023,Predicting Stellar Rotation Periods Using XGBoost,graph
+arxiv_2305.10659,Geng et al. 2023,Geng; Jin; Wang; Hu; Deng; Cui; Li; Yu; Xie; Liu,2023,Use of Speech Impairment Severity for Dysarthric Speech Recognition,graph
+arxiv_2305.13108,Kim et al. 2023,Kim; Chae; Sim; Lee,2023,Debiased Automatic Speech Recognition for Dysarthric Speech via Sample Reweighting with Sample Affinity Test,graph
+arxiv_2305.18392,Yeo et al. 2023,Yeo; Choi; Kim; Chung,2023,Speech Intelligibility Assessment of Dysarthric Speech by using Goodness of Pronunciation with Uncertainty Quantification,graph
+arxiv_2306.04337,Cadet et al. 2023,Cadet; Aloufi; Ahmadi-Abhari; Haddadi,2023,A study on the impact of Self-Supervised Learning on automatic dysarthric speech assessment,graph
+arxiv_2306.04368,Baali et al. 2023,Baali; Almakky; Shehata; Karray,2023,Arabic Dysarthric Speech Recognition Using Adversarial and Signal-Based Augmentation,graph
+arxiv_2306.05446,Lea et al. 2023,Lea; Yee; Narain; Huang; Tooley; Bigham; Findlater,2023,Latent Phrase Matching for Dysarthric Speech,graph
+arxiv_2306.07090,Qi & hamme 2023,Qi; hamme,2023,Parameter-efficient Dysarthric Speech Recognition Using Adapter Fusion and Householder Transformation,graph
+arxiv_2306.10588,Wang et al. 2023,Wang; Thebaud; Villalba; Sydnor; Lammers; Dehak; Moro-Velazquez,2023,DuTa-VC: A Duration-aware Typical-to-atypical Voice Conversion Approach with Diffusion Probabilistic Model,graph
+arxiv_2306.14563,Cerqueira & Torgo 2023,Cerqueira; Torgo,2023,Multi-output Ensembles for Multi-step Forecasting,graph
+arxiv_2306.15265,Wang et al. 2023,Wang; Hu; Deng; Jin; Geng; Wang; Meng; Liu,2023,Hyper-parameter Adaptation of Conformer ASR Systems for Elderly and Dysarthric Speech Recognition,graph
+arxiv_2307.03296,Farhadipour & Veisi 2023,Farhadipour; Veisi,2023,"Gammatonegram Representation for End-to-End Dysarthric Speech Processing Tasks: Speech Recognition, Speaker Identification, and Intelligibility Assessment",graph
+arxiv_2308.08438,Soleymanpour et al. 2023,Soleymanpour; Johnson; Soleymanpour; Berry,2023,Accurate synthesis of Dysarthric Speech for ASR data augmentation,graph
+arxiv_2309.01108,Maharana et al. 2023,Maharana; Adidam; Nandi; Srivastava,2023,Acoustic-to-articulatory inversion for dysarthric speech: Are pre-trained self-supervised representations favorable?,graph
+arxiv_2309.09038,Migliorelli et al. 2023,Migliorelli; Berardini; Cela; Coccia; Villani; Frontoni; Moccia,2023,A store-and-forward cloud-based telemonitoring system for automatic assessing dysarthria evolution in neurological diseases from video-recording analysis,graph
+arxiv_2309.09329,Chowdary et al. 2023,Chowdary; Aravind; Vardhan; Akshay; Aashish; G,2023,A Few-Shot Approach to Dysarthric Speech Intelligibility Level Classification Using Transformers,graph
+arxiv_2309.14107,Javanmardi et al. 2023,Javanmardi; Tirronen; Kodali; Kadiri; Alku,2023,Wav2vec-based Detection and Severity Level Classification of Dysarthria from Speech,graph
+arxiv_2310.07264,Al-Ali et al. 2023,Al-Ali; Al-Maadeed; Saleh; Naidu; Alex; Ramachandran; Khoodeeram; M,2023,Classification of Dysarthria based on the Levels of Severity. A Systematic Review,graph
+arxiv_2310.15930,Wang et al. 2023,Wang; Sun; Kang; Li; Guo; Gao; Wang,2023,CDSD: Chinese Dysarthria Speech Database,graph
+arxiv_2311.13894,Kolski et al. 2023,Kolski; Vigouroux; Guerrier; Vella; Guffroy,2023,A first step towards an ecosystem meta-model for humancentered design in case of disabled users,graph
+arxiv_2312.00398,Le & Pham 2023,Le; Pham,2023,Learning to Estimate Critical Gait Parameters from Single-View RGB Videos with Transformer-Based Attention Network,graph
+arxiv_2312.08641,Jin et al. 2023,Jin; Xie; Wang; Geng; Deng; Li; Hu; Liu,2023,Towards Automatic Data Augmentation for Disordered Speech Recognition,graph
+arxiv_2312.08998,Zhu et al. 2023,Zhu; Duan; Liang; Zhang,2023,"Design, construction and evaluation of emotional multimodal pathological speech database",graph
+arxiv_2401.00225,Zhu et al. 2023,Zhu; Duan; Dingam; Liang; Zhang,2023,Enhancing dysarthria speech feature representation with empirical mode decomposition and Walsh-Hadamard transform,graph
+arxiv_2401.00662,Wang et al. 2024,Wang; Jin; Geng; Hu; Li; Wang; Xu; Liu,2024,Enhancing Pre-trained ASR System Fine-tuning for Dysarthric Speech Recognition using Adversarial Data Augmentation,graph
+arxiv_2401.04830,Detels et al. 2024,Detels; Shin; Wilson; Zhou; Chen; Rosendorf; Taseh; Akhbari; Schwab; Ghaednia,2024,Clinical Applications of Plantar Pressure Measurement,graph
+arxiv_2401.12161,Sabater-Gárriz et al. 2024,Sabater-Gárriz; Gaya-Morey; Buades-Rubio; Yee; Montoya; Riquelme,2024,Automated facial recognition system using deep learning for pain assessment in adults with cerebral palsy,graph
+arxiv_2401.14664,Wang et al. 2024,Wang; Wu; Wang; Meng; Meng,2024,UNIT-DSR: Dysarthric Speech Reconstruction System Using Speech Unit Normalization,graph
+arxiv_2401.17134,Schoorl et al. 2024,Schoorl; Cisneros; Salah; Schouten,2024,Wrist movement classification for adaptive mobile phone based rehabilitation of children with motor skill impairments,graph
+arxiv_2401.17796,Chen et al. 2024,Chen; Wang; Wu; Wang; Wu; Liu; Meng,2024,Exploiting Audio-Visual Features with Pretrained AV-HuBERT for Multi-Modal Dysarthric Speech Reconstruction,graph
+arxiv_2402.02850,Fernández-Díaz & Gallardo-Antolín 2024,Fernández-Díaz; Gallardo-Antolín,2024,An Attention Long Short-Term Memory based system for automatic classification of speech intelligibility,graph
+arxiv_2402.02865,Gallardo-Antolín & Montero 2024,Gallardo-Antolín; Montero,2024,On combining acoustic and modulation spectrograms in an attention LSTM-based system for speech intelligibility level classification,graph
+arxiv_2402.14143,Bajpai & Aravamuthan 2024,Bajpai; Aravamuthan,2024,SecurePose: Automated Face Blurring and Human Movement Kinematics Extraction from Videos Recorded in Clinical Settings,graph
+arxiv_2402.18923,Lee et al. 2024,Lee; Choi; Song; Koo,2024,Inappropriate Pause Detection In Dysarthric Speech Using Large-Scale Speech Recognition,graph
+arxiv_2403.00854,Stumpf et al. 2024,Stumpf; Kadirvelu; Waibel; Faisal,2024,Speaker-Independent Dysarthria Severity Classification using Self-Supervised Transformers and Multi-Task Learning,graph
+arxiv_2404.08064,Arasteh et al. 2024,Arasteh; Arias-Vergara; Perez-Toro; Weise; Packhaeuser; Schuster; Noeth; Maier; Yang,2024,The Impact of Speech Anonymization on Pathology and Its Limits,graph
+arxiv_2405.03254,Liu et al. 2024,Liu; Du; Liu; Su; Ng; Zhang; Yang; Zhao; Wang; Yan,2024,Automatic Assessment of Dysarthria Using Audio-visual Vowel Graph Attention Network,graph
+arxiv_2405.13996,Dong et al. 2024,Dong; Wu; Noh,2024,Detecting Gait Abnormalities in Foot-Floor Contacts During Walking Through Footstep-Induced Structural Vibrations,graph
+arxiv_2406.02572,Sheikh 2024,Sheikh,2024,Selfsupervised learning for pathological speech detection,graph
+arxiv_2406.08336,Chen et al. 2024,Chen; Yang; Wang; Wu; Wu; Meng,2024,CoLM-DSR: Leveraging Neural Codec Language Modeling for Multi-Modal Dysarthric Speech Reconstruction,graph
+arxiv_2406.08568,Leung et al. 2024,Leung; Cross; Ragni; Goetze,2024,Training Data Augmentation for Dysarthric Automatic Speech Recognition by Text-to-Dysarthric-Speech Synthesis,graph
+arxiv_2406.09873,Jiang et al. 2024,Jiang; Wang; Xie; Liu; Sun; Yan; Chen; Wang; Liu; Tian,2024,Perceiver-Prompt: Flexible Speaker Adaptation in Whisper for Chinese Disordered Speech Recognition,rag_holdout
+arxiv_2406.10304,Gao et al. 2024,Gao; Chen; Du; Xu; Guo; Bu; Yang; Li; Lee,2024,Enhancing Voice Wake-Up for Dysarthria: Mandarin Dysarthria Speech Corpus Release and Customized System Design,graph
+arxiv_2407.06310,Geng et al. 2024,Geng; Xie; Deng; Jin; Li; Wang; Hu; Li; Meng; Liu,2024,Homogeneous Speaker Features for On-the-Fly Dysarthric and Elderly Speaker Adaptation,graph
+arxiv_2407.13782,Hu et al. 2024,Hu; Xie; Geng; Jin; Deng; Li; Wang; Cui; Wang; Meng; Liu,2024,Self-supervised ASR Models and Features For Dysarthric and Elderly Speech Recognition,graph
+arxiv_2407.18461,Wang et al. 2024,Wang; Zhao; Zhou; Kong; Qin,2024,Enhancing Dysarthric Speech Recognition for Unseen Speakers via Prototype-Based Adaptation,graph
+arxiv_2408.03399,Roque et al. 2024,Roque; Soares; Torgo,2024,RHiOTS: A Framework for Evaluating Hierarchical Time Series Forecasting Algorithms,graph
+arxiv_2408.17334,Hou et al. 2024,Hou; Wu; Chen; Wang; Zhu; Liu; Li; Wang,2024,Role of Data-driven Regional Growth Model in Shaping Brain Folding Patterns,graph
+arxiv_2409.00001,Pellano et al. 2024,Pellano; Strümke; Groos; Adde; Ihlen,2024,Evaluating Explainable AI Methods in Deep Learning Models for Early Detection of Cerebral Palsy,graph
+arxiv_2409.04799,Wang et al. 2024,Wang; Zhou; Zhao; Qin,2024,PB-LRDWWS System for the SLT 2024 Low-Resource Dysarthria Wake-Up Word Spotting Challenge,graph
+arxiv_2409.07884,Sheikh et al. 2024,Sheikh; Kaloga; Sahidullah; Kodrasi,2024,Graph Neural Networks for Parkinsons Disease Detection,graph
+arxiv_2409.10076,Liu et al. 2024,Liu; Kong; Guo; Zhuang; Gao; Wang; Xie,2024,Optimizing Dysarthria Wake-Up Word Spotting: An End-to-End Approach for SLT 2024 LRDWWS Challenge,graph
+arxiv_2409.13910,Biadsy et al. 2024,Biadsy; Chen; Elias; Kastner; Wang; Rosenberg; Ramabhadran,2024,Zero-shot Cross-lingual Voice Transfer for TTS,graph
+arxiv_2409.19818,Zheng et al. 2024,Zheng; Phukon; Hasegawa-Johnson,2024,Fine-Tuning Automatic Speech Recognition for People with Parkinson's: An Effective Strategy for Enhancing Speech Technology Accessibility,graph
+arxiv_2409.20060,Tempel et al. 2024,Tempel; Ihlen; Strümke,2024,Lightweight Neural Architecture Search for Cerebral Palsy Detection,graph
+arxiv_2410.04092,Fatemeh et al. 2024,Fatemeh; Rahil; Hassan,2024,Enhancement of Dysarthric Speech Reconstruction by Contrastive Learning,graph
+arxiv_2410.09289,Cai et al. 2024,Cai; Wang; Zhao; Yuan; McKenna; Friedman; Foot; Storey; Boente; Vhaduri; Min,2024,Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network,rag_holdout
+arxiv_2410.09635,Mamun et al. 2024,Mamun; Devoe; Evans; Britt; Klein-Seetharaman; Ghasemzadeh,2024,Use of What-if Scenarios to Help Explain Artificial Intelligence Models for Neonatal Health,graph
+arxiv_2410.12867,Attaluri et al. 2024,Attaluri; CHVS; Chittepu,2024,Empowering Dysarthric Speech: Leveraging Advanced LLMs for Accurate Speech Correction and Multimodal Emotion Analysis,graph
+arxiv_2411.00980,Hui et al. 2024,Hui; Zhang; Mohan,2024,Enhancing AAC Software for Dysarthric Speakers in e-Health Settings: An Evaluation Using TORGO,rag_holdout
+arxiv_2411.03714,Tempel et al. 2024,Tempel; Ihlen; Adde; Strümke,2024,Explaining Human Activity Recognition with SHAP: Validating Insights with Perturbation and Quantitative Measures,graph
+arxiv_2411.12214,Mehendale & Walishetti 2024,Mehendale; Walishetti,2024,DexAssist: A Voice-Enabled Dual-LLM Framework for Accessible Web Navigation,graph
+arxiv_2411.18266,Tang et al. 2024,Tang; Gao; Li; Yi; Jin; Zhai; Lei; Meng; Zhang; Xu; Wang; Chen; Wang; Yang; Wang; Wang; Cao; Feng; Smielewski; Pan; Song; Birchall; Occhipinti,2024,Wearable intelligent throat enables natural speech in stroke patients with dysarthria,graph
+arxiv_2412.03784,Choi et al. 2024,Choi; Lee; Koo,2024,Speech Recognition-based Feature Extraction for Enhanced Automatic Severity Classification in Dysarthric Speech,graph
+arxiv_2412.12111,Yeo 2024,Yeo,2024,Voice Biomarker Analysis and Automated Severity Classification of Dysarthric Speech in a Multilingual Context,graph
+arxiv_2412.13933,Reszka et al. 2024,Reszka; Janbakhshi; Purohit; Mohammadi,2024,Investigating the Effects of Diffusion-based Conditional Generative Speech Models Used for Speech Enhancement on Dysarthric Speech,graph
+arxiv_2412.14435,Roque et al. 2024,Roque; Soares; Cerqueira; Torgo,2024,Cherry-Picking in Time Series Forecasting: How to Select Datasets to Make Your Model Shine,graph
+arxiv_2412.16003,Tempel et al. 2024,Tempel; Groos; Ihlen; Adde; Strümke,2024,Choose Your Explanation: A Comparison of SHAP and GradCAM in Human Activity Recognition,graph
+arxiv_2412.16874,M et al. 2024,M; Gurugubelli; Kesavaraj; Vuppala,2024,A Multi-modal Approach to Dysarthria Detection and Severity Assessment Using Speech and Text Information,graph
+arxiv_2412.18832,Hu et al. 2024,Hu; Xie; Geng; Deng; Jin; Wang; Cui; Li; Li; Meng; Liu,2024,Structured Speaker-Deficiency Adaptation of Foundation Models for Dysarthric and Elderly Speech Recognition,graph
+arxiv_2501.04379,Wang et al. 2025,Wang; Xie; Geng; Hu; Xu; Chen; Li; Deng; Liu,2025,Phone-purity Guided Discrete Tokens for Dysarthric Speech Recognition,graph
+arxiv_2501.09592,Sporsem et al. 2025,Sporsem; Finserås; Adde; Strümke,2025,What Does Explainable AI Mean in Practice? Evaluative Requirements from a Longitudinal Clinical Case Study,rag_holdout
+arxiv_2501.10256,Hajal et al. 2025,Hajal; Hermann; Kulkarni; -Doss,2025,Unsupervised Rhythm and Voice Conversion of Dysarthric to Healthy Speech for ASR,graph
+arxiv_2501.14994,Singh et al. 2025,Singh; Wang; Zhong; Mendes; Hasegawa-Johnson; Abdulla; Shahamiri,2025,Robust Cross-Etiology and Speaker-Independent Dysarthric Speech Recognition,graph
+arxiv_2501.15858,Yeo et al. 2025,Yeo; Liss; Berisha; Mortensen,2025,Applications of Artificial Intelligence for Cross-language Intelligibility Assessment of Dysarthric Speech,graph
+arxiv_2501.19010,Lee et al. 2025,Lee; Im; Do; Kim; Ok; Lee,2025,DyPCL: Dynamic Phoneme-level Contrastive Learning for Dysarthric Speech Recognition,graph
+arxiv_2502.07029,Choi et al. 2025,Choi; Yeo; Chang; Watanabe; Mortensen,2025,Leveraging Allophony in Self-Supervised Speech Models for Atypical Pronunciation Assessment,graph
+arxiv_2503.01266,Moell & Aronsson 2025,Moell; Aronsson,2025,Voice Cloning for Dysarthric Speech Synthesis: Addressing Data Scarcity in Speech-Language Pathology,graph
+arxiv_2503.01892,Ilias & Askounis 2025,Ilias; Askounis,2025,Recognition of Dysarthria in Amyotrophic Lateral Sclerosis patients using Hypernetworks,graph
+arxiv_2503.04802,Moell et al. 2025,Moell; Aronsson; Östberg; Beskow,2025,The order in speech disorder: a scoping review of state of the art machine learning methods for clinical speech classification,graph
+arxiv_2503.08378,Cosma et al. 2025,Cosma; Abakasanga; Kousovista; Shabnam; Kaur; Akbari; Kiani; Zaccardi; Jun; Gangadharan,2025,Comorbidity Patterns and Temporal Associations of Multiple Long-Term Conditions in Adults with Intellectual Disability: an observational study in the United Kingdom,graph
+arxiv_2503.11433,Chavarrías et al. 2025,Chavarrías; Rodriguez-Cianca; Lanillos,2025,Adaptive Torque Control of Exoskeletons under Spasticity Conditions via Reinforcement Learning,graph
+arxiv_2503.16452,Pellano et al. 2025,Pellano; Strümke; Groos; Adde; Haugen; Ihlen,2025,Towards Biomarker Discovery for Early Cerebral Palsy Detection: Evaluating Explanations Through Kinematic Perturbations,graph
+arxiv_2504.12279,Osipov 2025,Osipov,2025,Dysarthria Normalization via Local Lie Group Transformations for Robust ASR,graph
+arxiv_2504.17960,Omar et al. 2025,Omar; Wang; Kungumaraju; Bhatt; Miranda,2025,VIGMA: An Open-Access Framework for Visual Gait and Motion Analytics,graph
+arxiv_2505.00409,Arasteh et al. 2025,Arasteh; Afza; Nguyen; Buess; Parvin; Arias-Vergara; Perez-Toro; Hung; Lotfinia; Gorges; Noeth; Schuster; Yang; Maier,2025,Perceptual implications of automatic anonymization in pathological speech,graph
+arxiv_2505.12991,Wagner et al. 2025,Wagner; Baumann; Engert; Lee; Nöth; Riedhammer; Bocklet,2025,Personalized Fine-Tuning with Controllable Synthetic Speech from LLM-Generated Transcripts for Dysarthric Speech Recognition,graph
+arxiv_2505.14874,Li et al. 2025,Li; Yeo; Choi; Pérez-Toro; Someki; Das; Yue; Orozco-Arroyave; Nöth; Mortensen,2025,Towards Inclusive ASR: Investigating Voice Conversion for Dysarthric Speech Recognition in Low-Resource Languages,graph
+arxiv_2505.19652,Wang et al. 2025,Wang; Jia; Shen; Wang; Li; Shu; Hu; Wu,2025,SACM: SEEG-Audio Contrastive Matching for Chinese Speech Decoding,graph
+arxiv_2505.20163,Quatra et al. 2025,Quatra; Koudounas; Salerno; Siniscalchi,2025,Exploring Generative Error Correction for Dysarthric Speech Recognition,graph
+arxiv_2505.20477,Ducorroy & Riad 2025,Ducorroy; Riad,2025,Robust fine-tuning of speech recognition models via model merging: application to disordered speech,graph
+arxiv_2505.22072,HU et al. 2025,HU; Xie; Geng; Deng; Wang; Li; Deng; Wang; Cui; Meng; Liu,2025,On-the-fly Routing for Zero-shot MoE Speaker Adaptation of Speech Foundation Models for Dysarthric Speech Recognition,graph
+arxiv_2505.23781,Khaleghpour & McKinney 2025,Khaleghpour; McKinney,2025,Unified AI for Accurate Audio Anomaly Detection,graph
+arxiv_2506.00350,Chen et al. 2025,Chen; Yang; Wu; Wu; Xu; Wu; Wu; Meng,2025,DiffDSR: Dysarthric Speech Reconstruction Using Latent Diffusion Model,graph
+arxiv_2506.00454,Park et al. 2025,Park; Gupta; Kwan; Fung; Yip; Nanayakkara,2025,Towards Temporally Explainable Dysarthric Speech Clarity Assessment,graph
+arxiv_2506.01618,Hajal et al. 2025,Hajal; Hermann; Hovsepyan; -Doss,2025,Unsupervised Rhythm and Voice Conversion to Improve ASR on Dysarthric Speech,graph
+arxiv_2506.04397,Sanchez & King 2025,Sanchez; King,2025,Can we reconstruct a dysarthric voice with the large speech model Parler TTS?,graph
+arxiv_2506.10165,Landau et al. 2025,Landau; Özdogan; Elvers; Mantegna; Somaiya; Jayalath; Kurth; Kwon; Shillingford; Farquhar; Jiang; Jerbi; Abdelhedi; Ramos; Gulcehre; Woolrich; Voets; Jones,2025,The 2025 PNPL Competition: Speech Detection and Phoneme Classification in the LibriBrain Dataset,graph
+arxiv_2506.11069,Zhong et al. 2025,Zhong; Geng; Hu; Li; Liu,2025,Regularized Federated Learning for Privacy-Preserving Dysarthric and Elderly Speech Recognition,graph
+arxiv_2506.16127,Das et al. 2025,Das; Singh; Gangwar; Umesh,2025,Improved Intelligibility of Dysarthric Speech using Conditional Flow Matching,graph
+arxiv_2506.16528,Phukon et al. 2025,Phukon; Zheng; Hasegawa-Johnson,2025,"Aligning ASR Evaluation with Human and LLM Judgments: Intelligibility Metrics Using Phonetic, Semantic, and NLI Approaches",rag_holdout
+arxiv_2506.21622,Pokel et al. 2025,Pokel; Moure; Boehringer; Gao,2025,Adapting Foundation Speech Recognition Models to Impaired Speech: A Semantic Re-chaining Approach for Personalization of German Speech,graph
+arxiv_2506.22810,Wang et al. 2025,Wang; Zhou; Zhao; Qin,2025,A Self-Training Approach for Whisper to Enhance Long Dysarthric Speech Recognition,graph
+arxiv_2507.17326,Davudova et al. 2025,Davudova; Cai; Giunchiglia; Gruia; Sanguedolce; Hampshire; Geranmayeh,2025,Application of Whisper in Clinical Practice: the Post-Stroke Speech Assessment during a Naming Task,graph
+arxiv_2507.23615,Roque et al. 2025,Roque; Cerqueira; Soares; Torgo,2025,L-GTA: Latent Generative Modeling for Time Series Augmentation,graph
+arxiv_2508.05102,Anuprabha et al. 2025,Anuprabha; Gurugubelli; Vuppala,2025,Fairness in Dysarthric Speech Synthesis: Understanding Intrinsic Bias in Dysarthric Speech Cloning using F5-TTS,graph
+arxiv_2508.06391,Mihajlik et al. 2025,Mihajlik; Székely; Barta; Kádár; Dobsinszki; Tóth,2025,Improved Dysarthric Speech to Text Conversion via TTS Personalization,graph
+arxiv_2508.08027,Aboeitta et al. 2025,Aboeitta; Sharshar; Nafea; Shehata,2025,Bridging ASR and LLMs for Dysarthric Speech Recognition: Benchmarking Self-Supervised and Generative Approaches,graph
+arxiv_2508.10412,Jeon et al. 2025,Jeon; Im; Kim; Lee,2025,Facilitating Personalized TTS for Dysarthric Speakers Using Knowledge Anchoring and Curriculum Learning,graph
+arxiv_2508.17980,Groot et al. 2025,Groot; Patel; Kayande; Scharenborg; Yue,2025,Objective and Subjective Evaluation of Diffusion-Based Speech Enhancement for Dysarthric Speech,graph
+arxiv_2508.18732,Xiao et al. 2025,Xiao; Peng; Zhang,2025,Cross-Learning Fine-Tuning Strategy for Dysarthric Speech Recognition Via CDSD database,graph
+arxiv_2509.13442,Roy et al. 2025,Roy; Kathania; Sapkota,2025,Enhancing Speaker-Independent Dysarthric Speech Severity Classification with DSSCNet and Cross-Corpus Adaptation,graph
+arxiv_2509.15516,Agarwal et al. 2025,Agarwal; Zhang; Yu; Wang,2025,The Universal Personalizer: Few-Shot Dysarthric Speech Recognition via Meta-Learning,graph
+arxiv_2509.16718,Raja et al. 2025,Raja; Ganesan; Syamkumar; Banerjee; Schwartz,2025,Idiosyncratic Versus Normative Modeling of Atypical Speech Recognition: Dysarthric Case Studies,graph
+arxiv_2509.19231,Rosero et al. 2025,Rosero; Yeo; Mortensen; Slot; Hallac; Busso,2025,Finding My Voice: Generative Reconstruction of Disordered Speech for Automated Clinical Evaluation,graph
+arxiv_2509.19946,Wihlborg et al. 2025,Wihlborg; Goodall; Wheatley; Webber; Tam; Weaver; Pal; Chandran; Seth; Watts; Valentini-Botinhao,2025,Evaluating pretrained speech embedding systems for dysarthria detection across heterogenous datasets,graph
+arxiv_2509.20397,Pokel et al. 2025,Pokel; Moure; Boehringer; Liu; Gao,2025,Variational Low-Rank Adaptation for Personalized Impaired Speech Recognition,graph
+arxiv_2509.25048,Hernandez et al. 2025,Hernandez; Vergara; Maier; Pérez-Toro,2025,Confidence-Guided Error Correction for Disordered Speech Recognition,graph
+arxiv_2509.26400,Graffagnino et al. 2025,Graffagnino; Gasq; Patte; Sijobert; Coste,2025,Real-time gait event detection using motion capture to control an electrical stimulator: Proof-of-concept,graph
+arxiv_2510.03986,Raghu et al. 2025,Raghu; Raghu; Vivek; Budman; Mansour,2025,"A Multilingual Framework for Dysarthria: Detection, Severity Classification, Speech-to-Text, and Clean Speech Generation",graph
+arxiv_2510.04219,Yue et al. 2025,Yue; Kayande; Cvetkovic; Loweimi,2025,Probing Whisper for Dysarthric Speech in Detection and Assessment,graph
+arxiv_2510.13357,Al-Ali et al. 2025,Al-Ali; Ghavamipour; Caselli; Turkmen; Talat; Aldarmaki,2025,Personal Attribute Leakage in Federated Speech Models,graph
+arxiv_2510.16700,Wang et al. 2025,Wang; Zhao; Zhou; Qin,2025,Zero- and One-Shot Data Augmentation for Sentence-Level Dysarthric Speech Recognition in Constrained Scenarios,graph
+arxiv_2510.20113,Lou et al. 2025,Lou; Huang; Paik; Hu; Quigley; Hu; Yao,2025,SpeechAgent: An End-to-End Mobile Infrastructure for Speech Impairment Assistance,graph
+arxiv_2510.22237,Gurugubelli 2025,Gurugubelli,2025,Bridging the Perceptual-Statistical Gap in Dysarthria Assessment: Why Machine Learning Still Falls Short,graph
+arxiv_2511.02270,Jia et al. 2025,Jia; Tu; Jin; Wang; Zhang,2025,Augmenting Open-Vocabulary Dysarthric Speech Assessment with Human Perceptual Supervision,graph
+arxiv_2511.07895,Jo et al. 2025,Jo; Lee; Ko,2025,Toward Robust EEG-based Intention Decoding during Misarticulated Speech in Dysarthria,graph
+arxiv_2511.16856,Sacramento et al. 2025,Sacramento; Garcia; Vilela; Sacramento; Ferreira,2025,The use of vocal biomarkers in the detection of Parkinson's disease: a robust statistical performance comparison of classic machine learning models,graph
+arxiv_2512.02669,Deshpande et al. 2025,Deshpande; Battula; Panda; Kopparapu,2025,SAND Challenge: Four Approaches for Dysartria Severity Classification,graph
+arxiv_2512.06304,Song et al. 2025,Song; Wei; Wang; Hu; Chen; Han,2025,Degrading Voice: A Comprehensive Overview of Robust Voice Conversion Through Input Manipulation,graph
+arxiv_2512.17474,Alsayegh & Masood 2025,Alsayegh; Masood,2025,Benchmarking Commercial Speech Recognition and Multimodal Large Language Models on Dysarthric Speech: Severity-Stratified Baselines and Architecture-Specific Prompting Effects,graph
+arxiv_2601.06844,Ziogas et al. 2026,Ziogas; Shehhi; Khandoker; Hadjileontiadis,2026,Variational decomposition autoencoding improves disentanglement of latent representations,graph
+arxiv_2601.21205,Yeo et al. 2026,Yeo; Liss; Berisha; Mortensen,2026,Multilingual Dysarthric Speech Assessment Using Universal Phone Recognition and Language-Specific Phonemic Contrast Modeling,graph
+arxiv_2601.21347,Zheng et al. 2026,Zheng; Dong; Phukon; Hasegawa-Johnson; Yoo,2026,Towards Robust Dysarthric Speech Recognition: LLM-Agent Post-ASR Correction Beyond WER,graph
+arxiv_2602.05406,Wiafe et al. 2026,Wiafe; Ekpezu; Salihs; Atsakpo; Winful; Abdulai,2026,Enabling Automatic Disordered Speech Recognition: An Impaired Speech Dataset in the Akan Language,graph
+arxiv_2602.08696,Wang et al. 2026,Wang; Zhong; Lin; Huang; Pan; Liang; Wang; Siok,2026,Controllable Dysarthric Speech Synthesis with Patient-Specific Conditioning for Speaker-Diverse ASR Augmentation,graph
+arxiv_2603.01369,Wu et al. 2026,Wu; Liu; Fan; Tang; Zhang; Zhang,2026,DARS: Dysarthria-Aware Rhythm-Style Synthesis for ASR Enhancement,graph
+arxiv_2603.01382,Wu et al. 2026,Wu; Tang; Fan; Liao; Zhang,2026,End-to-End Simultaneous Dysarthric Speech Reconstruction with Frame-Level Adaptor and Multiple Wait-k Knowledge Distillation,graph
+arxiv_2603.06803,Singh et al. 2026,Singh; Gajbhiye; Mishra,2026,A Hybrid Machine Learning Model for Cerebral Palsy Detection,graph
+arxiv_2603.14002,Feghhi et al. 2026,Feghhi; Hu; Hadidi; Kao,2026,LightBeam: An Accurate and Memory-Efficient CTC Decoder for Speech Neuroprostheses,graph
+arxiv_2603.15261,Jiang et al. 2026,Jiang; Qi; Huo; Gao; Chen,2026,Two-Stage Adaptation for Non-Normative Speech Recognition: Revisiting Speaker-Independent Initialization for Personalization,graph
+arxiv_2603.15988,Bae et al. 2026,Bae; Zheng; Kim; Yoo; Hasegawa-Johnson,2026,Something from Nothing: Data Augmentation for Robust Severity Level Estimation of Dysarthric Speech,graph
+arxiv_2603.22225,Hernandez et al. 2026,Hernandez; Yeo; Choi; Li; Yue; Das; Rusz; Doss; Orozco-Arroyave; Arias-Vergara; Maier; Nöth; Mortensen; Harwath; Perez-Toro,2026,Adapting Self-Supervised Speech Representations for Cross-lingual Dysarthria Detection in Parkinson's Disease,graph
+arxiv_2603.22371,Yang et al. 2026,Yang; Chen; He,2026,Multimodal Fusion of Skeleton Dynamics and Clinical Gait Features for Video-Based Cerebral Palsy Severity Assessment,graph
+arxiv_2603.28246,Goller et al. 2026,Goller; Fraser; Graßl,2026,Voice-Controlled Scratch for Children with (Motor) Disabilities,graph
+arxiv_2604.10123,Muller et al. 2026,Muller; Barrañón; Roberts,2026,Training-Free Cross-Lingual Dysarthria Severity Assessment via Phonological Subspace Analysis in Self-Supervised Speech Representations,graph
+arxiv_2604.16441,Cha et al. 2026,Cha; Chun; Park,2026,iPhoneme: Brain-to-Text Communication for ALS Using ConformerXL Decoding,rag_holdout
+arxiv_2604.16445,Sannino et al. 2026,Sannino; Falco; Brancati; Verde; Frucci; Riccio; Bevilacqua; Marino; Aruta; Iuzzolino; Senerchia; Spisto; Dubbioso,2026,SAND: The Challenge on Speech Analysis for Neurodegenerative Disease Assessment,graph
+arxiv_2604.21628,Engert et al. 2026,Engert; Wagner; Riedhammer; Bocklet,2026,Time vs. Layer: Locating Predictive Cues for Dysarthric Speech Descriptors in wav2vec 2.0,graph
+arxiv_2604.21706,Muller et al. 2026,Muller; Barrañón; Roberts,2026,"Phonological Subspace Collapse Is Aetiology-Specific and Cross-Lingually Stable: Evidence from 3,374 Speakers",graph
+arxiv_2605.02782,Moure et al. 2026,Moure; Pokel; Bounajma; Gao; Boehringer; Cheng; Liu,2026,When Audio-Language Models Fail to Leverage Multimodal Context for Dysarthric Speech Recognition,graph
+arxiv_2605.11314,Reddy et al. 2026,Reddy; Donahue; Bauer; Sienko; Bagley; Krzak; Eveld; Kruger; Chafetz; Kulkarni; Kwon,2026,Quantifying Rodda and Graham Gait Classification from 3D Markerless Kinematics derived from a Single-view Video in a Heterogeneous Pediatric Clinical Cohort,graph
+arxiv_2606.07606,Wang et al. 2026,Wang; Li; Zhou; Shi; Zhang; Chen; Mu,2026,QDSP: An Interpretable Structured Learning Framework for Predicting Death or Cerebral Palsy in Very Low Birth Weight Infants,graph
+arxiv_2606.09271,Theodosiou et al. 2026,Theodosiou; Ilias; Askounis,2026,Multi-View Speech Representation Learning for Parkinson's Disease Detection Using Context-guided Cross-modal Attention,graph
+arxiv_2606.13253,Zhong et al. 2026,Zhong; Geng; Deng; Hu; Liu,2026,Towards Personalized Federated Learning for Dysarthric Speech Recognition,graph
+arxiv_2606.17616,Gonzalez-Machorro et al. 2026,Gonzalez-Machorro; Heynitz; Hanslmeier; Grimm; Deac; Gründel; Cordts; Schuller,2026,Towards Speech Impairment Prediction in German-Speaking Individuals with Amyotrophic Lateral Sclerosis,graph
+arxiv_2606.18645,Jia et al. 2026,Jia; Tu; Jin; Wang; Zhang,2026,Augmenting Dysarthric Speech Severity Assessment with MOS Supervision,rag_holdout
+arxiv_2606.19791,Sinha et al. 2026,Sinha; Kathania; Kadiri; Narayanan,2026,"Cross-Dataset, Age, and Gender Generalization: A Comprehensive Analysis of Fine-Tuning Strategies for Low-Resource Children's ASR",rag_holdout
+arxiv_2606.19793,Sapkota et al. 2026,Sapkota; Kathania; Kurimo; Kadiri; Narayanan,2026,Systematic Study of Dysarthric Speech Recognition: Spectral Features and Acoustic Models,graph
+arxiv_2606.19797,Sapkota et al. 2026,Sapkota; Kathania; Kadiri; Narayanan,2026,Improving End-to-End Speech Recognition for Dysarthric Speech through In-Domain Data Augmentation,graph
+arxiv_2606.19823,Singh et al. 2026,Singh; Wang; Zhong; Mendes; Hasegawa-Johnson; Abdulla; Shahamiri,2026,Low-Burden Data Augmentation for Dysarthric ASR via Zero-Shot Voice Cloning,rag_holdout
+arxiv_2606.20266,Eom et al. 2026,Eom; Yoon; Yoon; Hasegawa-Johnson; Yoo,2026,Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning,graph
+arxiv_2606.21306,Wu et al. 2026,Wu; Sun; Li; Loweimi; Williams; Yue,2026,Towards Dys-XAI: Influence-Based Explanations for Dysarthria Severity Assessment,graph
+arxiv_2606.22178,Roy et al. 2026,Roy; Kathania; Sapkota; Kadiri; Narayanan,2026,DSSCNet: A Transfer Learning Framework for Cross-Corpus Dysarthric Speech Severity Classification,graph
+arxiv_2606.22910,Jeong et al. 2026,Jeong; Lee; Chang; Koo,2026,Cross-lingual Retrieval-Augmented Classification for Dysarthria Severity Assessment,graph
+arxiv_2606.24088,Sapkota et al. 2026,Sapkota; Kathania; Kurimo; Narayanan; Kadiri,2026,Autoencoder based optimized SSL representations: Complexity Minimization and improved Dysarthric ASR,graph
+arxiv_2606.26951,Hougaard et al. 2026,Hougaard; Dalgaard; Klebæk; Knoche; Jochumsen,2026,What Holds Back Brain-Computer Interfaces? Uncovering Challenges and Opportunities in BCI-controlled Games for Cerebral Palsy Rehabilitation,graph
+arxiv_2606.30237,Zhang et al. 2026,Zhang; Groot; Martinez; Scharenborg,2026,Comparing Human and Automatic Recognition of Dutch Dysarthric Continuous Speech: A Case Study,graph
+arxiv_2606.31722,Huber et al. 2026,Huber; Kernahan; Waibel,2026,Adapting Foundation ASR Models to Dysarthric Speech: A Case Study,graph
+arxiv_2607.16967,Chen & Hirschberg 2026,Chen; Hirschberg,2026,An Audio Language Model-Based Voice Concept Bottleneck Framework for Interpretable Health Assessment,graph
+arxiv_2607.17615,Wu et al. 2026,Wu; Xu; Wang; Jiang; Zhao; Luo,2026,Re-Sonance: A Dysarthric Asynchronous Real-Time Speech Conversion System Based on a Three-Stage Cascaded ASR-LLM-TTS Architecture,graph
+arxiv_2607.19417,Saadatyar et al. 2026,Saadatyar; Damiano; Behboodi,2026,Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy,graph
+arxiv_2607.25284,TaghiBeyglou et al. 2026,TaghiBeyglou; Bagheri; Sejdic,2026,Multi-Phonation Graph Learning with Self-Supervised Speech Embeddings for ALS Detection and Progression Prediction,graph
+arxiv_2608.00356,Li et al. 2026,Li; Shen; Yang; Cao; Yun; Gao; Chen; Xu; Cao; Huang,2026,The 1st AI Children Challenge,graph
+arxiv_2608.00371,Shen et al. 2026,Shen; Li; Huang; Liu; Cao; Jin; Li; Liu; Kim; Zhu; Fangzhou; Cao; Chen; Lourentzou; Rehg,2026,Decoding Children's Gait Behavior,graph
+arxiv_2608.01865,Muthu et al. 2026,Muthu; Gupta; Tay; Zhang; Zhengkui; Tong,2026,Analyzing Speech Condition Effects in Dysarthric ASR: A Layer-wise Probing Study,graph
+arxiv_2608.08976,Su & Sun 2026,Su; Sun,2026,Label-Free Parkinson's Disease Screening from Face and Voice through Mechanistic Interpretability,graph
+arxiv_2608.28371,Alam 2026,Alam,2026,Real-Time Musculoskeletal Surrogates for Pediatric Cerebral Palsy: a Credibility Pilot,graph
+arxiv_2609.01840,Cotton et al. 2026,Cotton; Joshi; Peyton,2026,Cross-Model Distillation of a Human-Pose Foundation Model from Unannotated Infant Video for Markerless 3D Pose Estimation,graph
+arxiv_2609.02735,Muller et al. 2026,Muller; Tóth; Roberts,2026,Choosing a PEFT Variant for Per-Patient Dysarthric ASR: A Single-Speaker Case Study on Two ASR Bases,graph
+arxiv_2609.12122,Yeo et al. 2026,Yeo; Choi; Kothadia; Berisha; Liss; Mortensen; Harwath,2026,Quantifying Consonant Contributions to Word Intelligibility via Acoustic Masking,graph
+arxiv_2609.16855,Wang et al. 2026,Wang; Xie; Geng; Xu; Deng; Chen; Deng; Liu,2026,Differentiable and Severity-invariant Discrete Tokens for Dysarthric Speech Recognition,graph
+arxiv_2609.20875,Pals & Tejedor-Garcia 2026,Pals; Tejedor-Garcia,2026,Cross-Lingual Parkinson's Disease Severity Assessment Using Pre-trained Speech Embeddings: A Multi-Class Evaluation,graph
+arxiv_2609.21080,Jouaiti & Ma 2026,Jouaiti; Ma,2026,All I Hear is Noise: Investigating Clever Hans Effects in Clinical Speech Datasets,graph
+arxiv_2609.21436,Xu et al. 2026,Xu; Dong; Yan; Wang; Jiao; Chen,2026,AESSI: An Around-Ear Silent Speech Interface for Cross-Day Online Reuse without Test-Day Calibration,graph
+arxiv_2609.21789,Muller et al. 2026,Muller; Barrañón; Roberts,2026,Per-Aetiology Contrastive Severity Embeddings with Phonological Pseudo-Labelling for Multilingual Dysarthric Speech,graph
+arxiv_2609.28877,Wang et al. 2026,Wang; Hasegawa-Johnson; Zheng; Yoo,2026,Learning New Words from Unlabeled Test Data in Automatic Speech Recognition,graph
+arxiv_2610.03017,Nadrchal et al. 2026,Nadrchal; Swain; Schmid; Widmer; Primus,2026,Personalized Automatic Speech Recognition for a Dysarthric and Tracheostomic Speaker using Artificial Conversations,graph
+arxiv_2610.03352,Amiri et al. 2026,Amiri; Shahreza; Frossard; Kodrasi,2026,Augmenting Large Audio Language Models with Low-Level Acoustic Features for Dysarthric Speech Detection,graph
+arxiv_2610.05944,Pedro et al. 2026,Pedro; Perrotin; Hueber,2026,Enhancing Pathological Speech through Articulatory Bottlenecks,graph
+arxiv_2610.10055,Cesar et al. 2026,Cesar; Mochida; Ghnatios,2026,Human movement reconstruction through latent structural representations during assisted transitions and multidirectional hopping,graph
+arxiv_2610.11825,Chinmayi et al. 2026,Chinmayi; Nassib; Harrison; Celine; Vanessa; Romuald; Guillaume,2026,Self-Supervised Speech Representations for Cross-Speaker Dysarthria Detection During Awake Craniotomy,graph
+arxiv_cmp-lg_9506018,Vaillant & Checler 1995,Vaillant; Checler,1995,Intelligent Voice Prosthesis: Converting Icons into Natural Language Sentences,graph
+arxiv_cmp-lg_9703003,Vaillant 1997,Vaillant,1997,A Semantics-based Communication System for Dysphasic Subjects,graph
+pubmed_24301005,Kuperminc et al. 2013,Kuperminc; Gottrand; Samson-Fang; Arvedson; Bell; Craig; Sullivan,2013,Nutritional management of children with cerebral palsy: a practical guide,graph
+pubmed_25631784,Bloch et al. 2015,Bloch; Saldert; Ferm,2015,Problematic topic transitions in dysarthric conversation,graph
+pubmed_2629622,Pharoah et al. 1989,Pharoah; Cooke; Rosenbloom,1989,Acquired cerebral palsy,graph
+pubmed_28980624,Hardiman et al. 2017,Hardiman; Al-Chalabi; Chio; Corr; Logroscino; Robberecht; Shaw; Simmons; van den Berg,2017,Amyotrophic lateral sclerosis,graph
+pubmed_28983422,Barkmeier-Kraemer & Clark 2017,Barkmeier-Kraemer; Clark,2017,Speech-Language Pathology Evaluation and Management of Hyperkinetic Disorders Affecting Speech and Swallowing Function,graph
+pubmed_29184336,Thoppil et al. 2017,Thoppil; Kumar; Kumar; Amose,2017,Speech Signal Analysis and Pattern Recognition in Diagnosis of Dysarthria,graph
+pubmed_30394416,Dilli et al. 2015,Dilli; Ayaz; Sarıkaya; Kaplanoglu; Hekimog Lu,2015,Hallervorden-Spatz Syndrome,graph
+pubmed_30705241,Pennington et al. 2019,Pennington; Stamp; Smith; Kelly; Parker; Stockwell; Aluko; Othman; Brittain; Vale,2019,Internet delivery of intensive speech and language therapy for children with cerebral palsy: a pilot randomised controlled trial,graph
+pubmed_31221008,Shriberg 2019,Shriberg,2019,Introduction: Motor Speech Disorders in Idiopathic Speech Delay and in Complex Neurodevelopmental Disorders: Introduction,graph
+pubmed_32604092,Kuschmann & Lowit 2021,Kuschmann; Lowit,2021,Pausing and Sentence Stress in Children with Dysarthria due to Cerebral Palsy,graph
+pubmed_33190131,Calvo et al. 2021,Calvo; Tropea; Viganò; Scialla; Cavalcante; Grajzer; Gilardone; Corbo,2021,Evaluation of an Automatic Speech Recognition Platform for Dysarthric Speech,graph
+pubmed_33521952,Veenhuis et al. 2021,Veenhuis; van Os; van Gerven; van Haaften; Mulder; Weemaes; Willemsen,2021,Dysarthria in children and adults with ataxia telangiectasia,graph
+pubmed_33819974,Kaya Özçora 2021,Kaya Özçora,2021,The relationship between breast milk intake and speech in children with cerebral palsy,graph
+pubmed_34489632,Morrison et al. 2021,Morrison; Hays; Kilgard,2021,Vagus Nerve Stimulation as a Potential Adjuvant to Rehabilitation for Post-stroke Motor Speech Disorders,graph
+pubmed_34942852,Liu & Chen 2021,Liu; Chen,2021,Consonantal Landmarks as Predictors of Dysarthria among English-Speaking Adults with Cerebral Palsy,graph
+pubmed_35155816,Chenausky et al. 2019,Chenausky; Brignell; Morgan; Tager-Flusberg,2019,"Motor speech impairment predicts expressive language in minimally verbal, but not low verbal, individuals with autism spectrum disorder",graph
+pubmed_35262181,Long et al. 2022,Long; Mahr; Natzke; Rathouz; Hustad,2022,Longitudinal change in speech classification between 4 and 10 years in children with cerebral palsy,graph
+pubmed_35326321,Clark et al. 2022,Clark; Duffy; Strand; Hanley; Solomon,2022,Orofacial Muscle Strength across the Dysarthrias,graph
+pubmed_35412848,Lévêque et al. 2022,Lévêque; Slis; Lancia; Bruneteau; Fougeron,2022,Acoustic Change Over Time in Spastic and/or Flaccid Dysarthria in Motor Neuron Diseases,graph
+pubmed_35645275,Basagni et al. 2022,Basagni; Martelli; Ruffini; Mazzucchi; Cecchi,2022,Progressive Unspecified Motor Speech Disorder: A Longitudinal Single Case Study of an Older Subject,graph
+pubmed_35915860,Li et al. 2022,Li; He; Jin; Li; Sun; Wang,2022,Isolated dysarthria as the sole manifestation of myasthenia gravis: a case report,graph
+pubmed_36114518,Summaka et al. 2022,Summaka; Hannoun; Harati; Daoud; Zein; Estephan; Naim; Nasser,2022,Neuroanatomical regions associated with non-progressive dysarthria post-stroke: a systematic review,graph
+pubmed_36315648,Saffari et al. 2023,Saffari; Kellner; Jordan; Rosengarten; Mo; Zhang; Strelko; Neuser; Davis; Yoshikura; Futamura; Takeuchi; Nabatame; Ishiura; Tsuji; Aldeen; Cali; Rocca; Houlden; Efthymiou; Assmann; Yoon; Trombetta; Kivisäkk; Eichler; Nan; Takiyama; Tessa; Santorelli; Sahin; Blackstone; Yang; Schüle; Ebrahimi-Fakhari,2023,The clinical and molecular spectrum of ZFYVE26-associated hereditary spastic paraplegia: SPG15,graph
+pubmed_36358397,Fougeron et al. 2022,Fougeron; Kodrasi; Laganaro,2022,Differentiation of Motor Speech Disorders through the Seven Deviance Scores from MonPaGe-2.0.s,graph
+pubmed_36473366,Jacinto-Scudeiro et al. 2023,Jacinto-Scudeiro; Rothe-Neves; Dos Santos; Machado; Burguêz; Padovani; Ayres; Rech; González-Salazar; Junior; Saute; Olchik,2023,Dysarthria in hereditary spastic paraplegia type 4,graph
+pubmed_36480697,Lansford et al. 2023,Lansford; Barrett; Borrie,2023,Cognitive Predictors of Perception and Adaptation to Dysarthric Speech in Young Adult Listeners,graph
+pubmed_36672094,Ziegler et al. 2023,Ziegler; Schölderle; Brendel; Risch; Felber; Ott; Goldenberg; Vogel; Bötzel; Zettl; Lorenzl; Lampe; Strecker; Synofzik; Lindig; Ackermann; Staiger,2023,Speech and Nonspeech Parameters in the Clinical Assessment of Dysarthria: A Dimensional Analysis,graph
+pubmed_36892950,Hustad et al. 2023,Hustad; Mahr; Soriano; Rathouz,2023,Developmental Cut-Points for Atypical Speech Intelligibility in Children With Cerebral Palsy,graph
+pubmed_37099755,Staiger et al. 2023,Staiger; Schroeter; Ziegler; Pino; Regenbrecht; Schölderle; Rieger; Riedl; Müller-Sarnowski; Diehl-Schmid,2023,Speech Motor Profiles in Primary Progressive Aphasia,graph
+pubmed_37365796,Xia et al. 2023,Xia; Pei; Chen; Wang; Hu; Wang,2023,"Effects of Conventional Speech Therapy with Liuzijue Qigong, a Traditional Chinese Method of Breath Training, in 70 Patients with Post-Stroke Spastic Dysarthria",graph
+pubmed_37549162,Alhinti et al. 2023,Alhinti; Cunningham; Christensen,2023,The Dysarthric Expressed Emotional Database (DEED): An audio-visual database in British English,graph
+pubmed_37621859,Warmbier et al. 2023,Warmbier; Popiel; Guzik; Drużbicki; Bartosik-Psujek,2023,"Objective assessment of dysarthric disorders in patients with multiple sclerosis depending on sex, age, and type of text read",rag_holdout
+pubmed_37889538,Alaka & Shibwabo 2023,Alaka; Shibwabo,2023,Models and Approaches for Comprehension of Dysarthric Speech Using Natural Language Processing: Systematic Review,graph
+pubmed_38139496,Li et al. 2023,Li; Wohlan; Pham; Chan; Ward; Hennessey; Tan,2023,Improving Text-Independent Forced Alignment to Support Speech-Language Pathologists with Phonetic Transcription,graph
+pubmed_38248226,Ziegler et al. 2023,Ziegler; Staiger; Schölderle,2023,Profiles of Dysarthria: Clinical Assessment and Treatment,graph
+pubmed_38356848,Ashraf et al. 2024,Ashraf; Mumtaz; Saqulain,2024,Treatment approaches to Motor Speech Disorders: A step towards Evidence Based Practice,graph
+pubmed_38445096,Shabber & Sumesh 2024,Shabber; Sumesh,2024,AFM signal model for dysarthric speech classification using speech biomarkers,graph
+pubmed_38512040,Maffei et al. 2024,Maffei; Chenausky; Haenssler; Abbiati; Tager-Flusberg; Green,2024,Exploring Motor Speech Disorders in Low and Minimally Verbal Autistic Individuals: An Auditory-Perceptual Analysis,graph
+pubmed_38606392,Naeini et al. 2024,Naeini; Simmatis; Jafari; Yunusova; Taati,2024,Improving Dysarthric Speech Segmentation With Emulated and Synthetic Augmentation,graph
+pubmed_38843620,Kuin et al. 2024,Kuin; Groothuis; Buit; Janssen; Knuijt,2024,Dysarthria and dysphagia in patients with mitochondrial diseases,graph
+pubmed_39257968,Mitchel et al. 2024,Mitchel; Turner; Walsh; Torene; Myers; Taylor,2024,MED13L-related disorder characterized by severe motor speech impairment,graph
+pubmed_39604526,Vinotha et al. 2024,Vinotha; Hepsiba; Vijay Anand; Andrew; Jennifer Eunice,2024,Enhancing dysarthric speech recognition through SepFormer and hierarchical attention network models with multistage transfer learning,graph
+pubmed_39682602,Hsu et al. 2024,Hsu; Lin; Wang,2024,Enhancing Dysarthric Voice Conversion with Fuzzy Expectation Maximization in Diffusion Models for Phoneme Prediction,graph
+pubmed_40063084,Adank et al. 2025,Adank; Wang; Hepworth; Borrie,2025,Perceptual adaptation to dysarthric speech is modulated by concurrent phonological processing: A dual task study,graph
+pubmed_40408447,Kretch et al. 2025,Kretch; Marcinowski; Koziol; Harbourne; Hsu; Lobo; Willett; Dusing,2025,Sitting and caregiver speech input in typically developing infants and infants with cerebral palsy,graph
+pubmed_40409971,Mitchell et al. 2025,Mitchell; El Kouaissi; Duncan-Zaleski; Bowen; Conroy; Whelan; Wallace; Cheyne; Kirkham,2025,How do we measure dysarthria after stroke? A systematic review to guide the core outcome set for dysarthria,graph
+pubmed_40710301,Pasqualucci et al. 2025,Pasqualucci; Angeletti; Rosso; Fico; Zoccali; Tirassa; De Virgilio; de Vincentiis; Severini,2025,Management of Dysarthria in Amyotrophic Lateral Sclerosis,graph
+pubmed_40833474,Björelius et al. 2026,Björelius; Tsilingaridis; Johansson; Trang; Grigoriadis; Thorman; Terband,2026,Chewing efficiency in children with motor speech disorders,graph
+pubmed_40993520,Mitchel et al. 2025,Mitchel; Turner; Walsh; Torene; Myers; Taylor,2025,MED13L-related disorder characterized by severe motor speech impairment,graph
+pubmed_41223239,Kadirvelu et al. 2025,Kadirvelu; Stumpf; Waibel; Faisal,2025,Speaker-independent dysarthria severity classification using self-supervised transformers and multi-task learning,graph
+pubmed_41298571,Remya et al. 2025,Remya; Ishwar; Nedungadi,2025,A Hybrid Cross-Attentive CNN-BiLSTM-Transformer Network for Dysarthria Severity Classification,rag_holdout
+pubmed_41375893,Gratzer et al. 2025,Gratzer; Gdynia; Sasse; Beese; Winterholler; Bauer; Schröter; Gdynia,2025,Rehabilitation in Amyotrophic Lateral Sclerosis: Recommendations for Clinical Practice and Further Research,graph
+pubmed_41518136,Rodriguez-Porcel et al. 2026,Rodriguez-Porcel; Ali; Bruno; Cuevas; Dhall; Dunne-Platero; Golbe; Haq; Herndon; Honig; Kang; Kremen; Lamotte; McFarland; Mir; Montaser-Kouhsari; Pantelyat; Page; Pickett; Verdun; Richardson; Shurer; Troche; Utianski; Villarreal-Cavazos; Virmani; Wills,2026,Voice and Speech in Atypical Parkinsonian Disorders,graph
+pubmed_41530369,Van Niel et al. 2026,Van Niel; Lauretta; Baker; O'Donnell; Boulton; Brenchley; Coman; Michellis; Goel; Thompson; Webster; Paxton; Stark; Scheffer; Hildebrand; Amor; Morgan,2026,Childhood motor speech disorders: who to prioritise for genetic testing,graph
+pubmed_41949936,Abdelhadi et al. 2025,Abdelhadi; Messelmani; Chaker; Souissi; Soussi; Beldi; Derbali; Mansour; Zaouali,2025,Tunisian Validation of the Dysarthria Clinical Evaluation Battery,graph
+pubmed_42426485,Abdallah et al. 2026,Abdallah; Misy; Marion; Kanthila; Panheleux; Saliou; Seizeur; Dardenne,2026,Dual-view fusion of log-mel spectrogram encodings for dysarthria detection: use in the context of awake brain surgery,graph
+pubmed_42854025,Deng & Gao 2026,Deng; Gao,2026,Two siblings presented with spastic paraplegia and psychomotor retardation with or without seizures with HACE1 variants: A case report and literature review,graph
