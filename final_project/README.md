@@ -7,7 +7,7 @@ than a language model alone.
 
 ## The benchmark
 
-69 questions over the full corpus of 378 texts (363 in the graphs), in `benchmark/benchmark_v2.json`:
+69 questions over the full corpus of 378 texts (363 in the graphs), in `benchmark/benchmark.json`:
 
 | Strength | Question types (number) |
 | --- | --- |
@@ -51,6 +51,6 @@ and LLM graphs (363 papers), next to the exam script `run_qa_eval.py`. From `ass
 
 | Path | What it is |
 | --- | --- |
-| `benchmark/benchmark_v2.json` | the benchmark |
+| `benchmark/benchmark.json` | the benchmark |
 | `../assignment2/scripts/run_benchmark.py` | the evaluation script, with `paper_metadata.csv` (authors, year and title of the 378 papers) and `fetch_paper_metadata.py`, which built it |
 | `report.md` | report draft |

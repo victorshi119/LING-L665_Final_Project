@@ -9,7 +9,7 @@ REALLMS, temperature 0) and differ only in what they are given:
 
 Lives in assignment2/scripts/ (next to run_qa_eval.py) with paper_metadata.csv, and uses common.py
 (load_triples) and llm_extract.py (model, REALLMS URL, API key) from there. The benchmark file is
-final_project/benchmark/benchmark_v2.json in the same repository (the default).
+final_project/benchmark/benchmark.json in the same repository (the default).
 
 What differs from run_qa_eval.py (the exam run):
 - Papers. Each triple is shown with its paper ("[Kuschmann & Lowit 2021: <title>]"), and a
@@ -303,8 +303,8 @@ def summarize(rows: list[dict], systems: list[str]) -> tuple[str, list[dict]]:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--benchmark", type=Path,
-                    default=ROOT.parent / "final_project" / "benchmark" / "benchmark_v2.json",
-                    help="benchmark JSON (default: final_project/benchmark/benchmark_v2.json)")
+                    default=ROOT.parent / "final_project" / "benchmark" / "benchmark.json",
+                    help="benchmark JSON (default: final_project/benchmark/benchmark.json)")
     ap.add_argument("--papers", type=Path, default=HERE / "paper_metadata.csv")
     ap.add_argument("--systems", nargs="+", choices=SYSTEMS, default=SYSTEMS)
     ap.add_argument("--ids", nargs="+", help="only these question ids")
