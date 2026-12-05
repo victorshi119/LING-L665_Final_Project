@@ -48,10 +48,23 @@ set -a; source ~/.reallms_secrets; set +a
 $VENV/bin/python scripts/run_qa_eval.py --mode compare --out-prefix qa_compare_n6_n378
 ```
 
+## Literature benchmark (Shintaro) — we ran the eval
+
+Shintaro added 69 paper-grounded questions in `final_project/`. Victor ran the scorer on 2026-12-05:
+
+| System | Correct / 69 |
+|---|---:|
+| Closed-book | 9 |
+| spaCy graph | 12 |
+| LLM graph | **21** |
+
+On this literature test the **LLM graph beats closed-book** (unlike Quizlet). Details: `final_project/report.md` §3.4 and `evaluation/benchmark_results_summary.md`.
+
 ## Still open for us
 
-1. Open-book text baseline on the 15 `rag_holdout` papers  
-2. Hand-score the three Manipal prompts  
-3. Optional: Damir’s graph-embedding NER; Ellf/Prodigy setup  
+1. Open-book text RAG on the 15 `rag_holdout` papers (Damir Phase 11)  
+2. Spot-check a sample of automatic judge verdicts  
+3. Hand-score the three Manipal prompts  
+4. Optional: Damir’s graph-embedding NER; Neo4j/ArcadeDB store  
 
 — Victor

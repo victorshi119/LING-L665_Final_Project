@@ -44,13 +44,24 @@ terms instead. For example:
 `assignment2/scripts/run_benchmark.py` runs the benchmark on the closed-book model and the spaCy
 and LLM graphs (363 papers), next to the exam script `run_qa_eval.py`. From `assignment2/scripts/`:
 `python run_benchmark.py --dry-run` (no model calls), then `python run_benchmark.py`, with
-`REALLMS_API_KEY` set as for `run_qa_eval.py`. Results go to `assignment2/evaluation/`
-(`benchmark_results.csv` and a summary per question type and strength).
+`REALLMS_API_KEY` set as for `run_qa_eval.py`. Or: `sbatch assignment2/run_benchmark.slurm`.
+Results go to `assignment2/evaluation/` (`benchmark_results.*`).
+
+### First full run (2026-12-05)
+
+| System | Correct / 69 |
+| --- | ---: |
+| Closed-book | 9 |
+| spaCy graph | 12 |
+| LLM graph | **21** |
+
+Write-up: `report.md` §3.4.
 
 ## Files
 
 | Path | What it is |
 | --- | --- |
 | `benchmark/benchmark.json` | the benchmark |
-| `../assignment2/scripts/run_benchmark.py` | the evaluation script, with `paper_metadata.csv` (authors, year and title of the 378 papers) and `fetch_paper_metadata.py`, which built it |
-| `report.md` | report draft |
+| `../assignment2/scripts/run_benchmark.py` | the evaluation script, with `paper_metadata.csv` and `fetch_paper_metadata.py` |
+| `../assignment2/evaluation/benchmark_results_summary.md` | scored results |
+| `report.md` | report (includes benchmark results) |

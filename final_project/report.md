@@ -163,9 +163,56 @@ Praxis): 14 items, with the same model and settings. We ran them on the 363-pape
 
 ### 3.4 Benchmark results
 
+We ran Shintaro’s literature benchmark with `assignment2/scripts/run_benchmark.py` on
+2026-12-05 (IU REALLMS, `qwen3.8-27b`, temperature 0; Slurm job on `general`). Outputs:
+`assignment2/evaluation/benchmark_results.csv`, `.jsonl`, and `_summary.md`.
+
+| System | Correct | Partial | Abstained | Correct / 69 |
+| --- | ---: | ---: | ---: | ---: |
+| Closed-book | 9 | 10 | 42 | **9/69 (13%)** |
+| spaCy graph (363 papers) | 12 | 6 | 55 | **12/69 (17%)** |
+| LLM graph (363 papers) | 21 | 16 | 34 | **21/69 (30%)** |
+
+By the three strengths the benchmark was built for:
+
+| Strength | n | Closed-book correct | spaCy correct | LLM graph correct |
+| --- | ---: | ---: | ---: | ---: |
+| Grounding in the papers | 49 | 3 | 5 | **13** |
+| Connecting facts | 14 | 0 | 1 | **2** |
+| Honest gaps (`NOT_IN_CORPUS`) | 6 | 6 | 6 | 6 |
+
+Error attribution on the 63 questions that have gold evidence (graph systems only):
+
+| System | Gold evidence in graph | Also retrieved | Cited in answer |
+| --- | ---: | ---: | ---: |
+| spaCy | 7/63 | 7/63 | 6/63 |
+| LLM | **33/63** | 32/63 | 23/63 |
+
+So most of the spaCy shortfall is **extraction** (the supporting sentence never became a
+triple). The LLM graph extracts far more of the gold sentences; remaining errors are more often
+retrieval or generation. Numbers / out-of-schema items stay hard for both graphs (schema has no
+numeric slots). All three systems correctly abstain on all six not-in-corpus questions.
+
+On this literature benchmark the ranking reverses the Quizlet/CETP exam pattern: the **LLM
+graph beats closed-book**, and spaCy is between them. The exam still shows closed-book ahead on
+textbook items (Section 3.3); the literature benchmark shows what the graphs are for.
+
 ## 4. Discussion
 
+The two evaluations ask different questions. Published exams reward pretrained medical knowledge;
+our literature benchmark rewards facts that live in our paper collection. There the LLM-extracted
+graph helps most when the gold sentence was stored as a triple. Connecting-facts items remain
+weak (2/14 correct for the LLM graph), so multi-hop retrieval is still limited. Future work should
+improve extraction coverage, try open-book text RAG on the 15 holdout papers, and optionally load
+the Turtle graphs into ArcadeDB/Neo4j for GraphRAG-style traversal.
+
 ## 5. Limitations and future studies
+
+- Judge scores are automatic (`qwen` grading against gold); spot human checks would strengthen them.
+- The literature questions are drawn from papers that are in the graph set by design; this is not a
+  held-out generalization test.
+- Numbers and many multi-hop items expose schema and retrieval limits.
+- Open-book text RAG over holdouts, and Damir’s graph-embedding NER path, are not run yet.
 
 ## References
 
