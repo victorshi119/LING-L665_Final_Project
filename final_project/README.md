@@ -56,5 +56,4 @@ and LLM graphs (363 papers), next to the exam script `run_qa_eval.py`. From `ass
 | `../assignment2/scripts/run_benchmark.py` | the evaluation script, with `paper_metadata.csv` (authors, year and title of the 378 papers) and `fetch_paper_metadata.py`, which built it |
 | `benchmark/runner/README.md` | how to run the evaluation |
 | `benchmark/README.md` | the full build record: decisions, checks, review rounds |
-| `benchmark/expansion/` | the 24 full-corpus questions and their checks |
 | `report.md` | report draft |
