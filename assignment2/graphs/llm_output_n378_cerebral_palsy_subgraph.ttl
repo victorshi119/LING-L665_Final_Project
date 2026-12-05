@@ -1,0 +1,1771 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_1701.00507> a ex:SourceDocument ;
+    rdfs:label "Center of mass perturbation as a normalizable estimate of dynamic balance in gait: an application comparing typically developing children with spastic cerebral palsy" ;
+    dcterms:date "2017" ;
+    dcterms:identifier "arxiv_1701.00507" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/1701.00507v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2208.05232> a ex:SourceDocument ;
+    rdfs:label "Trustworthy Visual Analytics in Clinical Gait Analysis: A Case Study for Patients with Cerebral Palsy" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2208.05232" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2208.05232v3> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2409.00001> a ex:SourceDocument ;
+    rdfs:label "Evaluating Explainable AI Methods in Deep Learning Models for Early Detection of Cerebral Palsy" ;
+    dcterms:date "2024" ;
+    dcterms:identifier "arxiv_2409.00001" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2409.00001v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2603.22371> a ex:SourceDocument ;
+    rdfs:label "Multimodal Fusion of Skeleton Dynamics and Clinical Gait Features for Video-Based Cerebral Palsy Severity Assessment" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2603.22371" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2603.22371v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2606.07606> a ex:SourceDocument ;
+    rdfs:label "QDSP: An Interpretable Structured Learning Framework for Predicting Death or Cerebral Palsy in Very Low Birth Weight Infants" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2606.07606" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2606.07606v1> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_2629622> a ex:SourceDocument ;
+    rdfs:label "Acquired cerebral palsy" ;
+    dcterms:date "1989" ;
+    dcterms:identifier "pubmed_2629622" ;
+    dcterms:license "publisher copyright (no open license recorded)" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/2629622/> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/2d-dct> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/accelerometers> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/aetiology-specific-severity-classifier> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/anonymization> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/artificial-neural-network-based-system> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/asr> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/asr-enc> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/attention-informed-graph-convolutional-network> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/automatic-disordered-speech-recognition> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/bci> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/bi-lstm> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/bi-lstm-framework> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/cam> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/canet> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/class-activation-mapping-cam> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/cnn-classifier> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/commob> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/communication-aid> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/context-dependent-system> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/conv1d> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/cp-agcn> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/cp-prediction-network> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/cross-subject-pretraining> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/disentangled-latent-speech-representation> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    ex:evaluated_on <http://example.org/cp-dysarthria/entity/DATASET/english-database-of-cerebral-palsy-patients> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/dnn-acoustic-model> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/efficient-net> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/elevenlabs> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/faigcn> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/fidgety-movements-prediction-framework> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/gcn> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/gcn-based-cp-prediction-ensemble> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/gemma-4-e2b> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/grad-cam> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/gradient-weighted-class-activation-mapping-grad-cam> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/graph-convolutional-network-gcn> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/hubert> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/hubert-base> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/hubert-base-contrastive-embedding-model> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/hubert-large> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/hypernasality-estimation-model> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/i-vector-based-speaker-adaptation> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/inceptionv3> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/intelligent-voice-prosthesis> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/internet-delivery-of-dysarthria-therapy> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/interpretable-deep-learning-framework-with-channel-attention> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/landmark-based-acoustic-analysis> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/leave-one-dataset-out-nearest-centroid-classifier> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/lstm-based-mrcp-detector> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/machine-learning-classifiers> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/mci> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/meowcrophone> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/microsoft-kinect-sensor> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/mms-300m> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/nas> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/nas-algorithm> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/nas-method> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/nonverbal-sound-detection-system> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/openpose> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/phonological-subspace-analysis> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/praat> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/proposed-model> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/pvi> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    ex:evaluated_on <http://example.org/cp-dysarthria/entity/DATASET/corpora-of-iconic-communication-from-children-with-cerebral-palsy-in-the-kerpape-rehabilitation-centre> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/resnet101v2> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/salr> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/securepose> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/shap> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/shapgcn> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/skype> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/socially-assistive-robotics> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/speech-analysis> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/speechmark> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/spn> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/stam> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/two-stage-dvc-paradigm> ex:evaluated_on <http://example.org/cp-dysarthria/entity/DATASET/mandarin-corpus-from-a-female-cerebral-palsy-patient> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/vgg-19> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/voxtral-small> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/w2v2> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/wav2vec-2-0> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/wav2vec2> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/wav2vec2-base> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/wavlm> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/wavlm-base> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/whisper> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/xception> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/xls-r-300m> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/active-orthosis> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/adaptive-exergame> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/alternative-feeding-routes> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/ankle-foot-orthosis-afo> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/axial-trunk-rehabilitation-programme> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/mild-cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/bci-nft> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/bci-therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/bci-training> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/botulinum-toxin-injections> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/communicative-gesture-practice> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/core-stability-exercises> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/hemiplegic-cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/dysarthria-therapy-via-skype> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/early-interventional-therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/enteral-tube-feeding> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/fitting-orthoses> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/gross-motor-task-training> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/hamstring-lengthening> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/hand-therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/hippotherapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/humanoid-robot> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/humanoid-robots> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/lam> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/lam-exercises> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/magic-monster-application> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/motor-rehabilitation> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/motor-training-therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/movement-exercises> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/muscular-surgeries> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/nao> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/neural-surgeries> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/neurorehabilitation-interventions> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/nutritional-management> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/occupational-therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/oral-nutritional-support> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/orthopaedic-surgery> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/orthotic-modification> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/physical-therapy-pt> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/physical-therapy-treatment-as-usual-tau> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/post-operative-rehabilitation> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/prosthetics> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/psoas-lengthening-surgery> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/reactive-balance-training> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/rehabilitation> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/rehabilitation-exercises> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/rehabilitative-interventions> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/sar-socially-assistive-robot> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/single-channel-gait-specific-fes> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/sit-to-stand-training> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/skeletal-surgeries> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/speech-therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/stand-on-ride-on-power-mobility-devices> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/surgical-treatment> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy-related-gait-disorders> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/surgically-lengthening-shortened-muscles> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/targeted-therapies-and-support-services> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/targeted-training-tt> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/therapy-for-muscle-spasticity> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/treadmill-training-with-no-body-weight-support-no-bws> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/trunk-targeted-training> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/tt-tau> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/tt-with-tau> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/wearable-haptic-feedback-device> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/unilateral-cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/wearable-soft-robot-suit> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/0011e0d25d50444a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2107.07446> .
+
+<http://example.org/cp-dysarthria/stmt/0041df35e34054a3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/008015554752f5c0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/009bf8f5a98c92fd> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/022818f39d8574cb> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/02b28c0efbefd20e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/02dcbfd8aaa6e68f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/02e0d2fd017f7058> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/04490fee2b533923> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/04bb4dae14bc6f25> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/04e531e25b7301dd> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/0503cfe29d72a338> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/0526173799aee6b8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/05ba1be695b87ced> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/0633f8440bc31a93> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/0681f826e331e539> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/06e7d68e21e8bd4f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/06f2bb95d786e1b3> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/073625fde6333b9f> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/074402085e3f8604> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/075449f1049e40f4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/07e69469cc35df25> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/0921e372e24b9d4e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/092d20a08abd6a2d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/0938bb5e0acf6c4c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/09428a0faa329bc8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/0976186a2b233abc> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/09839f571e8bde2a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/09de09d1c0a4e48c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/0b0fa6c3587af881> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/0bf1f929930c6e7d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/0c4d527f0cae428c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/0cf0b33453ad9d76> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/0e91db3f9a982388> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/0ed4b99cb3c19a5c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/0f824b4c3c23c81f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/0fb83829b0394eb7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/10d191cc9a42a6bb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/110c1d347092ff98> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/1113a354b186dde4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/11459fa6b57f488a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/11b6eaf0636449b4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/12662084aae96bc9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/1277be8449dfdceb> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/130a5f8c94f333f2> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/13f443d0ffa138f7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/1727722f4c0f6517> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/179cc1a5f00c436e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/17fae6888432e9c8> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/1898264072ace85c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/19400feea42ee544> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/19429ae84c10cb72> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/19481f41c6154805> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/1a15ad91b9386c3b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/1a31e0e6aa30aca7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/1a55a10381ad8fcb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/1a6cd23ed696722b> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/1a8113109146bf7e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/1aa7fe0e00b5e25a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/1b1ff4d8f778a754> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/1b5a03d50453c0f2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/1bbd8d3149a530f7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/1bd0ffd395486a35> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/1c4015d6a695a2a3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/1c537dcd190b09fe> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/1c6077307f8609fc> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/1c6ff852612eabcd> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/1cc6c8782cb1201b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/1d2adaf6487487a3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/1d7bb42812d5b954> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/1d8821aa217148c7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/1f1e23effe572bd2> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/1f2bf3487c9f5b35> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1207.0117> .
+
+<http://example.org/cp-dysarthria/stmt/1f5878d75330f094> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2107.07446> .
+
+<http://example.org/cp-dysarthria/stmt/20b628f25b37b451> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/20c65e9ce327d2b6> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/210769b4ef8363ac> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/214cd609a224d45c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/22734d860d1c1025> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/2449676e39ccbaa7> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/24873a63104b8199> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/24ba07376f63710b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/2532b2d02d0447fe> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/254485afbf8c5357> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/25d7eb40274e22f0> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/264d8ae80d3cbd97> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/26ac4a82102eadb0> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/2790403f237340b9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/27f811e0ce75cf5d> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/2891c33ece21eef5> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/2987f65814d8ceb0> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/2aac1f564b1e462f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/2b5ae0d9b2067996> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/2b896da1ddd25b76> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/2c6469340103ed75> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/2c71432a93aecfa1> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/2d91f801bb37eb0e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2106.04471> .
+
+<http://example.org/cp-dysarthria/stmt/2da99032e914a7dd> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hemiplegic-cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/2dc0b32640fdcd2d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/2e1ea21b0972ba1e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/2ec77a2535a61c89> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/2f025e02873cabd9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/2f1a4b2d1c989b11> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_40408447> .
+
+<http://example.org/cp-dysarthria/stmt/2f5fe13d45d8eda1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/2f90ac150b984ebe> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/2f9b2ed8b95a6a1e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/2fe38970ef16a2a6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/2ff9b8101e52c324> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/3057f3d11c97f645> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/3103041bfc034ff1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/32543e258533ee82> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/3259658450f39cf4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/35c5efeb88da8c48> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/35cad56d9605e43f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/363a901c53c40a41> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/36b3ba4c4dd540eb> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/37bcd7093d8d26fb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/37df8f6417920019> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/3843cd012d12a3c4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/38c08416bd58ea52> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/393967e2b01691bf> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/39982eb5d0b04bb7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/39b59b308b1d02d0> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/39c00b603aa74f6c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/39e5d14f9c1f10a5> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/3a401b73701cff82> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2409.20060> .
+
+<http://example.org/cp-dysarthria/stmt/3aaf2dcef4985261> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/3c6783da9a513b5a> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/3d15f30b0d07b339> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/3d2f03337e9b4b35> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/3d4656cb4b3b6711> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/3dc969319220a3c7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/3ddc23096a558c80> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/3de1fc867ee0477c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/3e70aa74620bb8c7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/3ed6a1bfecd2ac81> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/402eb9d1f49ace8e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/40a8723b60a422e4> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2503.16452> .
+
+<http://example.org/cp-dysarthria/stmt/40b5fa37e52343eb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/412458ee990849c6> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/422466c001c62de5> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/425647d27ef98459> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/432cb1eabbba963c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/433cac3bb4c83475> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/44f6231174371a61> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2503.16452> .
+
+<http://example.org/cp-dysarthria/stmt/454541915a1e0ad7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/454f3329e2327171> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/45e60cbe8a263c12> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/46c5958461789c77> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/473208b5d92c828d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/476bb19864235318> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/48abac7a3bfd6f4f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/49b22d259e68b1db> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/49cc3de45072e313> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/49f9c44a95bb4fd4> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/4b197d1289e9e70b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/4c285321f03a1165> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/4c4e56e01fe2e78e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/4c6e965c5371586c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/4c7389d66bc58cfe> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/4d68b800c652184c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/4d6de17fcb15b7b8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/4e26ee874c1ca4d7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/4e5cd0563beb0cf4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/4edcbc86173951ce> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/4ee19fce3fa27f29> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/4f4939f2323934d3> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/4f81bdae069394d7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/500fb48a30bedde3> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/505f7d5c8ee4ff90> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/506a319b1e693923> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/509445b99146fe8a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/5217772fa865e5b6> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2107.07446> .
+
+<http://example.org/cp-dysarthria/stmt/53765f375700676a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/5429a354aea2b9e8> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/5477013badf20b0c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/547ee9bac46d2bae> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/54a332d42b03f8f1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/551b10a0c8b96b34> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/561cc7c81a24c24d> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/5662e8d8eadedeb6> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/574ba9a4709bf821> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/57c82eed6b795561> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/rule-based-expert-system-for-cerebral-palsy-diagnosis> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1207.0117> .
+
+<http://example.org/cp-dysarthria/stmt/57cd4c772b3dcf71> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/582525186a030304> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/58a7051fd94cbfa0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/58e73077e5b91d87> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/595d0617d4b1f18b> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/59b39639e960d54e> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/59ba48ed638cc91c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/5ad4160dd0237683> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/5b69cd860bbf27bf> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/5b941c27d1a6d547> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_24301005> .
+
+<http://example.org/cp-dysarthria/stmt/5bb2e1b1cae93337> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/5e4deee79f64d6ee> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/5e892fc2cdfbd083> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/5f3ba7b3cf6cfe44> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/5fd428ea19c57042> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/6090e55dabb7bd55> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/60a5bf7cc79acad7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/60d9dddd69bd93c6> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/613ff9fb202b06db> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/61d3e21ed8532093> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_40408447> .
+
+<http://example.org/cp-dysarthria/stmt/61dc70e4ad635fb4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/6235104af2a3092f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/624b4e342e74d0f7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/628de1a94bd96f36> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2503.16452> .
+
+<http://example.org/cp-dysarthria/stmt/62f6371e9a8c2819> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/63d694b19ecf6867> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/6412fa3468c1360c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/65a3edc57f43917c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/6609d671337f8693> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2107.07446> .
+
+<http://example.org/cp-dysarthria/stmt/6730b800136f3e59> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/6788b51de826a080> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/68b1094b7f7e2c3e> rdf:object <http://example.org/cp-dysarthria/entity/DATASET/corpora-of-iconic-communication-from-children-with-cerebral-palsy-in-the-kerpape-rehabilitation-centre> .
+
+<http://example.org/cp-dysarthria/stmt/6a4a99a443d6dfc6> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/6aaf233de4069431> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2409.20060> .
+
+<http://example.org/cp-dysarthria/stmt/6abc631723437c74> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/6b1e70a12747f2b6> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/6b4fb239ed5ba26c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/6bbcfb47544c7f58> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/6c4f52a5429d42b0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/6ca278a9861b4e4f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/6d2b33eb4766bb8a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/6d53ac2a87e006d2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/6dd6f2b4271cc125> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/6e074e3dc66d07d6> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/6e2fd4936859d854> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/6e702e16e34ffaf7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/6ef22c634668b916> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/6f17abac75db508f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/70078c36a8274fb8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/70639a0852d8a5da> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy-cp> .
+
+<http://example.org/cp-dysarthria/stmt/708fed85a63116f1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/709ac40faf49e32c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/709f728ee00ccfdf> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/70bc6894751c0e3f> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7149ca820dc4fd9c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/71697104026f3436> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/72b64cfcc340c6e7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/7312a87ddc219765> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/731ac2d70fe7809a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/749a199e8c230bab> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/74e4d795c380cc42> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/75a45842ce2657fb> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/765b8a891e9cdf95> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/77e7ba7c7c5513a5> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/77f93e47aac0674e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/7874b411524f33f2> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/789253f0147504cd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/78d64654f0ba3422> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/79164dc37c3928f7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/79e22df817fbe92d> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7acdbc3805250121> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7b004d731c8c5a50> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7b42dc027e92dcc6> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7b47e04b68b9a6e6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/7bc3760f19444c74> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7c0fa248eba60a86> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7c10a6806ec9ae44> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/7c12ea4aa4560fe8> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7c85e0d13734188b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/7cc44dd77dec1c29> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/7d3fcf06147b780c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/7d98fbf8254edf5a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy-related-gait-disorders> .
+
+<http://example.org/cp-dysarthria/stmt/7dd17da9bdb9c3b0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/7dd9bd012f26647f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/7e4b5d11c76379ae> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/7f1111ff2d1ca3ec> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/7f42e99fc461f70e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/80871312fbbb24e7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/81732faa749dd116> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/81a6528b8680f923> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/822b281f83b34cf5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/82f2bd8a30f7cc40> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/836359bb57a6f50c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/83738b3180ad590f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/8387d4b5ecad2189> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/mild-cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/84215bb71f9b8a91> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/84715d424c0cde4d> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/84fc16e488403d0c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/8516f776c70dd077> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/85cd3b1fe723cbc7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/8606a98b693d7589> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/87399c3f2fbdd6ab> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/87f46609178356d9> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/881e010930958285> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/88d29a2d81f9087a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/88e235cc8aa954b7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/89525f84b3a41d2c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/8977381fb2619848> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/89aff5129a679236> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/8adf0954ec7b3a29> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/8b3aace1672211e5> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2503.16452> .
+
+<http://example.org/cp-dysarthria/stmt/8bdf16092dbc8595> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/8c60e8a86cfe891b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/8c641b372355e8c0> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/unilateral-cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2010.06082> .
+
+<http://example.org/cp-dysarthria/stmt/8c76777710c8bae7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/8c998b51f9f49ff2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/8d367322294cd3ed> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/8d4715f11fd8a774> rdf:object <http://example.org/cp-dysarthria/entity/DATASET/test-cases-of-cerebral-palsy> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/rule-based-expert-system-for-cerebral-palsy-diagnosis> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1207.0117> .
+
+<http://example.org/cp-dysarthria/stmt/8d6e6eb2f57f8ed5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/8ea5248e1c043a69> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/903ea1ebf15031b0> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/90c6c80e09960be4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/90d5eaf20bf2cc71> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/9234b067a0cc9a6a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2608.28371> .
+
+<http://example.org/cp-dysarthria/stmt/92dd1e020c284c25> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/unilateral-cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2010.06082> .
+
+<http://example.org/cp-dysarthria/stmt/92e28354aac5aa6a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/93982b311709569c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/943b70520d6707c9> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/946b49596f3184e8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/94cff7bd47d7c1f0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/94ebf561d43c45ec> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/96f2695d5ab5b318> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/9717300a9a7e829c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/9776b083350fbe4d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/981298da68eb3739> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/9831be35e0064e21> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/988d1b646c203cdc> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/98fe6ddaef2f2108> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/9a1c6fa3bffec960> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/9a1d576e04e7e3b1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/9a76c614c74d9724> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/9a81c56f37ca1b6c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_24301005> .
+
+<http://example.org/cp-dysarthria/stmt/9b2fa3ea5a549b33> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/9c5b459038918269> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/9d0af22fcc1120ab> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/9d4662953a7802cd> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/9d767dfdf6d9ea28> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/9e2476d6f600d910> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/9e4447dd72a527d2> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/9e4c477d42fae375> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/9ea29dbd6244bd12> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2503.16452> .
+
+<http://example.org/cp-dysarthria/stmt/9f119c3d0c9f885c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/a0169a4849b56490> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/a0e01e589b2c53a9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/a18181d5f1f17baa> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/a1d3653eeb4fdc9b> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/a1d672f3ebfe6e64> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/a24c6ad9018d5038> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/a35399868961d1d2> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/a35cda3f808c93cd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/a3773fe02727cf17> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/a512675ae750e507> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/a515d59ab894e7bc> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/a5275e561143e307> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/a53d93c847dcb5f0> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/a55206185f95a103> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/a5fa67a6a7a5a8db> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2106.04471> .
+
+<http://example.org/cp-dysarthria/stmt/a6f200f08c186967> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/a718328068f196ba> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_24301005> .
+
+<http://example.org/cp-dysarthria/stmt/a743ddbb550da706> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_24301005> .
+
+<http://example.org/cp-dysarthria/stmt/a77282b7f1ffcdae> rdf:object <http://example.org/cp-dysarthria/entity/DATASET/mandarin-corpus-from-a-female-cerebral-palsy-patient> .
+
+<http://example.org/cp-dysarthria/stmt/a9338440c5e125d6> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/aac10972c0865f3e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ac2b56684e8244ab> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/ac346bfb27343dc1> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ac4dea7c48a24c50> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/acc4fed001d5e957> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/aceb9344cee15e65> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/ad0b991907fdac81> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2409.20060> .
+
+<http://example.org/cp-dysarthria/stmt/ad32520c6f7675e3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/aeaf8eeedcd6f817> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/af20cb094fa8291c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/b03faaf995a9e7ac> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/b1836d94be72f5f8> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/b1f8a05db4c451c7> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/b256f2974946d4f4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/b37e6cf77afb208d> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/b50e2e5995c7eae5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/b55dc25159292423> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/b5603dc43acb478e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/b5b6e548b56c5847> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/b5f99ed08246e88e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/b6831e111071f83e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/b68d51ca3b2f4600> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/b760019a61aa60ca> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_40408447> .
+
+<http://example.org/cp-dysarthria/stmt/b7763e19d8fb77e9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/b7f0d56d81912170> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/b87f9ca97c83e4d7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/b8cc988a60ddb35d> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_24301005> .
+
+<http://example.org/cp-dysarthria/stmt/b9bab309105f5054> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/bacbd96ca2dfd22d> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2409.20060> .
+
+<http://example.org/cp-dysarthria/stmt/bb029180d6b4e47b> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/bb4357a457f672ab> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/bb9d09e48cc875b7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/bccc511e6e502734> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/bcd1121eab6c3185> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/bd3a36c643059ac0> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/bd81ca348d770b4f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/be4a5037b9b0e344> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/becb1bbdb954a7df> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/bfd2dedce59ea38a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/c08924a7779d5d07> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/c1a99bd5c16a1db8> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/c35197d2ab004369> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/c38572982c32a936> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/c3f61038c90cb4ac> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/c406546310cfb399> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/c435c7cc4cddb0ac> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/c496960547af4f7f> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/c4a6bef4207e2622> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/c4de3da557fe9a44> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/c59dc37f8d2e7aca> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/c5a280c1c022982a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/c64fe473323104e2> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/c6b01689997bada2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/c839e977ce25aa97> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/c875b2d3e400f4df> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/c90aa4897b0cdf12> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/c94720eb962a065c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/c96422b6aff55ac4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ca0eec5fd55fd181> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/ca233227b7f1a375> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/ca522c706dbf0093> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/ce0a88d49066ce7a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ced898c94714436e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/cf47ed947df94b38> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/d223df289e824c40> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/d251a3a253675798> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/d29663f5e45edd7b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2603.06803> .
+
+<http://example.org/cp-dysarthria/stmt/d3218683a3cfa9c8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/d3647198b8866ae6> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/d415a01aab939d68> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/d43d4f477de4677b> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/d450f014b4aec55a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/d463b1c1ec19c057> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/d669fb99feedc6ec> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2106.04471> .
+
+<http://example.org/cp-dysarthria/stmt/d72825986dad4078> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/d7aeba5d521a358d> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/d9185add1115199f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/d997eff79dd0a341> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/da511eb6b365407c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/da5420cd597bef8b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/da55f512d32ef095> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/dafe900d2568bd2e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/db8438608e8166d9> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/dc3d73c91a37f3b2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/dcb817c7f5e6572d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/dcfab8ed6f7c1ac8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/dd377fdcde3798a8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/de308c01ce0975d6> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2107.07446> .
+
+<http://example.org/cp-dysarthria/stmt/de31f4605f107975> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/dede686050eed894> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/dee73358e3457dcc> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/df080d182d2f4cd6> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/df7ef91cfd15fa02> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/e00e3925ab4e1028> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/e0ab1d6c3a3d27bd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/e10d55f526cc9e6b> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/e13b856b0679fe1e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/e1d70b6e7554059b> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/e4efdee37c8299bb> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/e50a2b87e2c5cdb7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/e5bbdf33d70ba913> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/e600c23e80fe772d> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/e627d4230674d595> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_24301005> .
+
+<http://example.org/cp-dysarthria/stmt/e685840f82fe1a77> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/e6de3a603b94cd2e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/e78c65c0721f0d98> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/e795319dbdb2b80b> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/e82af465721d82ab> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/e89ea3cf1faa6418> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/e8c8fc90ede8089b> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/e8d772782b17e7a5> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/e932005d2eaa3e5b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_33819974> .
+
+<http://example.org/cp-dysarthria/stmt/e963e086f62816c3> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ea09ef98cbf829b2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/ea0ac57e43731416> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/ea10db0fba9c6dfe> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/eac17744f81e34f6> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/eb470df797489cf1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/ec624b37459b557e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ec68cf456ff7a420> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2503.16452> .
+
+<http://example.org/cp-dysarthria/stmt/ed17ec7565ea0ce5> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2607.19417> .
+
+<http://example.org/cp-dysarthria/stmt/ed5d185e033a7087> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ed78dc71f711b82e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ed8cfe12cc957f0c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ee19f0a25b3fa806> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/ee1ffe053657696f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/ee5ddeb21e99f99f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ef589b240953889b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f00b90db06e3adef> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/f0dea4da215fabb5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f183554f344fff77> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2409.20060> .
+
+<http://example.org/cp-dysarthria/stmt/f357e1b46141ea1c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/f409931bdd372c89> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f4160fe7d810de69> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2409.20060> .
+
+<http://example.org/cp-dysarthria/stmt/f466c77e42fb5625> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.10997> .
+
+<http://example.org/cp-dysarthria/stmt/f4a6747451a9e158> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/f52ba22d62649037> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f5afbef0253f30d0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2401.12161> .
+
+<http://example.org/cp-dysarthria/stmt/f5b2110b3feffd7e> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/f5cc946c76657279> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/f6f2be49e16bd12a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f6f3963ae6e0ca34> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/f744057ef74e580b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/f75196e43876618d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/f777f7740b135250> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/f79e4194ee8d1468> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/f853d8421b7a4858> rdf:object <http://example.org/cp-dysarthria/entity/DATASET/english-database-of-cerebral-palsy-patients> .
+
+<http://example.org/cp-dysarthria/stmt/f8979dd76fff7229> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/f8ce2c4e7c91286b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2503.16452> .
+
+<http://example.org/cp-dysarthria/stmt/f910cf932011e5c7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/f92ed1ce666f3011> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/f9c1ff53fbe850ea> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/fa94d8317244fdb6> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2606.26951> .
+
+<http://example.org/cp-dysarthria/stmt/fab22d42512c8adb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/fc3ff7810b06a360> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/fc8514e2a33c2aec> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/fcd8ed7bfcdea237> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/fdb19ea77a8bbcca> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/fdb28b0869580e37> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/fe4027bbbbd2eb25> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/fe4293874aaa54d5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/fe759e34a88a6ad8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2608.28371> a ex:SourceDocument ;
+    rdfs:label "Real-Time Musculoskeletal Surrogates for Pediatric Cerebral Palsy: a Credibility Pilot" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2608.28371" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2608.28371v1> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy-cp> a ex:DISORDER ;
+    rdfs:label "Cerebral Palsy (CP)" ;
+    ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/dysarthric-speech> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2010.06082> a ex:SourceDocument ;
+    rdfs:label "Preliminary Development of a Wearable Device to Help Children with Unilateral Cerebral Palsy Increase Their Consciousness of Their Upper Extremity" ;
+    dcterms:date "2020" ;
+    dcterms:identifier "arxiv_2010.06082" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2010.06082v1> .
+
+<http://example.org/cp-dysarthria/entity/DATASET/corpora-of-iconic-communication-from-children-with-cerebral-palsy-in-the-kerpape-rehabilitation-centre> a ex:DATASET ;
+    rdfs:label "corpora of iconic communication from children with Cerebral Palsy in the Kerpape Rehabilitation Centre" .
+
+<http://example.org/cp-dysarthria/entity/DATASET/english-database-of-cerebral-palsy-patients> a ex:DATASET ;
+    rdfs:label "English database of Cerebral Palsy patients" .
+
+<http://example.org/cp-dysarthria/entity/DATASET/mandarin-corpus-from-a-female-cerebral-palsy-patient> a ex:DATASET ;
+    rdfs:label "Mandarin corpus from a female cerebral palsy patient" .
+
+<http://example.org/cp-dysarthria/entity/DATASET/test-cases-of-cerebral-palsy> a ex:DATASET ;
+    rdfs:label "test cases of Cerebral Palsy" .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy-related-gait-disorders> a ex:DISORDER ;
+    rdfs:label "cerebral palsy-related gait disorders" .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/hemiplegic-cerebral-palsy> a ex:DISORDER ;
+    rdfs:label "hemiplegic Cerebral Palsy" .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/mild-cerebral-palsy> a ex:DISORDER ;
+    rdfs:label "mild Cerebral Palsy" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/rule-based-expert-system-for-cerebral-palsy-diagnosis> a ex:SPEECH_TECH ;
+    rdfs:label "rule based Expert System for Cerebral Palsy Diagnosis" ;
+    ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    ex:evaluated_on <http://example.org/cp-dysarthria/entity/DATASET/test-cases-of-cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_1207.0117> a ex:SourceDocument ;
+    rdfs:label "Rule Based Expert System for Cerebral Palsy Diagnosis" ;
+    dcterms:date "2012" ;
+    dcterms:identifier "arxiv_1207.0117" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/1207.0117v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2106.04471> a ex:SourceDocument ;
+    rdfs:label "Interpreting Deep Learning based Cerebral Palsy Prediction with Channel Attention" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "arxiv_2106.04471" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2106.04471v1> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_40408447> a ex:SourceDocument ;
+    rdfs:label "Sitting and caregiver speech input in typically developing infants and infants with cerebral palsy" ;
+    dcterms:date "2025" ;
+    dcterms:identifier "pubmed_40408447" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/40408447/> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/unilateral-cerebral-palsy> a ex:DISORDER ;
+    rdfs:label "Unilateral Cerebral Palsy",
+        "unilateral cerebral palsy" .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2107.07446> a ex:SourceDocument ;
+    rdfs:label "Personalizing User Engagement Dynamics in a Non-Verbal Communication Game for Cerebral Palsy" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "arxiv_2107.07446" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2107.07446v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2409.20060> a ex:SourceDocument ;
+    rdfs:label "Lightweight Neural Architecture Search for Cerebral Palsy Detection" ;
+    dcterms:date "2024" ;
+    dcterms:identifier "arxiv_2409.20060" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2409.20060v1> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_24301005> a ex:SourceDocument ;
+    rdfs:label "Nutritional management of children with cerebral palsy: a practical guide" ;
+    dcterms:date "2013" ;
+    dcterms:identifier "pubmed_24301005" ;
+    dcterms:license "publisher copyright (no open license recorded)" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/24301005/> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2503.16452> a ex:SourceDocument ;
+    rdfs:label "Towards Biomarker Discovery for Early Cerebral Palsy Detection: Evaluating Explanations Through Kinematic Perturbations" ;
+    dcterms:date "2025" ;
+    dcterms:identifier "arxiv_2503.16452" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2503.16452v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2209.02824> a ex:SourceDocument ;
+    rdfs:label "CP-AGCN: Pytorch-based Attention Informed Graph Convolutional Network for Identifying Infants at Risk of Cerebral Palsy" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2209.02824" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2209.02824v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2401.12161> a ex:SourceDocument ;
+    rdfs:label "Automated facial recognition system using deep learning for pain assessment in adults with cerebral palsy" ;
+    dcterms:date "2024" ;
+    dcterms:identifier "arxiv_2401.12161" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2401.12161v1> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_33819974> a ex:SourceDocument ;
+    rdfs:label "The relationship between breast milk intake and speech in children with cerebral palsy" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "pubmed_33819974" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/33819974/> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_1811.12490> a ex:SourceDocument ;
+    rdfs:label "Functional change in children with cerebral palsy" ;
+    dcterms:date "2018" ;
+    dcterms:identifier "arxiv_1811.12490" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/1811.12490v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2606.26951> a ex:SourceDocument ;
+    rdfs:label "What Holds Back Brain-Computer Interfaces? Uncovering Challenges and Opportunities in BCI-controlled Games for Cerebral Palsy Rehabilitation" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2606.26951" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2606.26951v1> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_35262181> a ex:SourceDocument ;
+    rdfs:label "Longitudinal change in speech classification between 4 and 10 years in children with cerebral palsy" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "pubmed_35262181" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/35262181/> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2603.06803> a ex:SourceDocument ;
+    rdfs:label "A Hybrid Machine Learning Model for Cerebral Palsy Detection" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2603.06803" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2603.06803v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2607.19417> a ex:SourceDocument ;
+    rdfs:label "Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2607.19417" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2607.19417v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2204.10997> a ex:SourceDocument ;
+    rdfs:label "Cerebral Palsy Prediction with Frequency Attention Informed Graph Convolutional Networks" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2204.10997" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2204.10997v2> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_32604092> a ex:SourceDocument ;
+    rdfs:label "Pausing and Sentence Stress in Children with Dysarthria due to Cerebral Palsy" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "pubmed_32604092" ;
+    dcterms:license "cc by-nc" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/32604092/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_36892950> a ex:SourceDocument ;
+    rdfs:label "Developmental Cut-Points for Atypical Speech Intelligibility in Children With Cerebral Palsy" ;
+    dcterms:date "2023" ;
+    dcterms:identifier "pubmed_36892950" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/36892950/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_34942852> a ex:SourceDocument ;
+    rdfs:label "Consonantal Landmarks as Predictors of Dysarthria among English-Speaking Adults with Cerebral Palsy" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "pubmed_34942852" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/34942852/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_30705241> a ex:SourceDocument ;
+    rdfs:label "Internet delivery of intensive speech and language therapy for children with cerebral palsy: a pilot randomised controlled trial" ;
+    dcterms:date "2019" ;
+    dcterms:identifier "pubmed_30705241" ;
+    dcterms:license "cc by-nc" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/30705241/> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> a ex:DISORDER ;
+    rdfs:label "Cerebral Palsy",
+        "Cerebral palsy",
+        "cerebral palsy" ;
+    ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/abnormal-movements>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/articulation-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/articulatory-execution>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/articulatory-impairment>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/articulatory-imprecision>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/boundary-sharpness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/breathy-voice>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/consistent-hypernasality>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/critical-acoustic-parameters>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/d-prime>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/difficulty-in-articulation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/disfluencies>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/drooling>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/dysarthria>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/dyslalia>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/fluctuating-voice>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/frequent-articulation-errors>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/glottal-pharyngeal-palatalized-and-nasal-fricative-sounds>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/gurgly-voice>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hesitations>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/high-vowel>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/higher-number-of-total-landmarks>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypernasality>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impairment-in-neuromuscular-control-of-oromotor-coordination>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/inability-to-structure-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/increased-acoustic-landmarks>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/irregular-rhythm-patterns>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/landmark-features>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/laryngeal-motions>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/loss-of-the-semantic-link-between-a-word-and-its-meaning>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-frequency-energy>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/manner>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/missing-words>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monotonous-pitch>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/mrcp>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/nasality>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/no-understandable-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/oral-motor-difficulties>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/pause-duration>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/pauses>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/phonological-degradation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-loudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-vowel-space>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/relatively-stable-speech-patterns>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/repetitions>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/round-vowel>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/severe-articulatory-impairment>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/slow-articulation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/slurring>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/sonorance>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-and-language-deficits>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-articulation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-disorders>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-impairment>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-impairment-severity>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-motor-control>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/stridency>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/substitution>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/unclear-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/uncontrolled-speech-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/voicing>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/vowel-articulation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/vowel-articulation-space-vsa>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/vsa-reduction>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/weak-and-nasalized-consonants>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/weak-stop> .
+

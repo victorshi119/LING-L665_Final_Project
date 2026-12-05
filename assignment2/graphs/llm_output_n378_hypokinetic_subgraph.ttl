@@ -1,0 +1,456 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/face-plus-voice-screen> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/atypical-parkinsonian-disorders> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/cbs> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/lvppa> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/msa-p> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-spastic> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/parkinson-s-disease> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/pd> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ppa-u> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/psps> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/svppa> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/acoustic-analysis> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/automatic-classification> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/context-guided-cross-modal-attention-mechanism> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/echowear> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/ica> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/monpage-2-0-s> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria-in-parkinson-disease> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/multivariate-classification-model> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/pwsi-ai-ac> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/sffs-algorithm> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/video-based-approach> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/whisper-model> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/lsvt-loud> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/00d2b2574069f272> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/05ed3d893617917c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/070d05e86675ceae> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/0781b65669343e13> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/0a36bc824079e514> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/0ad7f500a0682763> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/0af8b6adce125b5c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/0c5d1b4f33c632be> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/0ff8f2633f6ba9f8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/10b136b384337545> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/1159050e3a30eb9d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/122d780ac10f1580> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/146b64246314a3b7> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/147c2b84c21a2480> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/1811c7d1fb4a8a24> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/1e562afd61cbcbe4> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/21e09b1050ba0839> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/23ddc102ef2c13f9> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/25549ebc26431932> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/26c910e30c34da3e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/2739f82bb89e4844> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/2a4b3e895bf2abdb> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/2b519c68f4b9eb67> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/2f790c9b584f55a7> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/312b1a2a5d777278> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/33c87184c6424b3b> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/35ae3ef59f5cf4bb> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/35ca2bb693e325f0> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/37071f7f1fe8dafc> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/3811e78b2474bee8> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/3996bba629601b3a> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/3a41d899ae795910> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/3d11f73546df9bd4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/3df59b20aebacb97> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/3f9e720e721c548e> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/41a69583cf365b20> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/41a6ecbee3e6bc47> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/425fc81388778440> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/44de43151b97e382> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/468f38c98c461b34> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/49059ad60dbf35fc> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/49c94ee9b429e3ec> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/4a4045939467f727> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/4a8d74b949c3e0cd> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/4bdd8c3f059b919f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-spastic> .
+
+<http://example.org/cp-dysarthria/stmt/500e6bd658faa8d2> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/51a6442e64a6bf8e> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/539b5347099db1e3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/5850e05678191f5b> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/5a6e5be32adf8e0b> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/5b84780d9f0b036a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria-in-parkinson-disease> .
+
+<http://example.org/cp-dysarthria/stmt/5be2761eee78deb3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/5dd204b3adeb7755> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/5edb49d267acc81c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/60fe0edad9e5a65d> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/625f6ce4bb3af8bc> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/641832808baafdbe> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/659f191e8f1801c3> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/6f3b9e2f0aac8fbf> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/6fc9a7745a1a777c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/7040d0cf453f7dc7> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/714bf740ba958d9a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/75483b3b379ba614> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/76bfa2b6ceac445c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/7b3d4db7ccbb3bd8> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/7c021e3726200852> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/7c4b6c3f8f9ce104> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/7eea81586e201b32> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/80704e6ad5947f56> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/813d2a4980d45441> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/81ef07380a6ce660> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/829be9a8a646f87d> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/833b8877aa37162e> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/85cd8be6c9e8b008> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/8674c7dc3d97c7ec> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/8806d760c21f0733> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/8d1407021eb623d2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/8d4e61d5a828ac91> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/9217e7a6e980cb67> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/936a20c90512ccbb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/94b45589f47b4e29> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/94fadc0a1d62ce87> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/9854758f882cd7df> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/986abfaa5af06bc7> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/98cd263f7b883b62> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/99a56664142b717c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/9eb5c8e35d616bac> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/9fc141310791cec5> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/a38896088bcb3495> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/a6fec7ac58717374> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/a7db28d452d2e679> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/a93812d4f5619820> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/a9c708c56fbbc347> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b002552fd670cf37> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b00d920633077d1b> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b24ba6637a029245> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b4aa3121fe52a25a> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b6b0e89384b040c2> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b71dede30bb91107> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/bb361598147b46e4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/bc0923c698beb831> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/be7456a72b927c7a> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/bf6025145b68619f> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/c1b0bdfa687d7e92> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/c6acb2b64dac79d8> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/c8511797987039dc> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/cb686247a2ee5d36> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/cb6abe6aaff9fdb4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/cd3d5ff944707574> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d175c8bcf261d9e9> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d2a888c5a05cf871> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d2db78fdd02ef9c4> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d52780725d208522> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/d63098645e7577e8> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d67ca7e98ba7aea8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d86976c3b2c7bb80> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d95b03722ee03bc8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/dacd20d1b2d9495d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/dadfabf328363f36> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/dc4a8cddb4e8e0b7> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/dc97cd49781342da> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/dfd0ff426003b9ba> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/e18b38799ec186d0> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/e27c2b4d9f00b5f3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/e2a235d82114ed11> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/e41aecef10f663ec> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/e47b03df1a669aaf> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/e4cbe72e2b126c5d> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/e56b095602eac4d9> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic> .
+
+<http://example.org/cp-dysarthria/stmt/e59da13696f38e3f> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/ea0e5240620417bc> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/ebe171485023bd51> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/ec92d53076c1fd03> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/eeb96dfa48bdb8ba> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/f2f63269919c4717> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/f3b43d9a9e71ce8a> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/f487b852f2c00088> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/f52c495d0ad398e8> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/f694b8f71a2701f4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/f7d49b30c1f2d6c0> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/fbed02061e8bffac> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/fcd15c4cc528b543> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/fd5b9242b8908918> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2203.09880> .
+
+<http://example.org/cp-dysarthria/stmt/fef68464a40273d7> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/ff6374e6b92c31ec> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria-in-parkinson-disease> a ex:DISORDER ;
+    rdfs:label "hypokinetic dysarthria in Parkinson disease" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic> a ex:SPEECH_FEATURE ;
+    rdfs:label "hypokinetic" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-spastic> a ex:SPEECH_FEATURE ;
+    rdfs:label "hypokinetic-spastic" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hypokinetic-dysarthria> a ex:SPEECH_FEATURE ;
+    rdfs:label "hypokinetic dysarthria" .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2203.09880> a ex:SourceDocument ;
+    rdfs:label "Identification of Hypokinetic Dysarthria Using Acoustic Analysis of Poem Recitation" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2203.09880" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2203.09880v1> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> a ex:DISORDER ;
+    rdfs:label "Hypokinetic Dysarthria",
+        "Hypokinetic dysarthria",
+        "hypokinetic dysarthria" ;
+    ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/abnormal-stress-patterns>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/accelerated-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/altered-prosodic-characteristics>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/breath>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/breathy-or-harsh-voice>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/breathy-or-harsh-voice-quality>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/breathy-phonation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/breathy-voice>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/compulsive-repetition-of-syllables>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/consonant-imprecision>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/decreased-stress-and-emphasis>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/devoicing-vocal-decay>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/difficulty-in-the-initiation-of-speech-activities>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/diminished-volume>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/dysprosody>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/flutter>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/global-slow-down>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/harsh-voice>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/high-pitch>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hoarse-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hoarse-vocal-quality>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-breath-support-for-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-phonation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-prosody>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-articulation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-articulation-of-consonants>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-consonants>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-consonants-and-distorted-vowels>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-rhythm>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/inappropriate-pausing>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/increased-voice-tremor>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intermittent-breathiness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/limited-force-of-contraction>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-volume>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/mono-loudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monoloudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monopitch>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monotone>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monotonous-loudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monotonous-pitch>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monotonous-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monotonous-voice>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monotony-of-pitch-and-loudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/mumbling-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/prosodic-dimensions>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/prosodic-disturbances>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/quiet-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/rapid-bursts-of-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/rapid-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/rapid-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-articulatory-movement>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-articulatory-precision>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-lip-compression>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-loudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-range-of-motion>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-stress>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-variability-of-pitch-and-loudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-vocal-intensity>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-vocal-loudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-voice-pitch-variation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduction-in-phonation-time>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/rushes-of-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/short-rushes-of-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/slow-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/slow-speech-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/soft-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/sonorance>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-dysfluency>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-quality-deterioration>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-rate-and-fluency-deficits>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/variable-rates>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/variable-speech-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/voice-tremor>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/voicing>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/weakened-consonant-bursts> .
+

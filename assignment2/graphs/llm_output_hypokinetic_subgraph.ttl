@@ -1,0 +1,22 @@
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/stmt/633e1f0cfff31adc> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/7250505b9c9fe2f5> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/994138bc2ebf3493> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/9d74124ad7e2ad6e> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/e47b03df1a669aaf> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> a ex:DISORDER ;
+    rdfs:label "Hypokinetic dysarthria" ;
+    ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/compulsive-repetition-of-syllables>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hoarse-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-volume>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monoloudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monopitch> .
+

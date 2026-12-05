@@ -1,0 +1,13 @@
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/stmt/173df58b74cac99e> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/9dfda3976844cc9a> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> a ex:DISORDER ;
+    rdfs:label "Ataxic dysarthria" ;
+    ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/articulation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/phonation> .
+

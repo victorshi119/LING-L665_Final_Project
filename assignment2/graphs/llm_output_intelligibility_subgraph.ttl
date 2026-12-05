@@ -1,0 +1,44 @@
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/csim> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/rdp> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/rdpint> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/robertson-dysarthria-profile> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/hyperkinetic-dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/lack-of-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/08c4f83480a2a926> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/17b0ca5ed30e652c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/2dc0b32640fdcd2d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/children-s-speech-intelligibility-measure-csim> .
+
+<http://example.org/cp-dysarthria/stmt/80935dc7210ef8f8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/aa094fa6df38160c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/lack-of-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c1f3f43e17cea66f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ed2a3415804ab0cd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/children-s-speech-intelligibility-measure-csim> a ex:ASSESSMENT ;
+    rdfs:label "Children's Speech Intelligibility Measure (CSIM)" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/lack-of-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "lack of intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "speech intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "intelligibility" .
+

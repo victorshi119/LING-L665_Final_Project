@@ -1,0 +1,28 @@
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/stmt/023b3805b8085640> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/524895c99e96a5f3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/6e390238a2bb2856> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/8240645f16369da3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b2ef083138ec9866> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b80c0decea69be2c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/bde56f92be350ba4> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> a ex:DISORDER ;
+    rdfs:label "Ataxic dysarthria",
+        "ataxic dysarthria" ;
+    ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/excessive-stress-on-all-syllables>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/f0-break>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/f0-monotonicity>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/increased-pitch-levels>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/pitch-break>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/pronounced-pitch-fluctuations> .
+

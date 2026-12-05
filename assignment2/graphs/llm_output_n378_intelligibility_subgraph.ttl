@@ -1,0 +1,2520 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/7-point-scale> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/acoustic-speech-analysis> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/aids> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/alsfrs-r> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/annotation-accuracy> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/asr> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/asr-performance> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/asr-system> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/automated-dysarthria-assessment-systems> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/automatic-dysarthria-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/batterie> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/becd> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/bodys> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/cer> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/character-error-rate-cer> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/clinician-perceptual-ratings> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/coast> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/cpss> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/csim> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/deepspeech-i-unk> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/deepspeech-ild> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/deepspeech-ism> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/differential-diagnostic-scales> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/less-than-normal-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/dysarthria-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/dysarthria-assessment-system> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/dysarthria-rating-of-severity-scale> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/dysarthric-speech-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/estoi> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/evaluation-framework> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/expert-ratings> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/fda> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/franchey-dysarthria-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/frenchay-dysarthria-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/word-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/generalized-rating-of-speech> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/gop> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/human-listening-test> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/human-listening-test-hlt> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/ics> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/int> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/ios> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/jasper> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/layer-wise-asp> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/ltas-skl> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/mayo-clinic-rating-system> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/mds-unified-parkinson-s-disease-rating-scale> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/mean-opinion-score> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/mean-opinion-score-mos> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/mfda> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/mfda-scale> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/modified-frenchay-dysarthria-assessment-mfda> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/monpage-2-0-s> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/monpage-2-0-s-devs> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/monpage-2-0-s-protocol> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/mos> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/mushra> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/p-estoi> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/p-stoi> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/papi-feature-set> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/per> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/phonetic-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/perceptual-evaluation> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/phoneme-error-rate> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/ppg-dtw> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/progressive-supranuclear-palsy-rating-scale> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/qualitative-ratings> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/rdp> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/recognition-accuracy> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/regression-model-on-gmm-based-supervector> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/robertson-dysarthria-profile> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/roc-auc> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/sap-perceptual-speech-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/score-d-intelligibilit-si> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/ser> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/single-word-task> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/slp-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-parameters> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/spice> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/stoi> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/subjective-evaluations> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/temporal-mispronunciation-localizer> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/test-phon-tique-de-l-intelligibilit-tpi> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/time-wise-asp> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/tocs> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/transcription-task> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/tsv> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/unified-multiple-system-atrophy-rating-scale> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/voice-quality-probes> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/vss> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/wer> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/transcription-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/whisper-large> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/whisper-turbo> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/word-error-rate-wer> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/segmental-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/word-transcription-tasks-by-human-listeners> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/wrr> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/yorkston-beukelman-assessment> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/sentence-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/word-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ad> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/apraxia> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/cas> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/cd> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/childhood-apraxia-of-speech> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-of-speech> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/dysarthria-in-als> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/flaccid-dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/hyperkinetic-dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/hypokinetic-dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/laryngeal-disorders> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/motor-speech-disorder> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/non-progressive-dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/nsmi> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/pd> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/post-stroke-spastic-dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility-impairment> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/smi> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/multiword-utterance-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/speech-articulation-disorder> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/loss-of-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/speech-motor-involvement> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/wilson-disease> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/000a2c379c9464f3> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/00dee72cf69144b6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/00e9c2252a055b5a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/017f58b72b1a654f> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/automatic-intelligibility-classification> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/01d8705aad24f084> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/02381306cccf62b9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/02e077100b7cb228> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/030bd53fccc30357> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/0337f430c0a0b02d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/039d14b618fe1505> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/03df8d6c05cf2a5e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/05296a15e930d977> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/0555a8000dd161cc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/05770e209c834fa5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/057f7bb2ca52b2e1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/0616c4db31630113> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/0633f8440bc31a93> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/06dbbc05ff1b498e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility-of-speech> .
+
+<http://example.org/cp-dysarthria/stmt/0745265854d32b20> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/077622cb04e1d120> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/0809f71dd54d3245> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/082928e45420eed6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/089cc3708859fd58> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speaker-independent-intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/08bbe3749ea26baa> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/08c4f83480a2a926> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/08f272c75c0d5684> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/09081b72ca623441> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/0921e372e24b9d4e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/092d20a08abd6a2d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/094059fe6c5dcf8a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/098d700b8703ff13> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/0a3b10c575d853b4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/0ae47eb47d68c5d0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/0aecb9069f59de10> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/0af67657b0b23800> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/0b43f8ebdfc86a73> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/0b682b7cb8ef8545> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/0b902c574e3a6f2a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/0be76364992b8a19> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/0bf1f929930c6e7d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/0c6696c77e98c1e3> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/0cf0b33453ad9d76> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/0cf0e1cddb446ff7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/subjective-speech-intelligibility-ratings> .
+
+<http://example.org/cp-dysarthria/stmt/0d0ca0db8dd070c9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/0d677508aaf0af5f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/0de8babcac72e5aa> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/0e4c42c5337fee22> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/0f7c8ecc50e60ca3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/0fa1d9b78027a13c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/0fb40d64e463aff6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/10184bd38380b378> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/10827bbec2daeb55> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/1086de739d9d82a2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/108adb02bb3f7db3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/10b6e4898ea3d408> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/10c8b366fe862075> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/word-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/10ec4fa3a3ad00a8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/11afd3d5bed09f8b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/11d6c17f7179f02e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/1221f0639678e7af> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/124e0fef9ee681a1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/12bcd74171496a68> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/12fc1f68608177ae> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/130a5f8c94f333f2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/1314bc08d2fbb43d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/131c1a587c3ad3ed> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/1384798b9d129e68> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/138c7f1be7c0dba6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/13cbe4e2bd3a7724> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/13e0442f929296af> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/1474e7134c95c772> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/149c02f4340495cc> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/14c4f69c02be0681> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/153ed64bf9c03a79> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/164da0d66b4282f2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/165f6f2d89a4062b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/166ac406503bbfae> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/167c0fd13b4a8c1a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/16a138e074b44ffc> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/16ac5496cc57c04b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/16c0c90f6a938f75> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/16f09683fed6c80c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/17164e32829ed5f9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/1716efa15ac0322a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/171fd889b86446ec> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/1749021ac14ee479> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/175b24021356e975> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/177b37d3df8a9f26> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/18552056376209b1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/196d23031fb205cd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/1a47e2d01c67389b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/1a72212010e91356> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/1a7c87df81614ce7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/poor-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/1aef20b0c4a3129f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/1b4ddf1ff7f1b39c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/1bbd8d3149a530f7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/multiword-utterance-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/1c4015d6a695a2a3> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-measures> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/1ca266fa8d1197e0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/1cc6c8782cb1201b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/1cf1cf0ed5bef0d7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/1d66ceb9f7ec9714> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/1d8821aa217148c7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/1de05aa78750b3e0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/1e27704ef6035060> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/1e44218ef702715a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/1ec2614383c7133f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/1f39a99d3d63fa57> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/1f41ec56fb6f3193> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/1f60adad77ab15d6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/1fc6a84db1287250> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/1fe5c99b22a6b32f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/1fea7080b6b60566> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/200466e18d6f969b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/203ddea4693f04cd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/205bd49af121034f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/214cd609a224d45c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/217f2f16dc518ee7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/2211b2e9a553ed59> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/2218f9883228ed75> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/226cda03df0a4a9f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/227c0f7079017161> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/22b712422e90489b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/22c52ba7a88145be> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/233b0c3a73fdbc45> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-score-regression> .
+
+<http://example.org/cp-dysarthria/stmt/23a4760d51f15a13> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/23d34e77fbb445a9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/241ae953a38b0e2a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/257f83b7eb150ce7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/262c8e73bedb84e5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/270e1739683a6387> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/2738a82fb78dc452> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/2742072b99f2e132> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/275a5d41f6d58fbe> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/speech-intelligibility-techniques> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/2790403f237340b9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/2792a626adeab304> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/27ba1f1caaff1ebe> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-score> .
+
+<http://example.org/cp-dysarthria/stmt/283d7f0cd4e75374> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/298c03fed541d055> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/2a70ceb03abe3d57> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/2aef53a8b0ae510d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/2b151493b53a36af> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/2b4e887e806f7be8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/2b5ae0d9b2067996> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/2b6892eff056be44> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/2be3033116da7bbf> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/2bf757acc6b2d02b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/2c2a73030275284e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/varying-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/2c2b02030905d877> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/subjective-speech-intelligibility-scores> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/2cf9d652d48fc47f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/2dac9700e7837ee7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/2dc0b32640fdcd2d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/children-s-speech-intelligibility-measure-csim> .
+
+<http://example.org/cp-dysarthria/stmt/2e1ea21b0972ba1e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/2f0871e4a49f9ca5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/2f43f2e8680197ea> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/2f600d4214e862d0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/2fb1342a2b6ff95e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/2fe38970ef16a2a6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/2ff25725f096031b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/3083d33b55be4306> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/3166a10dc674a8f1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/32543e258533ee82> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-scores> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/331fc189ddc047ec> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/344ba8d4f171aa36> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/346ce777af12ed89> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/351211fcc82b0052> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/355c0cfcefb82e55> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/35ae3ef59f5cf4bb> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/35cad56d9605e43f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/children-s-speech-intelligibility-measure> .
+
+<http://example.org/cp-dysarthria/stmt/35e0ffcd756d6829> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/36317f199e5164e7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/36369458ef3f1d07> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/36faebf25d60ad13> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/3704e60ebe17be84> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/37121d666f1a7ac3> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/automatic-intelligibility-classification> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/3742f5f4a5a40beb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/37c0333441d963b0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/37e01f01887cd3fd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3806374fed87acd3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/38a0f7d4b76fcd78> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/38b949c3698fb799> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/38c08416bd58ea52> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/38ca9ff78797dbac> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/397c65d6008e7cf1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/3988f2ceea3fd4ff> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/398ffa69a7a5eb7b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/cp-intelligibility-percentage> .
+
+<http://example.org/cp-dysarthria/stmt/39fb0066c7c12e21> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/3a3982d62178a89d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/3a551af8addc30a0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3a953949a764456f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/varying-levels-of-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/3aaef4a206b03269> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/3aaf78e7833c71ea> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/unintelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3ad2d7952b5abead> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-of-speech> .
+
+<http://example.org/cp-dysarthria/stmt/3b1a0fc7f5d24cbd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/3b478bf36ac75d9a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-level> .
+
+<http://example.org/cp-dysarthria/stmt/3b4c74b141e51371> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3bd7361a936775db> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/3beea2a1e7933e21> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/3c363fd2dec8bf8c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/3c9d14071f54bb0c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/3cbda0be9552be55> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3cdccc5c831e8d42> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/3d4656cb4b3b6711> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-measures> .
+
+<http://example.org/cp-dysarthria/stmt/3d6465b269793aeb> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3d75c83c209ca4c5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3db61e0f7f4eddcc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3de4dfdc93e42ef0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/subjective-expert-assessments-of-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3e76dbc82f698448> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/3edc1b7f19f33b2e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/3efb462bedd5917a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/3f2c6771d982d6f9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/3f9233fcc223800e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/407b45c3a307c52c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/40b867bb7666e3f2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/4125f863a8135f46> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/4165531391a205b8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/41843e026cdc4932> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/41b47601dee0ea5e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/42915efc4caa36d3> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/42b09c85c9e08bb3> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/433c9b9d2918d2e6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/43673c40520a472e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/43ab741b02da2216> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/440536db5f0ed170> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/44de03123fd95ac1> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-score> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/44de8d230bddaeb1> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/450fafe612919773> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/459ca0c79d58c43e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/45b47cdc22e7e2cf> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/460650b59cee1cac> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/46425039606cc18e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/4652eb30cc756f6b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/4664e1f10b8c30e3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/46c9c91601fb04e5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/471413a6a33bfc6c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/473208b5d92c828d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-measures> .
+
+<http://example.org/cp-dysarthria/stmt/473d65bcb6538406> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/47ae570a3c00f01d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/4808cb5695952248> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/48186f2ac44a6737> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/4860219c572bf401> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/4864ab30c6d3e477> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/4873f95b38a89919> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/dutch-intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/489fd34a307d8c75> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/492e90cbd639bb2d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/49660f4b5c1fa0c7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/498dfacdc7481dfd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/49c56a403077d08c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/49ce7208b83687d6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/4a376972f77255fc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/4a647fc96b0d6639> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/4a993dfcc0926494> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/4ae35b5363389477> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/4b8e34c2f04e9115> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/4ba2c73fd6f2fd98> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/4bc706d73ada8cb8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/4bf4cc799fe2e7cd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/4c06d4b894f8123a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/4c285321f03a1165> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/4df331f8c5890e9f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/4eb7227b868dc202> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/4f8ad7c9c6e7b933> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/4f9efec6e6785364> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/5062c3628a9d9f8d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/509c34db845907b8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/50bd4fc2f0c5242c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/50c265514b24cc0d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/50cf4dc42cdf80b8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/51459df557ebb863> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5154899c63127a73> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5171ce23932b27b2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/51e6907c78ae695e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/5210a6b9dbd3de27> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/52137ea5f91a06a4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/5220878995fd9f6d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/52ab10efea0ac678> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/52d20efc29865c90> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/52f9e6e82b10ced4> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/530da8aa1cd77bd6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/531833400cce6f3f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5332e2b03237698f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/537211957a4ce017> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/53765f375700676a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/556642566aa9c081> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/55a633af24e12446> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/55d2fa07d40a3a39> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/562fad130759061b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/567fae7c350158ae> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5685134fe715c711> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/569fdff679f7c0a6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/56d3b254c6257730> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/57d3972191e00029> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/57f5879b1d240ffb> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/57fc76c00969a402> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5804ebf90e925eed> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5904a9efeffb8f3f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/59119ac891b0c594> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/592d3684164b020d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/592efbd1af04d817> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/59ca1beedc8f2957> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/5a4893710bba7285> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5a4c5f247f990325> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/5a84306c0cb65d2f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/5abde56219cbe733> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5afe2a220ac95199> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/5b9f53ed2bedd128> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/5bcbed37e17abc81> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/5c53b2b17ba7fe5d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5c5eb545f44259c1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/5c745331dc6037b6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/5c99f52f36dca015> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/5cc933ca2d72f598> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/5d00491a2f300500> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/5d195affac9b1216> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/5d1cb2f2f0095c53> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/5db047f62673cfac> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/5db0e9433f731765> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/5dda5d13a4b5c61b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5e39f5f7cc756f72> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/5e41c721c699c3c0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5e70d6cd64a6450e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/5eab301b94a44975> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5ec86754f6ac77dd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/5ed634b94d9f07d5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5ef61fe6bf256a55> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5efd3dcb2f3877f3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/5f212862f780a369> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/5f9ba8c20051ba9f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/5f9ef202d44c7b41> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/601c80c69f82b191> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/602014986356d117> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/60befb0e43ee0bdc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-of-speech> .
+
+<http://example.org/cp-dysarthria/stmt/60d9dddd69bd93c6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/61217d65a811251b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/616ef5904433aa86> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/61834cb3852c8cd9> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/619e746418754c6f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/asr-derived-intelligibility-measures> .
+
+<http://example.org/cp-dysarthria/stmt/624b4e342e74d0f7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/626d283d2974398b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/62d0512345f93d44> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/62f0f806fe83ed45> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/62fb7402ff3baea2> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6374f2f423bebd5c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/63774bcbb421944b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/63a66ca8a31bfd94> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/63f1fff0d07ffa0c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/640d57e74b11e12d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/64867ed0c2300c99> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-in-context-scale> .
+
+<http://example.org/cp-dysarthria/stmt/64e917e0b50840ef> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/657bbe4e8ec7a3c7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/6588f578df5acd18> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/65e099a7c3c2b4f1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/65e123e4e249c81b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6620525150c6eaaf> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/66213961b92e86c5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/66b0f7c37d8c94f1> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/670c4b9e20bd19b1> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/670dfc72e3e8681d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6730b800136f3e59> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/6768b3f7be38c631> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/677daa400412a8e6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/6781e197c62b7356> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/681cf1c4ba55d133> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/automatic-intelligibility-classification> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/6868fbab77e4e820> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/687d93c075f50367> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/68ea8edbbd5843e7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/68fe993a40aa8a29> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/693071082d28734e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/696e62b253aa6a41> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/language-specific-intelligibility-assessment-model> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/69d6611704fddf7e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/69ea4d78ddf9ac18> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/6aa2e5fb72eeda84> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6b045a0ba4ab28a6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6becebb4d3f45eeb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/6c0b50916dc8cb00> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6c90fa05f58ebe02> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/6cf3b7cb89e819cd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/6cfdf9a12e674017> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6d65ff8d7ec00adc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6d999ce93916a55b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/6da06f650a482e0e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/6da40b86cafe1459> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/6dbfee6f43e3aa71> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/6de8d06841fbdb7a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6dfdfdb4c1d825fd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6ec6208f5975fc2b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/6ef22c634668b916> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6efeb698d04a8c75> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6f17abac75db508f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6f359f1c682b4dba> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/6f9d5891c48a68fe> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/70043e254ca57c7b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/7019fdc986f53e32> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/707029df985dfed5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-problems> .
+
+<http://example.org/cp-dysarthria/stmt/7094de2d4345445b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/709ac40faf49e32c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/70a3da3b08f7363c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/70b21c5e54dac52a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7112bab116720224> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/712c8231813a65d0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/71f358a64530a9e4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/7226bfb0c64a75b0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/72c0e07db43c1d5c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/72d18f092ccb0be4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/72fb68b706d2899c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/7326bbb72ed34eea> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/74808ea6f831acc4> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/74db05f7a7d2bb9f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/75507dd5f7b6bf76> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/759726ed3b6015c8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/75ba50b8580679a2> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7623058cf406992b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/76d129cc5f027c05> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/770b411496b5b127> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/7731a5584ed12892> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/7751f584dc7c791c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/77c9245d44ea3d84> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/77f73c6cea225a3a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/77fcf6e42bffe4ec> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/781f2c00061f1802> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/78353df7a6b3be05> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7844cf2e205d4ba8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/786bde8f1f42baa2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/79164dc37c3928f7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/7966195a82d56e29> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/79f280ccc404ad0c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/decreased-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7a56d503c0c53f0e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility-loss> .
+
+<http://example.org/cp-dysarthria/stmt/7a598daf52f83c94> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/segmental-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7aa649bd1012b7cb> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7b085ca17a092b5b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/7b47e04b68b9a6e6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7c806aa6d926d85d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/7cb5865f29dfdd54> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7cc545ba4b5ee22d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/7d1d000e898a8112> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/7d5f621ff061e0c0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/poor-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7d5f69954274f090> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/7d78125c549655c1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/7dd17da9bdb9c3b0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/7df8bd4b98f43b9e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/7eeb1c33d91073b8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/7f03fb405ec14eb1> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/7f1111ff2d1ca3ec> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/7f347b598e41fa2d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/803ec9df5a4fa685> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/80817e7164355b58> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/80b44c4bef0bd6da> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/8109c275b52c7323> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/810ee3694100b2a8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/81732faa749dd116> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/81a6528b8680f923> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/822b281f83b34cf5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/82347906ba9fbbbe> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/automatic-intelligibility-classification> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/8247e5ea15750589> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/825f277374c9fb27> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/834c9925facba126> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/839c5c17c6d62ba9> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/84045592484c240f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/8449457334f3e346> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/84683bb8e3524d33> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/84715d424c0cde4d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/8495b64ca2d253b5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/852c2a67c3e6807e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-of-speech> .
+
+<http://example.org/cp-dysarthria/stmt/85452b02259d018f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/86429531295e95d6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/869303998fed5602> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/86a6ab952be563c6> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/86b67f5e67b15185> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/873bac7f488993ad> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/less-than-normal-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/87fe46098a6e8c86> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/8871b6e189d2e6d6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/88a25978fc2fbc81> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/88bb7889ee9de93d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/8a23ebcda9fb8023> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/8afb931cf114b809> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/8afd112a1b4b5f00> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/8b4deda893118314> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/8b8d967857c30ae5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/8c0c78949689a48c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/8c60e8a86cfe891b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/8c998b51f9f49ff2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/8cc25ad061cd72a5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/8ce21674aa963ef4> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/word-level-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/8e218f4797e14190> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/8e7b0dbd46bae938> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/8ea1002fdea23f3b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/8ec06e512e7e6f02> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/8eea13c2d61f4282> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/8f176f4df36e1b9c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/8fbe2b9bc900d190> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/8fd1f744f8d3c7ef> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/906ddc51c4f48f93> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/91104ac68c0e087a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/916ac81295d5a1f5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/91bc125879fbf19a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/91bf268a20064a74> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/92ca1d7c1f8d757a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/93081773c6d5069a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/9308d04bd3bb0b55> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/933a8750e0b58fd9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/93529ad0608978f5> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/language-specific-intelligibility-assessment-model> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/93758c6c372f0735> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/93acfedc5464261f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/93f45e3034ec65f0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/94403e7f80a001e3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/944aebe32595015d> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/lstm-based-speech-intelligibility-classification-system> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/946b49596f3184e8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/946f412587cfd95c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/95562da1a8a4ed10> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/95691c880614a37b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/964033767f56655c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/96923b44f635be3c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/974be0fe45e32547> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/97a3a0052da50161> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/97b66a90479a745c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/97e1f20153aecf6f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/98059f895e0e2ed9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/98c32f6dcc205c73> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/9947e941e1eff3a0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9971d2b1dfb323f2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/997c46850c8c7415> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9a74673cd988e797> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9aa47f6a8932603c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/9b06b46755190e76> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9b54c635d8ed49dd> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/9b8739f6f2896cbc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/degraded-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9ba3a3017cbe6a88> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/9ba628dad4a23e09> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9bad250ee3efdc83> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/9c0e88c1a572b348> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/assessment-of-intelligibility-of-dysarthric-speech> .
+
+<http://example.org/cp-dysarthria/stmt/9c3c7d463e9cd467> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/9c5014e09055c92a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/9c5553b411972a7a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/9c55edcde26ab7d7> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/9cabe55638924c74> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9ce0822569cc8de7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/9cf424a90e7b6542> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/9e4c477d42fae375> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/sentence-intelligibility-test> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/9ea06684248cfec5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/phoneme-level-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9ef32aa62be30385> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/9ef3c0d708b3e44b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/9f1521f255de137c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/degraded-speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/9f24630235579b1a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/9fef0efb248770d8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/9ff01cd43b7e7496> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a00fcbc7016371a0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/a0406b8de40e6a95> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a0f49f675f29f506> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a18bda0725e87fd5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/phonetic-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a198b1c4696e15dc> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/a20ee7360b11128b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a26ca4919a2f4b9c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/a27d5c02d0c1c973> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/a2b13150d4eac8b8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/a32be83afc0952ce> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/a383521582320388> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a41f8b8bbbbab5ef> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/a4816f925113cbbf> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a4824573a0cde76e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/a4a4989da0c925dc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a4c01cc775aa3329> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility-impairment> .
+
+<http://example.org/cp-dysarthria/stmt/a50dda8cf7242354> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/a5625fad7f6b0bfb> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a57eb463256d05f3> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/word-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a5b0c3230270386c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a5f316049c56dd9c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/a63c52a0b9140beb> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a69f7164bd40b71f> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/a6ac860e43afb54b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/a7383c3962972935> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a79942cc4aa95d37> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/a7ca8a7493821cf5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/a7fd8541d7008116> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/a83a183aca634eef> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/a8bb746aa866cde6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/a915de58907aaaa7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/a98163c4c609d25e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/aa09bf9bdf528eb5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hampered-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/aaa8e4123206d583> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/transcription-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/aabd04d9cb56eb84> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/aaf1fbc6d75418e1> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/abd83e236d0d1f78> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ac8b137f13e94b88> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ad15671aaa0dbc6b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/ad3035115e611887> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/ad32520c6f7675e3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/adac614a9b40df84> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/adb0d3057344c05a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/ae2d26d27e629619> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/aefc61013e6a36c5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-impairment> .
+
+<http://example.org/cp-dysarthria/stmt/af8471a70aed86af> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/af8515939ea88fd3> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/asr-based-pathological-speech-intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/afc4bdfa26bb0c79> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/b07c4077e115d431> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/b0bfd882b7000aad> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/unintelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b0c8e4eb92aa3f9f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/b0c8f9c2285dd747> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b0dd5fd9cd621630> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b107d877d05ea4a0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/b1834c72550472fb> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/b1e2263a3543f528> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/b214a5692db9673d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/unintelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b274d0844afb1318> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b295c2a9aaf6a962> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b2c129793486a86b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/b2f409f5d5735e3c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/b3c71387c790755c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/b4e740e86f3d46ed> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b4f87dd885a588fe> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/b4fbcd7835bd5bcd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-index-i> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/b5f4b2d0d3b2f6d1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/b5f99ed08246e88e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/b61a33b2337cacb8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b6acaf4a76e1957c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/b6fd4d17f7a4f4c8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b6ff39125408a3bd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b743623e16c21230> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b78ad27b11d406c0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/b814d3d2f5e78668> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/b83f624dd4b3d103> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/b8bb759ab2a863d3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/b8e5f4debf945d05> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b98f28b803f476ce> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/b9b91a588fde49d5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ba3914177ddfff94> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/bafaef05722e2e91> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/bb1737b9f9c36dea> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/bb625ea9c28d82ad> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/bb6375f53434780e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/bb7f21ede20c2268> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/bb98ac9f511cc257> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/bb9db4b999adc99f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/bbecfee294690d2b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/bc37ec6df0ec4010> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/bc5119bff0b7f3d7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/bcafa53a0d9f6218> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/bcee092e1e792938> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/bd7bb634fcf8911b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/bdf0533d2698ca43> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/be0e4f2fc9de03cd> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/high-level-descriptors-based-intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/be41c328ce177371> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/bed01f09ee3ba0a7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/bfd38ae64ce7a6e8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-deficits> .
+
+<http://example.org/cp-dysarthria/stmt/bff43eeebc4ced8d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c048f051c9a53e6c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/c1242f7e3657dc07> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/c17fe7d4c4423ae5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/c29c10965765926c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/c2d0b11b574591d5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c33c64ca46409233> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c35b82181fffe3f4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/c390ff0133a28b62> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/c3e36c57ca39f86d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/c3ea24729cffe7c2> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c3fbddafccbbd838> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/c3fd59d6d7241ef0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c428ead9873dcc25> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/c46791777c1bee16> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/c496960547af4f7f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/c4a66ce3879489a2> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/marburg-intelligibility-test> .
+
+<http://example.org/cp-dysarthria/stmt/c4ca8fba36ab905e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/c4dc83f9402e55a3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/c4f4f346ca0b6b33> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c561e3b495d4b4d4> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c570b3f99dde3101> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/c5a280c1c022982a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/c5abf12e061f6059> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c5ccb341d4c6d2cf> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c610e617cdccb4c8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/slp-intelligibility-rating> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/c62c43dbc57dd8ed> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/c6b01689997bada2> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/c8219fb8daaacddc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c87b81fc8daa735e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c8be96b8e90617cd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c8c469ad43e5a128> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c9e5176f6220cc5c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/c9ed8de0c7cb042f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/ca522c706dbf0093> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/caa36dbaeaf39c43> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/cab95da84378b286> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/cb190a2d10930db0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/cb321ebb3fc90046> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/cb87ca7534a9a859> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/cc052c40966c4b27> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/cc53e9542be78273> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/cc5d1793ca570346> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/cc9d8f124a4280bd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ccce3d0ec64661ec> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/cd3d636e6792e13c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/cd7a814f20c62e6d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/ce0c121c3c0b90e8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/ced30fa7a3994607> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/cedd1ccc87f0e242> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/cf40b8ad53e71c3f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/unintelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/cf49aa63d1ecbe99> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/cf601ed536b19b80> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/cfdd6f6e7fa09a4b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/cff16c2da8313dc9> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d09dad6d84f516c9> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment-tool> .
+
+<http://example.org/cp-dysarthria/stmt/d0b10d7cc06212b8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/d1096799331f1a8a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/d121944f15f6fe72> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d1ab7b4445568df8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/d1f6c1c970661b8d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d25db44462ff97ae> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/d28f7f581f5fdd1a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d294757d2172856e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d2d5362e4a079150> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d3ba0f91a4ca7bed> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/d3d3542dbe74b582> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-level> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-score> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/d4014bd01b0132c1> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/d42859ad3938f5d0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d486fc46361a0fca> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/d5073744cc6a05ee> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-ratings> .
+
+<http://example.org/cp-dysarthria/stmt/d5ed8d91ae1ee928> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d60fbc1334e06ac7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d6ef51eda53b18d4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/d72825986dad4078> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/d76c5efd2fb3a637> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2609.12122> .
+
+<http://example.org/cp-dysarthria/stmt/d7acf74f81f4c942> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d80fbd7af5ebb226> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/d86dab5da21a5fad> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/d88ebc47127a2a32> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/d8ae88bd3ca1cc67> rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-prediction> .
+
+<http://example.org/cp-dysarthria/stmt/d9d5f654fe4aa3c7> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/da04f4ebd9c227f2> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-vowel-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/da1e1a6e9b25008c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/da854ba8ee26e8f9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/db0dbb9cf59dd567> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/dc9dff074a62cd10> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/dcb6c45bce386cee> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/dcfd94cf7467f91f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/dd8cfbca285c865b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/dde3b2ff653d084c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/ded9faacb78a3df9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/dede686050eed894> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/assessment-of-intelligibility-of-dysarthric-speech> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/df155b55f2b153e2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/df7ef91cfd15fa02> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/e044d2b7c1f7129d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e097af8da33b0e36> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-ratings> .
+
+<http://example.org/cp-dysarthria/stmt/e0a25f1bc026bf53> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/e0ab1d6c3a3d27bd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/e1252c38ed033159> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/e137076db5b372e2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/e13b856b0679fe1e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/e155e8a26a4ff879> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/e236f81611b63a0f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e2464a8069557f75> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e2cf0160c43f201a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/e3b78ac4eaea0d57> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/e3e2aa2b37b80f86> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e3ee44525a1caa23> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/e5199cf30f8ec7be> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e57f1d8da68fe9c8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/e59d28d7ebd858a4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/e640b76334aeb69d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2001.04260> .
+
+<http://example.org/cp-dysarthria/stmt/e661ee3acdf079f3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/e66818ecdc077b22> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/e66ad24c9a3bc079> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e66ba972735c74bf> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/e6e0982e8c9b991e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/e6e502193728dc9d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/e75796a86245dbe6> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/e7a3401330c12f03> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/sentence-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e7e94510f6d77dc9> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/unintelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e857121bb3953768> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-measures> .
+
+<http://example.org/cp-dysarthria/stmt/e8a5ffa4978d9f8e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e8bea34f5a816d97> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/e94e05dfbd11d277> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/e9cf8634be959d56> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/ea258429a410a457> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2309.09329> .
+
+<http://example.org/cp-dysarthria/stmt/eac4599d140d2215> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/eb72dd08faf130af> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/eb858d550844fa7a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ec58fab3f5511f51> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/ec5a762261f4db7d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ec5adbef61c22b2a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ec6326412e2a2b9a> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ec643996894a3e1b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/ecc88c9018536b17> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ed2a3415804ab0cd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ed92daa3bdafcb5f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/automatic-intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/eda84671e4291399> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/ee0a4690fd250eb4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/ee78d24752c687f3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/ef13d0c0dc1cf64d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/ef589b240953889b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/ef5b7408fab84906> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment-system> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/ef86269cc3306c44> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/less-than-normal-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/efab853cf82da065> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/efedde4d7e3e420d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/f0333bed0423959d> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/f06532c750269843> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f0b2a79ffd501c82> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-test-sit> .
+
+<http://example.org/cp-dysarthria/stmt/f0dea4da215fabb5> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f1b7f6bee1e1fec9> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f1e67328c13787bd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/asr-based-intelligibility-evaluation> .
+
+<http://example.org/cp-dysarthria/stmt/f20935fc24a69d3b> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/speech-intelligibility-techniques> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/f22fc345c0db912d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f2cccb4e967e6ac4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/f3305fb46076873d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f3c6f6dfd1a77d9b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/f3cea9d3b582598f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/f3d70da44f34745a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/f3d9e704e7d384f4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/f3edc37dcefb1140> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f409931bdd372c89> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f42d29f233ee918c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2305.18392> .
+
+<http://example.org/cp-dysarthria/stmt/f4618f136a1774a2> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/f4b9161e76e5e132> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02850> .
+
+<http://example.org/cp-dysarthria/stmt/f52ba22d62649037> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f5426db3252845ad> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-assessment> .
+
+<http://example.org/cp-dysarthria/stmt/f5a0079db6a8c675> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/f5a53f6127e74543> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/f5d0213a187ea0cc> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/f5f7d5cb886b4c80> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/f624f21aaa939864> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/f69e9d4c7c29084e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/f6af6488c9f1ad85> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/f6c17ed703ced242> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f6d1cc227e2bce3a> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/lstm-based-speech-intelligibility-classification-system> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/f6f2be49e16bd12a> rdf:subject <http://example.org/cp-dysarthria/entity/TREATMENT/interventions-to-maximize-speech-intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f73ebc3f4fbc64ca> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/f78616a2dad5d44a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/f835ed68d5a9075a> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2307.03296> .
+
+<http://example.org/cp-dysarthria/stmt/f837a619ea703aaf> rdf:subject <http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/f853d8421b7a4858> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2204.04016> .
+
+<http://example.org/cp-dysarthria/stmt/f864d6750ee3679b> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-tests> .
+
+<http://example.org/cp-dysarthria/stmt/f91b758f5edf59c0> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/loss-of-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f92ed1ce666f3011> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2303.07533> .
+
+<http://example.org/cp-dysarthria/stmt/f98501c3b8a7266d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f9b5086862b91338> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/fa2affaed2eca3c7> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/fa7f20a3daf0999f> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2506.16127> .
+
+<http://example.org/cp-dysarthria/stmt/fbab40b00798de63> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/fbbec0de57acbf6d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/fbc4526b54fd4eed> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-in-context-scale> .
+
+<http://example.org/cp-dysarthria/stmt/fbfaf5f29bd9e14d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/fc0b6529eb4d669b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/fd1417bd767b5d50> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/fd395a17833ad971> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2103.06157> .
+
+<http://example.org/cp-dysarthria/stmt/fd51ff1c41b136b6> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/fd7d41fd1ecc30ab> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/stmt/fdad3ce6f1ac7137> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2402.02865> .
+
+<http://example.org/cp-dysarthria/stmt/fe0d9820a7d9a804> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/fe4027bbbbd2eb25> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/fe759e34a88a6ad8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> ;
+    rdf:subject <http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-screening> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/fe9b70ce443bd38b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2501.15858> .
+
+<http://example.org/cp-dysarthria/stmt/ff681943528650e8> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/decreased-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ffba028a19d0acbd> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/ffc870c755e7a5c8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.13260> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/asr-based-intelligibility-evaluation> a ex:ASSESSMENT ;
+    rdfs:label "ASR-based intelligibility evaluation" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/asr-based-pathological-speech-intelligibility-assessment> a ex:ASSESSMENT ;
+    rdfs:label "ASR-based pathological speech intelligibility assessment" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/word-recognition-rate> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/asr-derived-intelligibility-measures> a ex:ASSESSMENT ;
+    rdfs:label "ASR-derived intelligibility measures" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/automatic-intelligibility-assessment> a ex:ASSESSMENT ;
+    rdfs:label "automatic intelligibility assessment" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/children-s-speech-intelligibility-measure> a ex:ASSESSMENT ;
+    rdfs:label "Children's Speech Intelligibility Measure" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/children-s-speech-intelligibility-measure-csim> a ex:ASSESSMENT ;
+    rdfs:label "Children's Speech Intelligibility Measure (CSIM)" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/cp-intelligibility-percentage> a ex:ASSESSMENT ;
+    rdfs:label "CP intelligibility percentage" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/dutch-intelligibility-assessment> a ex:ASSESSMENT ;
+    rdfs:label "Dutch Intelligibility Assessment" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/medial-vowels-and-diphthongs> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/high-level-descriptors-based-intelligibility-assessment> a ex:ASSESSMENT ;
+    rdfs:label "High Level Descriptors based Intelligibility Assessment" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/high-level-descriptors> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment-system> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility assessment system" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment-tool> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility assessment tool" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-index-i> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility index I" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-prediction> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility prediction" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/pronunciation-error-patterns> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-ratings> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility ratings" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-scores> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility scores" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-screening> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility screening" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-tests> a ex:ASSESSMENT ;
+    rdfs:label "Intelligibility tests" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/language-specific-intelligibility-assessment-model> a ex:ASSESSMENT ;
+    rdfs:label "Language-specific intelligibility assessment model" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/marburg-intelligibility-test> a ex:ASSESSMENT ;
+    rdfs:label "Marburg Intelligibility Test" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/sentence-intelligibility-test> a ex:ASSESSMENT ;
+    rdfs:label "Sentence Intelligibility Test" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/slp-intelligibility-rating> a ex:ASSESSMENT ;
+    rdfs:label "SLP intelligibility rating" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/speaker-independent-intelligibility-assessment> a ex:ASSESSMENT ;
+    rdfs:label "Speaker independent intelligibility assessment" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-ratings> a ex:ASSESSMENT ;
+    rdfs:label "speech intelligibility ratings" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-score-regression> a ex:ASSESSMENT ;
+    rdfs:label "speech intelligibility score regression" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/egemaps> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-test-sit> a ex:ASSESSMENT ;
+    rdfs:label "Speech Intelligibility Test (SIT)" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/subjective-expert-assessments-of-speech-intelligibility> a ex:ASSESSMENT ;
+    rdfs:label "subjective expert assessments of speech intelligibility" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/subjective-speech-intelligibility-ratings> a ex:ASSESSMENT ;
+    rdfs:label "subjective speech intelligibility ratings" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/subjective-speech-intelligibility-scores> a ex:ASSESSMENT ;
+    rdfs:label "Subjective speech intelligibility scores" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/word-level-intelligibility> a ex:ASSESSMENT ;
+    rdfs:label "word-level intelligibility" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/severity> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/als> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ataxia> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/parkinson-s-disease> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-deficits>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/less-than-normal-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-problems> a ex:SPEECH_FEATURE ;
+    rdfs:label "intelligibility problems" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-vowel-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "reduced vowel intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/language-specific-intelligibility-assessment-model> a ex:SPEECH_TECH ;
+    rdfs:label "language-specific intelligibility assessment model" ;
+    ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/interventions-to-maximize-speech-intelligibility> a ex:TREATMENT ;
+    rdfs:label "interventions to maximize speech intelligibility" ;
+    ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/assessment-of-intelligibility-of-dysarthric-speech> a ex:ASSESSMENT ;
+    rdfs:label "Assessment of Intelligibility of Dysarthric Speech" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-in-context-scale> a ex:ASSESSMENT ;
+    rdfs:label "Intelligibility in Context Scale" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-measures> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility measures" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-measures> a ex:ASSESSMENT ;
+    rdfs:label "Speech intelligibility measures",
+        "speech intelligibility measures" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hampered-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "hampered intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-deficits> a ex:SPEECH_FEATURE ;
+    rdfs:label "intelligibility deficits" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-impairment> a ex:SPEECH_FEATURE ;
+    rdfs:label "intelligibility impairment" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/loss-of-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "loss of intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/multiword-utterance-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "multiword utterance intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/phoneme-level-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "phoneme-level intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/phonetic-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "phonetic intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility-of-speech> a ex:SPEECH_FEATURE ;
+    rdfs:label "reduced intelligibility of speech" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/segmental-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "segmental intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/sentence-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "sentence intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility-impairment> a ex:SPEECH_FEATURE ;
+    rdfs:label "speech intelligibility impairment" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility-loss> a ex:SPEECH_FEATURE ;
+    rdfs:label "speech intelligibility loss" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/transcription-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "transcription intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/varying-levels-of-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "varying levels of intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/varying-speech-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "varying speech intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/lstm-based-speech-intelligibility-classification-system> a ex:SPEECH_TECH ;
+    rdfs:label "LSTM-based speech intelligibility classification system" ;
+    ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> ;
+    ex:evaluated_on <http://example.org/cp-dysarthria/entity/DATASET/ua-speech-database> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/speech-intelligibility-techniques> a ex:SPEECH_TECH ;
+    rdfs:label "speech intelligibility techniques" ;
+    ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> ;
+    ex:evaluated_on <http://example.org/cp-dysarthria/entity/DATASET/ua-speech-database> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-score> a ex:ASSESSMENT ;
+    rdfs:label "intelligibility score" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-level>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/decreased-speech-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "decreased speech intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/degraded-speech-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "degraded speech intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/poor-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "poor intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-level> a ex:SPEECH_FEATURE ;
+    rdfs:label "intelligibility level" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/less-than-normal-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "less than normal intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-speech-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "low speech intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/word-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "word intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/automatic-intelligibility-classification> a ex:SPEECH_TECH ;
+    rdfs:label "automatic intelligibility classification" ;
+    ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> ;
+    ex:evaluated_on <http://example.org/cp-dysarthria/entity/DATASET/qolt-database>,
+        <http://example.org/cp-dysarthria/entity/DATASET/ssnce-database>,
+        <http://example.org/cp-dysarthria/entity/DATASET/torgo-dataset> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-of-speech> a ex:SPEECH_FEATURE ;
+    rdfs:label "intelligibility of speech" .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/decreased-speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/degraded-speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/hampered-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-impairment>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-level>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility-of-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/phoneme-level-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/poor-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility-of-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility-loss>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/unintelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/varying-levels-of-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/varying-speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "impaired intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/unintelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "unintelligibility" .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/speech-intelligibility-assessment> a ex:ASSESSMENT ;
+    rdfs:label "Speech intelligibility assessment",
+        "speech intelligibility assessment" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/pronunciation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/prosody>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/voice-quality> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/low-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "low intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "Reduced speech intelligibility",
+        "reduced speech intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/dysarthric-speech-intelligibility-classifiers> a ex:SPEECH_TECH ;
+    rdfs:label "dysarthric speech intelligibility classifiers" ;
+    ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/als>,
+        <http://example.org/cp-dysarthria/entity/DISORDER/ataxia>,
+        <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy>,
+        <http://example.org/cp-dysarthria/entity/DISORDER/dysarthria>,
+        <http://example.org/cp-dysarthria/entity/DISORDER/parkinson-s-disease> ;
+    ex:evaluated_on <http://example.org/cp-dysarthria/entity/DATASET/als-tdi-pmp>,
+        <http://example.org/cp-dysarthria/entity/DATASET/project-euphonia>,
+        <http://example.org/cp-dysarthria/entity/DATASET/torgo-database>,
+        <http://example.org/cp-dysarthria/entity/DATASET/uaspeech> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/intelligibility-assessment> a ex:ASSESSMENT ;
+    rdfs:label "Intelligibility Assessment",
+        "Intelligibility assessment",
+        "intelligibility assessment" ;
+    ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/word-error-rate> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2001.04260> a ex:SourceDocument ;
+    rdfs:label "Improving Dysarthric Speech Intelligibility Using Cycle-consistent Adversarial Training" ;
+    dcterms:date "2020" ;
+    dcterms:identifier "arxiv_2001.04260" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2001.04260v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2204.04016> a ex:SourceDocument ;
+    rdfs:label "Disentangled Latent Speech Representation for Automatic Pathological Intelligibility Assessment" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2204.04016" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2204.04016v2> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2506.16127> a ex:SourceDocument ;
+    rdfs:label "Improved Intelligibility of Dysarthric Speech using Conditional Flow Matching" ;
+    dcterms:date "2025" ;
+    dcterms:identifier "arxiv_2506.16127" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2506.16127v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2305.18392> a ex:SourceDocument ;
+    rdfs:label "Speech Intelligibility Assessment of Dysarthric Speech by using Goodness of Pronunciation with Uncertainty Quantification" ;
+    dcterms:date "2023" ;
+    dcterms:identifier "arxiv_2305.18392" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2305.18392v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2402.02850> a ex:SourceDocument ;
+    rdfs:label "An Attention Long Short-Term Memory based system for automatic classification of speech intelligibility" ;
+    dcterms:date "2024" ;
+    dcterms:identifier "arxiv_2402.02850" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2402.02850v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2309.09329> a ex:SourceDocument ;
+    rdfs:label "A Few-Shot Approach to Dysarthric Speech Intelligibility Level Classification Using Transformers" ;
+    dcterms:date "2023" ;
+    dcterms:identifier "arxiv_2309.09329" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2309.09329v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2609.12122> a ex:SourceDocument ;
+    rdfs:label "Quantifying Consonant Contributions to Word Intelligibility via Acoustic Masking" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2609.12122" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2609.12122v2> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_36892950> a ex:SourceDocument ;
+    rdfs:label "Developmental Cut-Points for Atypical Speech Intelligibility in Children With Cerebral Palsy" ;
+    dcterms:date "2023" ;
+    dcterms:identifier "pubmed_36892950" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/36892950/> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "reduced intelligibility" .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2402.02865> a ex:SourceDocument ;
+    rdfs:label "On combining acoustic and modulation spectrograms in an attention LSTM-based system for speech intelligibility level classification" ;
+    dcterms:date "2024" ;
+    dcterms:identifier "arxiv_2402.02865" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2402.02865v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2303.07533> a ex:SourceDocument ;
+    rdfs:label "Speech Intelligibility Classifiers from 550k Disordered Speech Samples" ;
+    dcterms:date "2023" ;
+    dcterms:identifier "arxiv_2303.07533" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2303.07533v2> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2501.15858> a ex:SourceDocument ;
+    rdfs:label "Applications of Artificial Intelligence for Cross-language Intelligibility Assessment of Dysarthric Speech" ;
+    dcterms:date "2025" ;
+    dcterms:identifier "arxiv_2501.15858" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2501.15858v4> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2307.03296> a ex:SourceDocument ;
+    rdfs:label "Gammatonegram Representation for End-to-End Dysarthric Speech Processing Tasks: Speech Recognition, Speaker Identification, and Intelligibility Assessment" ;
+    dcterms:date "2023" ;
+    dcterms:identifier "arxiv_2307.03296" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2307.03296v2> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2103.06157> a ex:SourceDocument ;
+    rdfs:label "Automatic Speaker Independent Dysarthric Speech Intelligibility Assessment System" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "arxiv_2103.06157" ;
+    dcterms:license "http://creativecommons.org/licenses/by-nc-nd/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2103.06157v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2209.13260> a ex:SourceDocument ;
+    rdfs:label "Multilingual analysis of intelligibility classification using English, Korean, and Tamil dysarthric speech datasets" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2209.13260" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2209.13260v2> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "Speech intelligibility",
+        "speech intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "Intelligibility",
+        "intelligibility" .
+

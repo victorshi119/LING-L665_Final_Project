@@ -150,18 +150,37 @@ different source of information:
 2. **Retrieved?** Was such a triple among those given to the model? If not, retrieval failed.
 3. **Used?** Given the right triple, is the answer right? If not, generation failed.
 
-### 3.3 First evaluation: exam questions
+### 3.3 First evaluation: exam questions (Quizlet / CETP / Praxis)
 
-Our first evaluation used published quiz and exam questions with answer keys (Quizlet, CETP,
-Praxis): 14 items, with the same model and settings. We ran them on the 363-paper graphs.
+Published quiz items with keys (14). Same model. Full table including the six-paper graphs:
+`assignment2/evaluation/qa_compare_n6_n378.md`.
+
+**Scale on the same exams (N=6 vs N=363 graphs):**
 
 | System | Graph size | Correct | Abstained |
 | --- | ---: | ---: | ---: |
 | Closed-book | — | 12/14 | 0 |
-| spaCy graph, 363 papers | 1,712 triples | 4/14 | 9 |
-| LLM graph, 363 papers | 12,164 triples | 7/14 | 5 |
+| spaCy, 6 papers | 29 triples | 5/14 | 8 |
+| spaCy, 363 papers | 1,712 triples | 4/14 | 9 |
+| LLM, 6 papers | 186 triples | 2/14 | 9 |
+| LLM, 363 papers | 12,164 triples | **7/14** | 5 |
 
-### 3.4 Benchmark results
+Scaling helped the LLM graph on these textbook items (2/14 → 7/14) and did not help spaCy
+(5/14 → 4/14). Closed-book still leads.
+
+### 3.4 Literature benchmark vs textbook exams
+
+Shintaro’s 69 paper-grounded questions (LLM-assisted draft, human-verified) vs the 14 human-made
+exam keys. Graphs are the 363-paper builds unless noted.
+
+| Eval | Closed-book | spaCy (363) | LLM graph (363) | What it tests |
+| --- | ---: | ---: | ---: | --- |
+| Quizlet/CETP (14) | **12/14** | 4/14 | 7/14 | Textbook SLP knowledge |
+| Literature benchmark (69) | 9/69 | 12/69 | **21/69** | What our papers say |
+
+Ranking **reverses**: closed-book wins on exams; the LLM graph wins on the literature benchmark.
+
+### 3.5 Literature benchmark detail
 
 We ran Shintaro’s literature benchmark with `assignment2/scripts/run_benchmark.py` on
 2026-12-05 (IU REALLMS, `qwen3.8-27b`, temperature 0; Slurm job on `general`). Outputs:
@@ -193,9 +212,10 @@ triple). The LLM graph extracts far more of the gold sentences; remaining errors
 retrieval or generation. Numbers / out-of-schema items stay hard for both graphs (schema has no
 numeric slots). All three systems correctly abstain on all six not-in-corpus questions.
 
-On this literature benchmark the ranking reverses the Quizlet/CETP exam pattern: the **LLM
-graph beats closed-book**, and spaCy is between them. The exam still shows closed-book ahead on
-textbook items (Section 3.3); the literature benchmark shows what the graphs are for.
+See Section 3.4 for the side-by-side with Quizlet. Subgraphs for visualization (Damir
+`Graph-query-1.ipynb` label search + one-hop blank nodes) are built with
+`assignment2/scripts/extract_subgraphs.py` → `assignment2/graphs/*_subgraph.ttl` and
+`assignment2/evaluation/subgraph_notes.md`.
 
 ## 4. Discussion
 

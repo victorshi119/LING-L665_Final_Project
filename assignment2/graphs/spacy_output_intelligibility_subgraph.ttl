@@ -1,0 +1,22 @@
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/gmfcs> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/ASSESSMENT/gross-motor-function-classification-system> ex:measures <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d36866e2dcb2f522> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/d381983de00a4b6e> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/stmt/f012ddbba800b23c> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "intelligibility" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility> a ex:SPEECH_FEATURE ;
+    rdfs:label "Speech Intelligibility" .
+

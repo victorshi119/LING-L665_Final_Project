@@ -1,0 +1,327 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_1207.0117> a ex:SourceDocument ;
+    rdfs:label "Rule Based Expert System for Cerebral Palsy Diagnosis" ;
+    dcterms:date "2012" ;
+    dcterms:identifier "arxiv_1207.0117" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/1207.0117v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_1701.00507> a ex:SourceDocument ;
+    rdfs:label "Center of mass perturbation as a normalizable estimate of dynamic balance in gait: an application comparing typically developing children with spastic cerebral palsy" ;
+    dcterms:date "2017" ;
+    dcterms:identifier "arxiv_1701.00507" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/1701.00507v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2010.06082> a ex:SourceDocument ;
+    rdfs:label "Preliminary Development of a Wearable Device to Help Children with Unilateral Cerebral Palsy Increase Their Consciousness of Their Upper Extremity" ;
+    dcterms:date "2020" ;
+    dcterms:identifier "arxiv_2010.06082" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2010.06082v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2106.04471> a ex:SourceDocument ;
+    rdfs:label "Interpreting Deep Learning based Cerebral Palsy Prediction with Channel Attention" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "arxiv_2106.04471" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2106.04471v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2107.07446> a ex:SourceDocument ;
+    rdfs:label "Personalizing User Engagement Dynamics in a Non-Verbal Communication Game for Cerebral Palsy" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "arxiv_2107.07446" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2107.07446v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2204.10997> a ex:SourceDocument ;
+    rdfs:label "Cerebral Palsy Prediction with Frequency Attention Informed Graph Convolutional Networks" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2204.10997" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2204.10997v2> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2208.05232> a ex:SourceDocument ;
+    rdfs:label "Trustworthy Visual Analytics in Clinical Gait Analysis: A Case Study for Patients with Cerebral Palsy" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2208.05232" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2208.05232v3> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2401.12161> a ex:SourceDocument ;
+    rdfs:label "Automated facial recognition system using deep learning for pain assessment in adults with cerebral palsy" ;
+    dcterms:date "2024" ;
+    dcterms:identifier "arxiv_2401.12161" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2401.12161v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2409.00001> a ex:SourceDocument ;
+    rdfs:label "Evaluating Explainable AI Methods in Deep Learning Models for Early Detection of Cerebral Palsy" ;
+    dcterms:date "2024" ;
+    dcterms:identifier "arxiv_2409.00001" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2409.00001v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2409.20060> a ex:SourceDocument ;
+    rdfs:label "Lightweight Neural Architecture Search for Cerebral Palsy Detection" ;
+    dcterms:date "2024" ;
+    dcterms:identifier "arxiv_2409.20060" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2409.20060v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2503.16452> a ex:SourceDocument ;
+    rdfs:label "Towards Biomarker Discovery for Early Cerebral Palsy Detection: Evaluating Explanations Through Kinematic Perturbations" ;
+    dcterms:date "2025" ;
+    dcterms:identifier "arxiv_2503.16452" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2503.16452v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2603.06803> a ex:SourceDocument ;
+    rdfs:label "A Hybrid Machine Learning Model for Cerebral Palsy Detection" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2603.06803" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2603.06803v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2603.22371> a ex:SourceDocument ;
+    rdfs:label "Multimodal Fusion of Skeleton Dynamics and Clinical Gait Features for Video-Based Cerebral Palsy Severity Assessment" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2603.22371" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2603.22371v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2606.07606> a ex:SourceDocument ;
+    rdfs:label "QDSP: An Interpretable Structured Learning Framework for Predicting Death or Cerebral Palsy in Very Low Birth Weight Infants" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2606.07606" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2606.07606v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2606.26951> a ex:SourceDocument ;
+    rdfs:label "What Holds Back Brain-Computer Interfaces? Uncovering Challenges and Opportunities in BCI-controlled Games for Cerebral Palsy Rehabilitation" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2606.26951" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2606.26951v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2607.19417> a ex:SourceDocument ;
+    rdfs:label "Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2607.19417" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2607.19417v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2608.28371> a ex:SourceDocument ;
+    rdfs:label "Real-Time Musculoskeletal Surrogates for Pediatric Cerebral Palsy: a Credibility Pilot" ;
+    dcterms:date "2026" ;
+    dcterms:identifier "arxiv_2608.28371" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/2608.28371v1> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_24301005> a ex:SourceDocument ;
+    rdfs:label "Nutritional management of children with cerebral palsy: a practical guide" ;
+    dcterms:date "2013" ;
+    dcterms:identifier "pubmed_24301005" ;
+    dcterms:license "publisher copyright (no open license recorded)" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/24301005/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_2629622> a ex:SourceDocument ;
+    rdfs:label "Acquired cerebral palsy" ;
+    dcterms:date "1989" ;
+    dcterms:identifier "pubmed_2629622" ;
+    dcterms:license "publisher copyright (no open license recorded)" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/2629622/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_33819974> a ex:SourceDocument ;
+    rdfs:label "The relationship between breast milk intake and speech in children with cerebral palsy" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "pubmed_33819974" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/33819974/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_40408447> a ex:SourceDocument ;
+    rdfs:label "Sitting and caregiver speech input in typically developing infants and infants with cerebral palsy" ;
+    dcterms:date "2025" ;
+    dcterms:identifier "pubmed_40408447" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/40408447/> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/dsr> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/hubert> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/physical-therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/entity/TREATMENT/speech-and-language-therapy> ex:treats <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/041a6f49547f9eaf> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/0b4f240377fb37fe> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/18e4d6ae66ebceb8> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/20ff11b18717915c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/213ce1ef24eb1fb4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/2aeb4350586cfa72> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/309b2a91b56d171f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/356a2ee2cc40c33c> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/4313aad48151f2bb> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/57bb8f2d8ec43765> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/654b30b8c4a10604> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/6559e1d381817b90> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/69c9b27ef7d3e104> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/7a8f5f0c65da6af3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/7bde8fd3e755e1e8> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/80f83787e7918840> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/8d88b5fdd2b88248> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/92b29fa58504eac5> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/933b55817d7f1688> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/93ad6a1304981d77> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_2209.02824> .
+
+<http://example.org/cp-dysarthria/stmt/95bc58da95d1e354> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/980d3cf7eb072850> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/9a455e395aad83e9> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/9c2b169d12f41e6e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/9d4a1fd89797987b> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/a947c5b9838da84e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/af07d6401ec8f033> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/bf2758f274432d2e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/c5b1136b2a668e99> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/arxiv_1811.12490> .
+
+<http://example.org/cp-dysarthria/stmt/c9d89ed3e6709bcd> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ccd3201c5de5cea2> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/cd59cdcfb0ce1d7a> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/d003192c89720e73> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/d0e35b34cfff24b5> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_34942852> .
+
+<http://example.org/cp-dysarthria/stmt/d381983de00a4b6e> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/d39b13a9938adaac> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/d40411d62f642c2f> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/d8dd019db0431067> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/db0b4e11af3ae1d0> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_35262181> .
+
+<http://example.org/cp-dysarthria/stmt/deb1a8ae266c5959> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> ;
+    prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/e0895acd055b5004> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/e3db954bd30fd607> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> .
+
+<http://example.org/cp-dysarthria/stmt/ebd900ba5dcf70c4> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/ed5e0a34041a0b9c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f012ddbba800b23c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/f43c2828287862f3> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/f8c74b687e6f1452> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_32604092> .
+
+<http://example.org/cp-dysarthria/stmt/fb4a3dc244651f92> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/stmt/fd1fcd091ac09f5c> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/fd4ce447a17fb700> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_30705241> .
+
+<http://example.org/cp-dysarthria/stmt/fdff58a1e77b3758> prov:wasDerivedFrom <http://example.org/cp-dysarthria/doc/pubmed_36892950> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_1811.12490> a ex:SourceDocument ;
+    rdfs:label "Functional change in children with cerebral palsy" ;
+    dcterms:date "2018" ;
+    dcterms:identifier "arxiv_1811.12490" ;
+    dcterms:license "http://arxiv.org/licenses/nonexclusive-distrib/1.0/" ;
+    dcterms:source <http://arxiv.org/abs/1811.12490v1> .
+
+<http://example.org/cp-dysarthria/doc/arxiv_2209.02824> a ex:SourceDocument ;
+    rdfs:label "CP-AGCN: Pytorch-based Attention Informed Graph Convolutional Network for Identifying Infants at Risk of Cerebral Palsy" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "arxiv_2209.02824" ;
+    dcterms:license "http://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:source <http://arxiv.org/abs/2209.02824v1> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_34942852> a ex:SourceDocument ;
+    rdfs:label "Consonantal Landmarks as Predictors of Dysarthria among English-Speaking Adults with Cerebral Palsy" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "pubmed_34942852" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/34942852/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_35262181> a ex:SourceDocument ;
+    rdfs:label "Longitudinal change in speech classification between 4 and 10 years in children with cerebral palsy" ;
+    dcterms:date "2022" ;
+    dcterms:identifier "pubmed_35262181" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/35262181/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_32604092> a ex:SourceDocument ;
+    rdfs:label "Pausing and Sentence Stress in Children with Dysarthria due to Cerebral Palsy" ;
+    dcterms:date "2021" ;
+    dcterms:identifier "pubmed_32604092" ;
+    dcterms:license "cc by-nc" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/32604092/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_30705241> a ex:SourceDocument ;
+    rdfs:label "Internet delivery of intensive speech and language therapy for children with cerebral palsy: a pilot randomised controlled trial" ;
+    dcterms:date "2019" ;
+    dcterms:identifier "pubmed_30705241" ;
+    dcterms:license "cc by-nc" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/30705241/> .
+
+<http://example.org/cp-dysarthria/doc/pubmed_36892950> a ex:SourceDocument ;
+    rdfs:label "Developmental Cut-Points for Atypical Speech Intelligibility in Children With Cerebral Palsy" ;
+    dcterms:date "2023" ;
+    dcterms:identifier "pubmed_36892950" ;
+    dcterms:license "cc by" ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/36892950/> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/cerebral-palsy> a ex:DISORDER ;
+    rdfs:label "Cerebral Palsy",
+        "cerebral palsy" ;
+    ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/articulation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/prosody>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-intelligibility>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/speech-rate> .
+

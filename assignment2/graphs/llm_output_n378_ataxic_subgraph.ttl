@@ -1,0 +1,196 @@
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ataxia-telangiectasia> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-components>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/uncontrolled-ataxic-and-involuntary-movements> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/atypical-parkinsonian-disorders> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/dysarthria> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-components>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-movements> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ms> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-components> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/msa-c> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/sca> ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/autoscore> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/emd-gp> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-speech-disorders> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/monpage-2-0-s> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria-in-spinocerebellar-ataxia> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/pwsi-ai-ac> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/soft-multitask-learning-model> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_TECH/whisper-model> ex:applied_to <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/027da8f4840ee9ac> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/032b054907a4cc45> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/052e4118f3dcaf61> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/06e5022c93d2c395> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/07cf28dfb0f9a12d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic> .
+
+<http://example.org/cp-dysarthria/stmt/0e38e6a1d778ecbb> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/143ab49940c0df18> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/20e28851e3c1b918> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/253f6f4710370ba0> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/293dea4b20d1ce9d> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/2a32298fb77478ef> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic> .
+
+<http://example.org/cp-dysarthria/stmt/2a9f8670db50c383> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/2c012ce2e995c1a5> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/333ca52f5fcab1ec> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/383674b4fe7c457d> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/3a2e0ff509319613> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/uncontrolled-ataxic-and-involuntary-movements> .
+
+<http://example.org/cp-dysarthria/stmt/3df50672f5fbd8df> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/3f93b25f06935af0> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/46e4f6d5cdda43b0> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/49200ae8600613cd> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria-in-spinocerebellar-ataxia> .
+
+<http://example.org/cp-dysarthria/stmt/4ddb038cb0bdc4cf> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/524895c99e96a5f3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/52d20efc29865c90> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/5737864c4bbea515> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-components> .
+
+<http://example.org/cp-dysarthria/stmt/59994056dce230ca> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/67763d5e0c56f546> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/6e390238a2bb2856> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/7bf4e5bd9084cad5> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/8240645f16369da3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/83f571dfc70e61c4> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-components> .
+
+<http://example.org/cp-dysarthria/stmt/852118545b396161> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/874306bfd168f172> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/895a533b1344caa3> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/9c5014e09055c92a> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/9c5991f264605946> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic> .
+
+<http://example.org/cp-dysarthria/stmt/9cdda8a165726be2> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/9d8f52a8810dd9cb> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/a381abc2331f4afd> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/a5730c2be7fba7a6> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/adce89a752d3354f> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b39698e3e675f180> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/b80c0decea69be2c> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/bed23ae47999044e> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/c14c51b6d224c7dc> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-components> .
+
+<http://example.org/cp-dysarthria/stmt/c3a03babfec33a44> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/c9d4c523cc4eb744> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d49057103fdb7054> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/d56b0f5a0f8fc924> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/e87e4db5ab8168e7> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-speech-disorders> .
+
+<http://example.org/cp-dysarthria/stmt/e8f9552a5482be91> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/ed6cf209c5f054dc> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/f0f0ea9fee261362> rdf:object <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/f5bd69d1922d4238> rdf:subject <http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> .
+
+<http://example.org/cp-dysarthria/stmt/ff00ea293936cd0f> rdf:object <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-movements> .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria-in-spinocerebellar-ataxia> a ex:DISORDER ;
+    rdfs:label "ataxic dysarthria in spinocerebellar ataxia" .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ataxic-speech-disorders> a ex:DISORDER ;
+    rdfs:label "ataxic speech disorders" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-dysarthria> a ex:SPEECH_FEATURE ;
+    rdfs:label "ataxic dysarthria" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-movements> a ex:SPEECH_FEATURE ;
+    rdfs:label "ataxic movements" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/uncontrolled-ataxic-and-involuntary-movements> a ex:SPEECH_FEATURE ;
+    rdfs:label "uncontrolled, ataxic, and involuntary movements" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic> a ex:SPEECH_FEATURE ;
+    rdfs:label "ataxic" .
+
+<http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/ataxic-components> a ex:SPEECH_FEATURE ;
+    rdfs:label "ataxic components" .
+
+<http://example.org/cp-dysarthria/entity/DISORDER/ataxic-dysarthria> a ex:DISORDER ;
+    rdfs:label "Ataxic Dysarthria",
+        "Ataxic dysarthria",
+        "ataxic dysarthria" ;
+    ex:has_feature <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/abnormal-stress-patterns>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/discoordinated>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/disrupted-rhythm>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/disrupted-timing>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/distorted-vowels>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/equal-and-even-stress-duration-of-syllables>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/errors-in-force>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/excess-and-equal-stress>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/excessive-stress-on-all-syllables>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/f0-break>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/f0-monotonicity>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/impaired-articulation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-rhythm>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/imprecise-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/irregular-amrs>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/irregular-articulatory-breakdowns>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/irregular-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/jerky-uneven-quality-of-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monoloudness>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monopitch>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/monostress-phoneme-prolongation>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/pitch-break>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/poorly-timed>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/pronounced-pitch-fluctuations>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/reduced-speech-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/slow-or-normal-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/slow-speech-rate>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/slurred-speech>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/strained-components>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/telescoping-of-syllables>,
+        <http://example.org/cp-dysarthria/entity/SPEECH_FEATURE/variable-speech-rate> .
+
