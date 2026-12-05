@@ -60,10 +60,22 @@ Shintaro added 69 paper-grounded questions in `final_project/`. Victor ran the s
 
 On this literature test the **LLM graph beats closed-book** (unlike Quizlet). Details: `final_project/report.md` §3.4 and `evaluation/benchmark_results_summary.md`.
 
+## Text RAG (done)
+
+Open-book passage RAG is in `evaluation/text_rag_results_summary.md`:
+
+| System | Literature 69 | Quizlet 14 |
+|---|---:|---:|
+| Holdout-only (15 papers) | 6/69 | 3/14 |
+| Graph-doc text RAG (363) | **52/69** | 7/14 |
+| LLM graph (prior) | 21/69 | 7/14 |
+
+Holdout RAG abstains when evidence is not in the holdouts (clean split). Graph-doc text beats both KGs on the literature benchmark.
+
 ## Still open for us
 
-1. Open-book text RAG on the 15 `rag_holdout` papers (Damir Phase 11)  
-2. Spot-check a sample of automatic judge verdicts  
+1. Spot-check a sample of automatic judge verdicts  
+2. Turtle Studio / Protégé screenshots of subgraphs  
 3. Hand-score the three Manipal prompts  
 4. Optional: Damir’s graph-embedding NER; Neo4j/ArcadeDB store  
 

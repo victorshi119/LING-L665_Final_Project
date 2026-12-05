@@ -217,22 +217,44 @@ See Section 3.4 for the side-by-side with Quizlet. Subgraphs for visualization (
 `assignment2/scripts/extract_subgraphs.py` → `assignment2/graphs/*_subgraph.ttl` and
 `assignment2/evaluation/subgraph_notes.md`.
 
+### 3.6 Open-book text RAG (holdout vs graph docs)
+
+We added Damir-style **traditional RAG** over raw passages (`assignment2/scripts/run_text_rag.py`,
+same `qwen3.8-27b`, ~1200-character chunks, top-8 by word overlap):
+
+| System | Passage pool | Literature (69) | Quizlet (14) |
+| --- | --- | ---: | ---: |
+| `text_rag_holdout` | 15 holdout papers only (not in either KG) | 6/69 | 3/14 |
+| `text_rag_graph` | 363 graph-split papers | **52/69** | 7/14 |
+| Closed-book (prior) | — | 9/69 | 12/14 |
+| spaCy graph 363 (prior) | triples | 12/69 | 4/14 |
+| LLM graph 363 (prior) | triples | 21/69 | 7/14 |
+
+Holdout-only RAG correctly abstains on all six not-in-corpus items but cannot answer questions
+whose gold evidence sits in the graph papers (0/63 non-gap correct) — as expected for a clean
+holdout. Graph-doc text RAG is the fair open-book text arm for this benchmark and outperforms
+both graphs (52/69 vs 21/69 LLM graph), mainly because it can use full sentences, including
+numbers outside our five predicates. Details: `assignment2/evaluation/text_rag_results_summary.md`.
+
 ## 4. Discussion
 
-The two evaluations ask different questions. Published exams reward pretrained medical knowledge;
+The evaluations ask different questions. Published exams reward pretrained medical knowledge;
 our literature benchmark rewards facts that live in our paper collection. There the LLM-extracted
-graph helps most when the gold sentence was stored as a triple. Connecting-facts items remain
-weak (2/14 correct for the LLM graph), so multi-hop retrieval is still limited. Future work should
-improve extraction coverage, try open-book text RAG on the 15 holdout papers, and optionally load
-the Turtle graphs into ArcadeDB/Neo4j for GraphRAG-style traversal.
+graph helps when the gold sentence was stored as a triple, but **open-book text over the same
+papers still leads** (52/69), showing that sparse relation extraction loses information the
+passages still contain. Holdout-only RAG confirms the split is clean: without the evidence
+papers, the text system abstains. Connecting-facts items remain weak for graphs and only partly
+solved by text RAG (4/14). Future work: better multi-hop / GraphRAG traversal, denser extraction,
+and optional ArcadeDB/Neo4j storage.
 
 ## 5. Limitations and future studies
 
 - Judge scores are automatic (`qwen` grading against gold); spot human checks would strengthen them.
 - The literature questions are drawn from papers that are in the graph set by design; this is not a
   held-out generalization test.
+- Text RAG uses lexical overlap, not dense embeddings.
 - Numbers and many multi-hop items expose schema and retrieval limits.
-- Open-book text RAG over holdouts, and Damir’s graph-embedding NER path, are not run yet.
+- Damir’s graph-embedding NER path is not run yet.
 
 ## References
 

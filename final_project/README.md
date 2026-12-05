@@ -47,15 +47,17 @@ and LLM graphs (363 papers), next to the exam script `run_qa_eval.py`. From `ass
 `REALLMS_API_KEY` set as for `run_qa_eval.py`. Or: `sbatch assignment2/run_benchmark.slurm`.
 Results go to `assignment2/evaluation/` (`benchmark_results.*`).
 
-### First full run (2026-12-05)
+### First full runs (2026-12-05)
 
 | System | Correct / 69 |
 | --- | ---: |
 | Closed-book | 9 |
 | spaCy graph | 12 |
-| LLM graph | **21** |
+| LLM graph | 21 |
+| Text RAG (15 holdouts only) | 6 |
+| Text RAG (363 graph docs) | **52** |
 
-Write-up: `report.md` §3.4.
+Write-up: `report.md` §3.4–3.6. Text RAG: `../assignment2/scripts/run_text_rag.py`.
 
 ## Files
 
