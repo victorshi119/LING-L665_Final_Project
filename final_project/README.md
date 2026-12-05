@@ -1,7 +1,5 @@
 # Literature graph benchmark (L665 final project)
 
-Team: Victor Shi and Shintaro Sakai, Fall 2026.
-
 Our knowledge graphs are built from 363 research papers on dysarthria. A published exam tests
 textbook knowledge, so it cannot show what a graph built from papers is for. This benchmark asks
 instead what the papers themselves say, and tests three things a literature graph should do better
@@ -43,9 +41,6 @@ terms instead. For example:
    `benchmark/expansion/review_by_agent_expansion.md`). Its fixes were applied.
 4. **Human verification.** Shintaro checked every question against its evidence; all were kept.
 
-Status: version 2 is frozen (SHA-256 in `benchmark/README.md`). It differs from version 1 in nine
-expansion questions, revised after the second agent review and re-checked by hand.
-
 ## Running the evaluation
 
 `assignment2/scripts/run_benchmark.py` runs the benchmark on the closed-book model and the spaCy
@@ -63,8 +58,3 @@ and LLM graphs (363 papers), next to the exam script `run_qa_eval.py`. From `ass
 | `benchmark/README.md` | the full build record: decisions, checks, review rounds |
 | `benchmark/expansion/` | the 24 full-corpus questions and their checks |
 | `report.md` | report draft |
-
-Not included: the paper texts (licences; the benchmark holds only short quotes), the generated
-check outputs that contain search-hit snippets from the papers (`candidates.json`,
-`expansion/expansion_candidates.json`), and the human review records. The checking scripts expect the
-texts locally (`benchmark/texts/` for the six papers, `ner_assignment1/texts/` for all 378).
