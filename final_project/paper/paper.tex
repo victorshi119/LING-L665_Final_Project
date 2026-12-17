@@ -272,18 +272,19 @@ We also compare the six-paper graphs to the 363-paper graphs on these 14 items (
 \begin{table}[t]
 \centering
 \small
-\begin{tabular}{lrrr}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
 \toprule
-\textbf{System} & \textbf{Graph size} & \textbf{Correct} & \textbf{Abstained} \\
+\textbf{System} & \textbf{Size} & \textbf{Corr.} & \textbf{Abs.} \\
 \midrule
 Closed-book & --- & 12/14 & 0 \\
-spaCy, 6 papers & 29 triples & 5/14 & 8 \\
-spaCy, 363 papers & 1{,}712 triples & 4/14 & 9 \\
-LLM, 6 papers & 186 triples & 2/14 & 9 \\
-LLM, 363 papers & 12{,}164 triples & \textbf{7/14} & 5 \\
+spaCy, 6 papers & 29 & 5/14 & 8 \\
+spaCy, 363 papers & 1{,}712 & 4/14 & 9 \\
+LLM, 6 papers & 186 & 2/14 & 9 \\
+LLM, 363 papers & 12{,}164 & \textbf{7/14} & 5 \\
 \bottomrule
 \end{tabular}
-\caption{Quizlet/CETP (14): scaling 6$\rightarrow$363 papers.}
+\caption{Quizlet/CETP (14): scaling 6$\rightarrow$363 papers (Size = triples).}
 \label{tab:scale}
 \end{table}
 
