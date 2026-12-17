@@ -1,0 +1,42 @@
+@prefix ex: <http://example.org/cp-dysarthria/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# has_feature
+ex:example_has_feature a ex:Statement ;
+  ex:subject "dysarthria" ;
+  ex:predicate ex:has_feature ;
+  ex:object "slurred speech" ;
+  ex:evidence """It is characterized by the slurred speech along with physical impairment""" ;
+  ex:source <http://example.org/cp-dysarthria/doc/arxiv_1506.02170> .
+
+# measures
+ex:example_measures a ex:Statement ;
+  ex:subject "Jasper" ;
+  ex:predicate ex:measures ;
+  ex:object "speech intelligibility" ;
+  ex:evidence """a publicly released automatic speech recognition model, i.e., Jasper [32], is used to test the character error rate (CER) and word error rate (WER)""" ;
+  ex:source <http://example.org/cp-dysarthria/doc/arxiv_2011.01678> .
+
+# treats
+ex:example_treats a ex:Statement ;
+  ex:subject "exercise of motor muscles" ;
+  ex:predicate ex:treats ;
+  ex:object "dysarthria" ;
+  ex:evidence """Various clinical treatments including exercise of motor muscles were carried out to increase the strength in order to improve articulation, phonation, and resonance.""" ;
+  ex:source <http://example.org/cp-dysarthria/doc/arxiv_1506.02170> .
+
+# evaluated_on
+ex:example_evaluated_on a ex:Statement ;
+  ex:subject "Gillespie et al. SVM model" ;
+  ex:predicate ex:evaluated_on ;
+  ex:object "UASpeech" ;
+  ex:evidence """Gillespie uses 336 words from the UA-Speech corpus with 12 words per speaker""" ;
+  ex:source <http://example.org/cp-dysarthria/doc/arxiv_1907.04743> .
+
+# applied_to
+ex:example_applied_to a ex:Statement ;
+  ex:subject "Automatic Speech Recognition (ASR)" ;
+  ex:predicate ex:applied_to ;
+  ex:object "dysarthria" ;
+  ex:evidence """Assistive technology like Automatic Speech Recognition (ASR) helps in recognition and synthesis of unintelligible speech into intelligible form.""" ;
+  ex:source <http://example.org/cp-dysarthria/doc/arxiv_1506.02170> .

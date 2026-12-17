@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="390.0" y="24" text-anchor="middle" font-size="15" font-weight="700">Ranking reverses: textbook vs paper-grounded QA</text>
+<text x="230.0" y="44" text-anchor="middle" font-size="13">Quizlet / CETP (14)</text>
+<line x1="90" y1="50" x2="90" y2="250" stroke="#333"/>
+<line x1="90" y1="250" x2="370" y2="250" stroke="#333"/>
+<rect x="110" y="78.57142857142858" width="50" height="171.42857142857142" fill="#4C78A8"/>
+<text x="135.0" y="73.57142857142858" text-anchor="middle" font-size="11">12</text>
+<text x="135.0" y="266" text-anchor="middle" font-size="10">Closed-book</text>
+<rect x="200" y="192.85714285714286" width="50" height="57.14285714285714" fill="#F58518"/>
+<text x="225.0" y="187.85714285714286" text-anchor="middle" font-size="11">4</text>
+<text x="225.0" y="266" text-anchor="middle" font-size="10">spaCy</text>
+<rect x="290" y="150.0" width="50" height="100.0" fill="#E45756"/>
+<text x="315.0" y="145.0" text-anchor="middle" font-size="11">7</text>
+<text x="315.0" y="266" text-anchor="middle" font-size="10">LLM graph</text>
+<text x="610.0" y="44" text-anchor="middle" font-size="13">Literature (69)</text>
+<line x1="470" y1="50" x2="470" y2="250" stroke="#333"/>
+<line x1="470" y1="250" x2="750" y2="250" stroke="#333"/>
+<rect x="490" y="223.91304347826087" width="50" height="26.08695652173913" fill="#4C78A8"/>
+<text x="515.0" y="218.91304347826087" text-anchor="middle" font-size="11">9</text>
+<text x="515.0" y="266" text-anchor="middle" font-size="10">Closed-book</text>
+<rect x="580" y="215.2173913043478" width="50" height="34.78260869565217" fill="#F58518"/>
+<text x="605.0" y="210.2173913043478" text-anchor="middle" font-size="11">12</text>
+<text x="605.0" y="266" text-anchor="middle" font-size="10">spaCy</text>
+<rect x="670" y="189.1304347826087" width="50" height="60.86956521739131" fill="#E45756"/>
+<text x="695.0" y="184.1304347826087" text-anchor="middle" font-size="11">21</text>
+<text x="695.0" y="266" text-anchor="middle" font-size="10">LLM graph</text>
+</svg>

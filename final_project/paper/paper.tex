@@ -1,0 +1,210 @@
+\documentclass[11pt]{article}
+
+% Course / camera-ready style (named authors, page numbers).
+% For anonymous ARR review, change to: \usepackage[review]{acl}
+\usepackage[preprint]{acl}
+
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+
+\title{Evaluating Literature Knowledge Graphs on Dysarthria Research\\
+  with a Question-Answering Benchmark%
+  \thanks{Code and data:
+  \url{https://github.com/victorshi119/LING-L665_Final_Project}.
+  Course project for LING-L665 (Fall 2026), Indiana University.}}
+
+\author{
+  Victor Shi \\
+  Indiana University \\
+  \texttt{wencshi@iu.edu}
+  \And
+  Shintaro Sakai \\
+  Indiana University \\
+  \texttt{ssakai@iu.edu}
+}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Language models answer fluently about clinical speech topics but can invent facts that never appear in a given paper collection.
+We build literature knowledge graphs from 363 research texts on cerebral palsy and dysarthria with two extractors---spaCy rules over a domain NER model, and an LLM (\texttt{qwen3.8-27b})---using five typed relations with polarity, modality, and sentence evidence.
+To evaluate whether such graphs help beyond pretrained memory, we introduce a 69-question literature benchmark that tests grounding in papers, connecting facts across papers, and honest abstention when nothing in the corpus answers.
+On this benchmark the ranking reverses relative to textbook Quizlet items: closed-book leads on exams (12/14), while the LLM graph leads on literature questions (21/69; 25/69 after glossary-based entity normalization).
+Open-book text RAG over the same papers still reaches 52/69, showing that sparse triple extraction drops numbers and wording the passages retain.
+We release the benchmark, graphs, and evaluation code.
+\end{abstract}
+
+\section{Introduction}
+
+Retrieval-augmented generation grounds answers in external evidence rather than model parameters alone \citep{lewis2020rag}.
+Knowledge-graph retrieval is one such route \citep{yu2026stem}.
+Our graphs are built from dysarthria research papers so that a system can answer \emph{what the literature says}, not only what a textbook exam rewards.
+
+Prior work highlights three strengths of a literature graph over a language model's memory:
+(i)~\textbf{grounding}---answers rest on statements extracted from papers with supporting sentences;
+(ii)~\textbf{connecting facts}---shared entities link findings within and across papers;
+(iii)~\textbf{honest gaps}---if no matching statement exists, the system can abstain instead of guessing.
+
+This project builds on two course assignments.
+Assignment~1 collected 378 texts (321 arXiv, 57 PubMed) and a 105-concept glossary in six entity types, then trained a \texttt{roberta-base} NER model (held-out agreement F1\,=\,98.2).
+Assignment~2 extracted RDF graphs from a six-paper sample with spaCy cues and an LLM, using predicates
+\texttt{has\_feature}, \texttt{measures}, \texttt{treats}, \texttt{evaluated\_on}, and \texttt{applied\_to}, with polarity and modality on reified statements.
+
+\paragraph{Contributions.}
+(1)~A 69-question literature benchmark over the full corpus, human-verified, organized by the three strengths above.
+(2)~An evaluation of spaCy and LLM graphs (363 papers) against closed-book QA, textbook exams, open-book text RAG, and post-hoc entity normalization.
+
+\section{Literature Benchmark}
+
+A benchmark should match the intended use.
+Table~\ref{tab:bench} summarizes the 69 questions.
+Every answered item records paper, line, and supporting sentence; not-in-corpus items record search terms instead.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrr}
+\toprule
+\textbf{Strength} & \textbf{Type} & \textbf{$n$} \\
+\midrule
+Grounding & single fact & 22 \\
+ & list (one paper) & 6 \\
+ & qualifier & 11 \\
+ & numbers (out of schema) & 10 \\
+Connecting & multi-hop & 6 \\
+ & list (across papers) & 8 \\
+Honest gaps & not in corpus & 6 \\
+\midrule
+Total & & 69 \\
+\bottomrule
+\end{tabular}
+\caption{Literature benchmark composition.}
+\label{tab:bench}
+\end{table}
+
+Questions were drafted with LLM assistance from paper text, checked by an independent agent, and verified by a human against evidence.
+List and gap items were searched across all 378 texts so gold answers hold for the whole corpus.
+Paper-specific questions name authors (and years when needed).
+
+\section{Graphs and Systems}
+
+We rebuild both extractors over 363 graph-split texts (15 held out for RAG):
+spaCy yields 1{,}712 triples; the LLM yields 12{,}164.
+Entities merge only on exact string match unless normalized (Section~\ref{sec:norm}).
+
+The same frozen model (\texttt{qwen3.8-27b}, temperature~0) answers under four evidence regimes:
+\textbf{closed-book} (no retrieval);
+\textbf{spaCy graph} / \textbf{LLM graph} (word-overlap triple retrieval, paper-scoped when the question names authors);
+\textbf{text RAG} (lexical chunks, top-8) over holdout-only or graph-doc passages.
+
+For graph systems we attribute errors as extraction (gold sentence never a triple), retrieval, or generation/citation.
+
+\paragraph{Example triples.}
+Table~\ref{tab:triples} shows normalized LLM exemplars (one per predicate).
+Hedged and negated statements are stored with modality/polarity, e.g.\ video-game therapy \texttt{may} treat hemiplegia; ASR \texttt{applied\_to} dysarthria with negative polarity when systems ``perform poorly on atypical speech.''
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{p{0.95\columnwidth}}
+\toprule
+\texttt{ataxic dysarthria --has\_feature--> excess and equal stress} \\
+\texttt{Viking Speech Scale --measures--> speech intelligibility} \\
+\texttt{speech therapy --treats--> dysarthria} \\
+\texttt{DNN-HMM ASR --evaluated\_on--> TORGO} \\
+\texttt{ASR --applied\_to--> dysarthria} \\
+\bottomrule
+\end{tabular}
+\caption{Schema exemplars from the normalized LLM graph.}
+\label{tab:triples}
+\end{table}
+
+\section{Results}
+
+\subsection{Textbook exams vs.\ literature questions}
+
+On 14 Quizlet/CETP items, closed-book scores 12/14; spaCy and LLM graphs (363 papers) score 4/14 and 7/14.
+Scaling the LLM graph from 6 to 363 papers raises exam accuracy from 2/14 to 7/14; spaCy stays flat (5/14$\rightarrow$4/14).
+
+On the literature benchmark the ranking reverses (Figure~\ref{fig:rank}; Table~\ref{tab:lit}):
+closed-book 9/69, spaCy 12/69, LLM graph 21/69.
+All systems correctly abstain on all six not-in-corpus items.
+Gold evidence is in-graph for only 7/63 spaCy questions vs.\ 33/63 for the LLM---extraction is spaCy's bottleneck.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_ranking_reversal.png}
+\caption{Ranking reverses between textbook exams and literature QA.}
+\label{fig:rank}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+\textbf{System} & \textbf{Correct} & \textbf{Partial} & \textbf{/69} \\
+\midrule
+Closed-book & 9 & 10 & 13\% \\
+spaCy graph & 12 & 6 & 17\% \\
+LLM graph & 21 & 16 & 30\% \\
+Text RAG (holdout) & 6 & -- & 9\% \\
+Text RAG (graph docs) & 52 & -- & \textbf{75\%} \\
+LLM graph + norm & \textbf{25} & 14 & 36\% \\
+\bottomrule
+\end{tabular}
+\caption{Literature benchmark overall. Norm = entity-normalized graphs.}
+\label{tab:lit}
+\end{table}
+
+\subsection{Open-book text RAG}
+
+Holdout-only text RAG scores 6/69 (the six gap questions) and 0/63 on items whose evidence sits in graph papers---the split is clean.
+Graph-doc text RAG reaches 52/69, including all ten number questions that our five-relation schema cannot store.
+Connecting remains weak (4/14 text vs.\ 2/14 LLM graph before normalization).
+
+\subsection{Entity normalization}
+\label{sec:norm}
+
+Exact-string IDs duplicate near-synonyms at scale (\texttt{intelligibility}/\texttt{speech intelligibility}, speech-rate variants, case folds of \texttt{dysarthria}).
+We apply post-hoc normalization with the Assignment~1 glossary plus hand clusters from subgraph inspection, without re-extracting.
+Unique entities fall 208$\rightarrow$140 (spaCy) and 5{,}839$\rightarrow$5{,}741 (LLM); the LLM \texttt{dysarthria} subgraph shrinks 11{,}650$\rightarrow$8{,}969 triples.
+
+Re-running graph QA on normalized triples lifts the LLM graph to \textbf{25/69} (grounding 16/49, connecting 3/14) while spaCy stays within noise (11/69).
+Gold-in-graph is unchanged (33/63): normalization cannot invent missing extractions (Figure~\ref{fig:lit}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_literature_results.png}
+\caption{Literature benchmark: raw vs.\ normalized graphs and text RAG.}
+\label{fig:lit}
+\end{figure}
+
+\section{Discussion}
+
+Textbook exams and literature questions ask different things.
+Graphs help when the gold sentence was stored as a triple; open-book passages still lead because extraction drops numbers and free wording.
+Entity normalization improves readability and yields a modest LLM-graph gain, but denser extraction and multi-hop retrieval remain the main gaps relative to text RAG.
+
+\section{Limitations}
+
+Automatic LLM judging should be spot-checked by humans.
+Literature questions are drawn from graph-set papers by design (not a held-out generalization test).
+Text RAG uses lexical overlap, not dense embeddings.
+Glossary coverage is incomplete for long-tail LLM labels.
+We do not train a graph neural network or fine-tune the QA model.
+
+\section*{Acknowledgments}
+
+We thank Damir Cavar and the LING-L665 course for the graph-query and evaluation framing, and Indiana University REALLMS for inference.
+
+\bibliography{custom}
+
+\end{document}

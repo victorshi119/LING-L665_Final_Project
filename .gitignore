@@ -16,3 +16,12 @@ ner/**/*.spacy
 ner/training/**/model-best/
 ner/training/**/model-last/
 ner/report.md
+
+# local TeX helper (not in repo)
+../.tools/
+final_project/paper/*.xdv
+final_project/paper/*.aux
+final_project/paper/*.log
+final_project/paper/*.out
+final_project/paper/*.bbl
+final_project/paper/*.blg

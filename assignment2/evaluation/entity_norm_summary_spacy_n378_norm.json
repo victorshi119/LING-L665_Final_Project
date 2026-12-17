@@ -1,0 +1,11 @@
+{
+  "n_triples": 1712,
+  "unique_entities_before": 208,
+  "unique_entities_after": 140,
+  "label_rewrites": 1468,
+  "rules": {
+    "glossary_or_hand": 3296,
+    "unchanged": 48,
+    "casefold_merge": 80
+  }
+}

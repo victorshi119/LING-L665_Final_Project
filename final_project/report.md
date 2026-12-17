@@ -2,6 +2,14 @@
 
 Team: Victor Shi and Shintaro Sakai, L665 (Fall 2026).
 
+**ACL-formatted paper (submission PDF):** `paper/paper.pdf`  
+(LaTeX sources: `paper/paper.tex`, official `acl.sty`).  
+This `report.md` is the working lab write-up that the ACL paper was condensed from
+(benchmark design from Shintaro; graphs/evals/normalization co-developed in the repo).
+
+Code and data: https://github.com/victorshi119/LING-L665_Final_Project
+(also as a supplementary ZIP with the Canvas submission).
+
 ## 1. Introduction
 
 ### 1.1 From the course assignments to this project
@@ -236,6 +244,46 @@ holdout. Graph-doc text RAG is the fair open-book text arm for this benchmark an
 both graphs (52/69 vs 21/69 LLM graph), mainly because it can use full sentences, including
 numbers outside our five predicates. Details: `assignment2/evaluation/text_rag_results_summary.md`.
 
+### 3.7 Entity normalization (glossary + hand clusters)
+
+Exact-string entity IDs leave near-duplicate nodes at scale (presentation: `slow speech rate` /
+`reduced speech rate`; `intelligibility` / `speech intelligibility`; case variants of
+`dysarthria` and `cerebral palsy`). We applied a **post-hoc** normalizer
+(`assignment2/scripts/normalize_entities.py`) that does not re-run extraction:
+
+1. Map surface forms to the Assignment 1 glossary (`ner/glossary.json`) by type-aware alias /
+   acronym match.
+2. Apply hand clusters for the duplicate families highlighted in Turtle Graph Studio (speech rate,
+   excess-and-equal stress, monopitch / F0 monotonicity, intelligibility).
+3. Case- and punctuation-fold remaining labels onto a single surface form per `(type, key)`.
+
+| Extractor | Triples | Unique entities before → after | Label rewrites |
+| --- | ---: | ---: | ---: |
+| spaCy (363) | 1,712 | 208 → 140 | 1,468 |
+| LLM (363) | 12,164 | 5,839 → 5,741 | 4,753 |
+
+Normalized JSONL / Turtle use the tag `n378_norm`. Subgraph sizes shrink where aliases merged
+(e.g. LLM `dysarthria` subgraph 11,650 → 8,969 triples; `cerebral palsy` 1,060 → 626). Example
+triples for the paper (one per predicate, plus hedging / spaCy vs LLM contrast) are in
+`final_project/paper_examples/triples.md`. Figures: `final_project/figures/`.
+
+We re-ran the literature benchmark on the normalized graphs only (`graph_spacy`, `graph_llm`;
+same model and judge). Closed-book and text RAG are unchanged
+(`assignment2/evaluation/benchmark_results_norm_summary.md`):
+
+| System | Raw graph correct | Normalized correct | Partial (norm) |
+| --- | ---: | ---: | ---: |
+| spaCy (363) | 12/69 | 11/69 | 8 |
+| LLM (363) | 21/69 | **25/69 (36%)** | 14 |
+
+By strength on the normalized LLM graph: grounding 16/49 (was 13), connecting 3/14 (was 2),
+gaps 6/6. Gold-in-graph stayed 33/63 (normalization does not add extractions); cited rose
+23 → 24. spaCy is flat within noise (12 → 11) with gold-in-graph still 7/63.
+
+Normalization cleans the graph for inspection and helped the LLM arm somewhat when the same
+concept was split across strings; it **cannot** recover gold sentences the extractor never wrote
+(spaCy’s 7/63 ceiling).
+
 ## 4. Discussion
 
 The evaluations ask different questions. Published exams reward pretrained medical knowledge;
@@ -244,8 +292,10 @@ graph helps when the gold sentence was stored as a triple, but **open-book text 
 papers still leads** (52/69), showing that sparse relation extraction loses information the
 passages still contain. Holdout-only RAG confirms the split is clean: without the evidence
 papers, the text system abstains. Connecting-facts items remain weak for graphs and only partly
-solved by text RAG (4/14). Future work: better multi-hop / GraphRAG traversal, denser extraction,
-and optional ArcadeDB/Neo4j storage.
+solved by text RAG (4/14). Entity normalization reduced duplicate nodes and lifted the LLM graph from 21/69 to 25/69
+(especially grounding), but the main remaining gap versus text RAG (52/69) is still extraction
+coverage and the five-relation schema (no numeric slots). Future work: denser extraction, better
+multi-hop / GraphRAG traversal, and optional ArcadeDB/Neo4j storage.
 
 ## 5. Limitations and future studies
 
@@ -254,6 +304,7 @@ and optional ArcadeDB/Neo4j storage.
   held-out generalization test.
 - Text RAG uses lexical overlap, not dense embeddings.
 - Numbers and many multi-hop items expose schema and retrieval limits.
+- Glossary coverage is incomplete for long-tail LLM labels; hand clusters are presentation-driven.
 - Damir’s graph-embedding NER path is not run yet.
 
 ## References

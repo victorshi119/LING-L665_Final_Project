@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="260.0" y="28" text-anchor="middle" font-size="15" font-weight="700">Unique entities before vs after normalization</text>
+<line x1="70" y1="50" x2="70" y2="250" stroke="#333"/>
+<line x1="70" y1="250" x2="470" y2="250" stroke="#333"/>
+<rect x="150" y="243.80477598159302" width="36" height="6.1952240184069645" fill="#9ecae1"/>
+<text x="168" y="238.80477598159302" text-anchor="middle" font-size="10">208</text>
+<rect x="195" y="245.83013767991838" width="36" height="4.16986232008161" fill="#3182bd"/>
+<text x="213" y="240.83013767991838" text-anchor="middle" font-size="10">140</text>
+<text x="190" y="270" text-anchor="middle" font-size="12">spacy</text>
+<rect x="330" y="76.08695652173913" width="36" height="173.91304347826087" fill="#9ecae1"/>
+<text x="348" y="71.08695652173913" text-anchor="middle" font-size="10">5839</text>
+<rect x="375" y="79.00586014579625" width="36" height="170.99413985420375" fill="#3182bd"/>
+<text x="393" y="74.00586014579625" text-anchor="middle" font-size="10">5741</text>
+<text x="370" y="270" text-anchor="middle" font-size="12">llm</text>
+<rect x="360" y="60" width="14" height="14" fill="#9ecae1"/><text x="380" y="72" font-size="11">before</text>
+<rect x="360" y="82" width="14" height="14" fill="#3182bd"/><text x="380" y="94" font-size="11">after</text>
+</svg>

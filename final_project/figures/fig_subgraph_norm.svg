@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="360.0" y="26" text-anchor="middle" font-size="15" font-weight="700">Subgraph triples before vs after normalization (log scale)</text>
+<line x1="80" y1="55" x2="80" y2="295" stroke="#333"/>
+<line x1="80" y1="295" x2="680" y2="295" stroke="#333"/>
+<rect x="120" y="113.30847501413541" width="24" height="181.6915249858646" fill="#F58518"/>
+<text x="132" y="109.30847501413541" text-anchor="middle" font-size="8">1225</text>
+<rect x="148" y="131.0405431940628" width="24" height="163.9594568059372" fill="#F5B878"/>
+<text x="160" y="127.04054319406279" text-anchor="middle" font-size="8">612</text>
+<rect x="176" y="55.75634711439466" width="24" height="239.24365288560534" fill="#E45756"/>
+<text x="188" y="51.75634711439466" text-anchor="middle" font-size="8">11650</text>
+<rect x="204" y="62.43897646549931" width="24" height="232.5610235345007" fill="#F08080"/>
+<text x="216" y="58.43897646549931" text-anchor="middle" font-size="8">8969</text>
+<text x="170" y="313" text-anchor="middle" font-size="12">dysarthria</text>
+<rect x="310" y="155.28088269069994" width="24" height="139.71911730930006" fill="#F58518"/>
+<text x="322" y="151.28088269069994" text-anchor="middle" font-size="8">237</text>
+<rect x="338" y="184.3416999833599" width="24" height="110.65830001664011" fill="#F5B878"/>
+<text x="350" y="180.3416999833599" text-anchor="middle" font-size="8">76</text>
+<rect x="366" y="117.00511233300864" width="24" height="177.99488766699136" fill="#E45756"/>
+<text x="378" y="113.00511233300864" text-anchor="middle" font-size="8">1060</text>
+<rect x="394" y="130.4626089191755" width="24" height="164.5373910808245" fill="#F08080"/>
+<text x="406" y="126.4626089191755" text-anchor="middle" font-size="8">626</text>
+<text x="360" y="313" text-anchor="middle" font-size="12">cerebral palsy</text>
+<rect x="500" y="222.6061240434184" width="24" height="72.39387595658161" fill="#F58518"/>
+<text x="512" y="218.6061240434184" text-anchor="middle" font-size="8">17</text>
+<rect x="528" y="224.1551960047308" width="24" height="70.84480399526919" fill="#F5B878"/>
+<text x="540" y="220.1551960047308" text-anchor="middle" font-size="8">16</text>
+<rect x="556" y="173.1001255496396" width="24" height="121.89987445036039" fill="#E45756"/>
+<text x="568" y="169.1001255496396" text-anchor="middle" font-size="8">118</text>
+<rect x="584" y="174.6627349215199" width="24" height="120.3372650784801" fill="#F08080"/>
+<text x="596" y="170.6627349215199" text-anchor="middle" font-size="8">111</text>
+<text x="550" y="313" text-anchor="middle" font-size="12">ataxic</text>
+<text x="100" y="360" font-size="11">orange=spaCy raw/norm · red=LLM raw/norm</text>
+</svg>

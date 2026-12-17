@@ -1,0 +1,179 @@
+type,raw,canonical,rule,count
+SPEECH_TECH,WER,word error rate,glossary_or_hand,134
+SPEECH_TECH,ASR,automatic speech recognition,glossary_or_hand,107
+DISORDER,Dysarthria,dysarthria,glossary_or_hand,105
+DISORDER,PD,Parkinson's disease,glossary_or_hand,86
+SPEECH_FEATURE,intelligibility,speech intelligibility,glossary_or_hand,78
+DISORDER,ALS,amyotrophic lateral sclerosis,glossary_or_hand,44
+DATASET,SAP,Speech Accessibility Project,glossary_or_hand,40
+DATASET,UA-Speech,UASpeech,glossary_or_hand,34
+DISORDER,CP,cerebral palsy,glossary_or_hand,33
+SPEECH_FEATURE,imprecise articulation,imprecise consonants,glossary_or_hand,29
+SPEECH_TECH,CER,character error rate,glossary_or_hand,29
+SPEECH_FEATURE,DDK,diadochokinetic rate,glossary_or_hand,27
+DATASET,Librispeech,LibriSpeech,glossary_or_hand,26
+SPEECH_TECH,speech recognition,automatic speech recognition,glossary_or_hand,23
+DATASET,Torgo,TORGO,glossary_or_hand,20
+SPEECH_TECH,DSR,automatic speech recognition,glossary_or_hand,20
+DISORDER,CAS,childhood apraxia of speech,glossary_or_hand,19
+ASSESSMENT,FDA,Frenchay Dysarthria Assessment,glossary_or_hand,17
+SPEECH_TECH,dysarthric speech recognition,automatic speech recognition,glossary_or_hand,17
+SPEECH_TECH,SSL,self-supervised learning,glossary_or_hand,16
+DATASET,CDSD,Chinese Dysarthria Speech Database,glossary_or_hand,13
+DATASET,UASPEECH,UASpeech,glossary_or_hand,12
+SPEECH_FEATURE,MPT,maximum phonation time,glossary_or_hand,12
+SPEECH_TECH,MFCC,mel-frequency cepstral coefficients,glossary_or_hand,12
+TREATMENT,Speech therapy,speech therapy,glossary_or_hand,12
+DISORDER,MSD,motor speech disorder,glossary_or_hand,11
+SPEECH_FEATURE,harsh voice,harshness,glossary_or_hand,11
+SPEECH_TECH,wav2vec2,wav2vec 2.0,glossary_or_hand,11
+TREATMENT,speech and language therapy,speech therapy,glossary_or_hand,11
+DATASET,UA Speech,UASpeech,glossary_or_hand,10
+SPEECH_FEATURE,Intelligibility,speech intelligibility,glossary_or_hand,10
+SPEECH_TECH,CTC,connectionist temporal classification,glossary_or_hand,9
+SPEECH_TECH,MFCCs,mel-frequency cepstral coefficients,glossary_or_hand,9
+SPEECH_TECH,TTS,text-to-speech,glossary_or_hand,9
+DISORDER,Parkinson's Disease,Parkinson's disease,glossary_or_hand,8
+SPEECH_FEATURE,speech articulation,articulation,glossary_or_hand,8
+SPEECH_TECH,conformer,Conformer,glossary_or_hand,8
+TREATMENT,Speech Therapy,speech therapy,glossary_or_hand,8
+ASSESSMENT,GRBAS,GRBAS scale,glossary_or_hand,7
+DATASET,TORGO database,TORGO,glossary_or_hand,7
+DISORDER,AOS,apraxia of speech,glossary_or_hand,7
+DISORDER,Hyperkinetic Dysarthria,hyperkinetic dysarthria,glossary_or_hand,7
+DISORDER,Parkinsons disease,Parkinson's disease,glossary_or_hand,7
+SPEECH_FEATURE,Articulation,articulation,glossary_or_hand,7
+SPEECH_FEATURE,Voice quality,voice quality,glossary_or_hand,7
+SPEECH_TECH,Hubert,HuBERT,glossary_or_hand,7
+ASSESSMENT,AIDS,Assessment of Intelligibility of Dysarthric Speech,glossary_or_hand,6
+ASSESSMENT,perceptual evaluation,auditory-perceptual assessment,glossary_or_hand,6
+ASSESSMENT,perceptual rating,auditory-perceptual assessment,glossary_or_hand,6
+DISORDER,Hypokinetic dysarthria,hypokinetic dysarthria,glossary_or_hand,6
+SPEECH_FEATURE,Monopitch,monopitch,glossary_or_hand,6
+SPEECH_TECH,VC,voice conversion,glossary_or_hand,6
+SPEECH_TECH,dysarthria classification,dysarthria detection,glossary_or_hand,6
+TREATMENT,AAC,augmentative and alternative communication,glossary_or_hand,6
+TREATMENT,Speech and Language Therapy,speech therapy,glossary_or_hand,6
+DISORDER,Amyotrophic Lateral Sclerosis,amyotrophic lateral sclerosis,glossary_or_hand,5
+DISORDER,Dysphonia,dysphonia,glossary_or_hand,5
+SPEECH_FEATURE,F0,fundamental frequency,glossary_or_hand,5
+SPEECH_FEATURE,Monoloudness,monoloudness,glossary_or_hand,5
+SPEECH_FEATURE,Rate of speech,speech rate,glossary_or_hand,5
+SPEECH_FEATURE,rate of speech,speech rate,glossary_or_hand,5
+SPEECH_TECH,HMM,hidden Markov model,glossary_or_hand,5
+SPEECH_TECH,Mel-Spectrogram,mel spectrogram,glossary_or_hand,5
+SPEECH_TECH,Wav2Vec,wav2vec 2.0,glossary_or_hand,5
+SPEECH_TECH,Wav2Vec 2.0,wav2vec 2.0,glossary_or_hand,5
+SPEECH_TECH,Wav2vec 2.0,wav2vec 2.0,glossary_or_hand,5
+SPEECH_TECH,Word Error Rate,word error rate,glossary_or_hand,5
+DISORDER,Stroke,stroke,glossary_or_hand,4
+DISORDER,motor speech impairment,motor speech disorder,glossary_or_hand,4
+SPEECH_FEATURE,VSA,vowel space area,glossary_or_hand,4
+SPEECH_FEATURE,articulation rate,speech rate,glossary_or_hand,4
+SPEECH_FEATURE,diadochokinesis,diadochokinetic rate,glossary_or_hand,4
+SPEECH_FEATURE,speaking rate,speech rate,glossary_or_hand,4
+SPEECH_TECH,Dysarthria Detection,dysarthria detection,glossary_or_hand,4
+SPEECH_TECH,HUBERT,HuBERT,glossary_or_hand,4
+SPEECH_TECH,mel-spectrogram,mel spectrogram,glossary_or_hand,4
+SPEECH_TECH,speech synthesis,text-to-speech,glossary_or_hand,4
+TREATMENT,SLT,speech therapy,glossary_or_hand,4
+DISORDER,Ataxia,ataxia,glossary_or_hand,3
+DISORDER,Cerebral Palsy,cerebral palsy,glossary_or_hand,3
+DISORDER,Motor Speech Disorders,motor speech disorders,casefold_merge,3
+DISORDER,voice disorder,dysphonia,glossary_or_hand,3
+SPEECH_FEATURE,Maximum Phonation Time,maximum phonation time,glossary_or_hand,3
+SPEECH_FEATURE,Speech rate,speech rate,glossary_or_hand,3
+SPEECH_FEATURE,hypernasal speech,hypernasality,glossary_or_hand,3
+SPEECH_TECH,CONFORMER,Conformer,glossary_or_hand,3
+SPEECH_TECH,Dysarthric Speech Recognition,automatic speech recognition,glossary_or_hand,3
+SPEECH_TECH,MOS,mean opinion score,glossary_or_hand,3
+SPEECH_TECH,PER,phoneme error rate,glossary_or_hand,3
+SPEECH_TECH,Text-to-Speech,text-to-speech,glossary_or_hand,3
+SPEECH_TECH,Wav2Vec2,wav2vec 2.0,glossary_or_hand,3
+SPEECH_TECH,Wav2vec2,wav2vec 2.0,glossary_or_hand,3
+SPEECH_TECH,dysarthria severity classification,dysarthria detection,glossary_or_hand,3
+ASSESSMENT,VSS,Viking Speech Scale,glossary_or_hand,2
+ASSESSMENT,perceptual assessment,auditory-perceptual assessment,glossary_or_hand,2
+DATASET,TORGO Database,TORGO,glossary_or_hand,2
+DATASET,UA SPEECH,UASpeech,glossary_or_hand,2
+DATASET,UASPeech,UASpeech,glossary_or_hand,2
+DISORDER,Apraxia of Speech,apraxia of speech,glossary_or_hand,2
+DISORDER,Ataxic dysarthria,ataxic dysarthria,glossary_or_hand,2
+DISORDER,DYSARTHRIA,dysarthria,glossary_or_hand,2
+DISORDER,Huntington disease,Huntington's disease,glossary_or_hand,2
+DISORDER,Hyperkinetic dysarthria,hyperkinetic dysarthria,glossary_or_hand,2
+DISORDER,MS,multiple sclerosis,glossary_or_hand,2
+DISORDER,Mixed dysarthria,mixed dysarthria,glossary_or_hand,2
+DISORDER,Parkinson Disease,Parkinson's disease,glossary_or_hand,2
+DISORDER,Parkinson disease,Parkinson's disease,glossary_or_hand,2
+DISORDER,dysarthrias,dysarthria,glossary_or_hand,2
+DISORDER,parkinsons disease,Parkinson's disease,glossary_or_hand,2
+SPEECH_FEATURE,Speech Intelligibility,speech intelligibility,glossary_or_hand,2
+SPEECH_FEATURE,formant frequency,formant,glossary_or_hand,2
+SPEECH_FEATURE,naturalness,speech naturalness,glossary_or_hand,2
+SPEECH_TECH,Automatic speech recognition,automatic speech recognition,glossary_or_hand,2
+SPEECH_TECH,Character Error Rate,character error rate,glossary_or_hand,2
+SPEECH_TECH,DNN-HMM,hidden Markov model,glossary_or_hand,2
+SPEECH_TECH,Dysarthria Severity Classification,dysarthria detection,glossary_or_hand,2
+SPEECH_TECH,Forced Alignment,forced alignment,glossary_or_hand,2
+SPEECH_TECH,Mel spectrogram,mel spectrogram,glossary_or_hand,2
+SPEECH_TECH,Mel spectrograms,mel-spectrograms,casefold_merge,2
+SPEECH_TECH,Mel-spectrograms,mel-spectrograms,casefold_merge,2
+SPEECH_TECH,Speaker adaptation,speaker adaptation,glossary_or_hand,2
+SPEECH_TECH,i-Vector,i-vector,glossary_or_hand,2
+SPEECH_TECH,whisper,Whisper,glossary_or_hand,2
+SPEECH_TECH,x-Vector,x-vector,glossary_or_hand,2
+TREATMENT,Botulinum toxin,botulinum toxin,glossary_or_hand,2
+TREATMENT,Physical therapy,physical therapy,glossary_or_hand,2
+TREATMENT,Speech and language therapy,speech therapy,glossary_or_hand,2
+TREATMENT,intrathecal baclofen,baclofen,glossary_or_hand,2
+TREATMENT,speech-language therapy,speech therapy,glossary_or_hand,2
+ASSESSMENT,ALSFRS-R,ALS Functional Rating Scale,glossary_or_hand,1
+ASSESSMENT,GMFCS,Gross Motor Function Classification System,glossary_or_hand,1
+ASSESSMENT,Perceptual Evaluation,auditory-perceptual assessment,glossary_or_hand,1
+ASSESSMENT,Perceptual evaluation,auditory-perceptual assessment,glossary_or_hand,1
+ASSESSMENT,UPDRS,Unified Parkinson's Disease Rating Scale,glossary_or_hand,1
+DATASET,EasyCall corpus,EasyCall,glossary_or_hand,1
+DATASET,Mozilla Common Voice,Common Voice,glossary_or_hand,1
+DATASET,UA speech,UASpeech,glossary_or_hand,1
+DISORDER,Aphasia,aphasia,glossary_or_hand,1
+DISORDER,Dysphagia,dysphagia,glossary_or_hand,1
+DISORDER,Flaccid dysarthria,flaccid dysarthria,glossary_or_hand,1
+DISORDER,Spastic Dysarthria,spastic dysarthria,glossary_or_hand,1
+DISORDER,Spastic dysarthria,spastic dysarthria,glossary_or_hand,1
+DISORDER,voice disorders,Voice disorders,casefold_merge,1
+SPEECH_FEATURE,Breathy voice,breathiness,glossary_or_hand,1
+SPEECH_FEATURE,HNR,harmonics-to-noise ratio,glossary_or_hand,1
+SPEECH_FEATURE,Harmonics-to-Noise Ratio,harmonics-to-noise ratio,glossary_or_hand,1
+SPEECH_FEATURE,Harsh voice,harshness,glossary_or_hand,1
+SPEECH_FEATURE,Hypernasality,hypernasality,glossary_or_hand,1
+SPEECH_FEATURE,Imprecise consonants,imprecise consonants,glossary_or_hand,1
+SPEECH_FEATURE,Jitter,jitter,glossary_or_hand,1
+SPEECH_FEATURE,Prosody,prosody,glossary_or_hand,1
+SPEECH_FEATURE,Shimmer,shimmer,glossary_or_hand,1
+SPEECH_FEATURE,Speech articulation,articulation,glossary_or_hand,1
+SPEECH_FEATURE,VOT,voice onset time,glossary_or_hand,1
+SPEECH_FEATURE,breathy voice,breathiness,glossary_or_hand,1
+SPEECH_FEATURE,voice quality-,voice quality,glossary_or_hand,1
+SPEECH_TECH,GMM-HMM,hidden Markov model,glossary_or_hand,1
+SPEECH_TECH,GOP,goodness of pronunciation,glossary_or_hand,1
+SPEECH_TECH,Hidden Markov Model,hidden Markov model,glossary_or_hand,1
+SPEECH_TECH,Mel-Frequency Cepstral Coefficient,mel-frequency cepstral coefficients,glossary_or_hand,1
+SPEECH_TECH,Mel-Frequency Cepstral Coefficients,mel-frequency cepstral coefficients,glossary_or_hand,1
+SPEECH_TECH,Text to Speech,text-to-speech,glossary_or_hand,1
+SPEECH_TECH,WAV2VEC2,wav2vec 2.0,glossary_or_hand,1
+SPEECH_TECH,Wav2vec,wav2vec 2.0,glossary_or_hand,1
+SPEECH_TECH,hubert,HuBERT,glossary_or_hand,1
+SPEECH_TECH,i-vectors,i-vector,glossary_or_hand,1
+SPEECH_TECH,log-mel spectrogram,mel spectrogram,glossary_or_hand,1
+SPEECH_TECH,log-mel spectrograms,Log-Mel spectrograms,casefold_merge,1
+SPEECH_TECH,mel spectrograms,mel-spectrograms,casefold_merge,1
+TREATMENT,Augmentative and Alternative Communication,augmentative and alternative communication,glossary_or_hand,1
+TREATMENT,LSVT),LSVT LOUD,glossary_or_hand,1
+TREATMENT,Occupational Therapy,occupational therapy,glossary_or_hand,1
+TREATMENT,Physical Therapy,physical therapy,glossary_or_hand,1
+TREATMENT,Speech Language Therapy,speech therapy,glossary_or_hand,1
+TREATMENT,Speech Therapies,speech therapies,casefold_merge,1
+TREATMENT,Speech Treatment,speech therapy,glossary_or_hand,1
+TREATMENT,botulinum neurotoxin,botulinum toxin,glossary_or_hand,1
+TREATMENT,speech treatments,Speech Treatments,casefold_merge,1

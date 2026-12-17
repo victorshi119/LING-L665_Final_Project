@@ -1,0 +1,26 @@
+[
+  {
+    "extractor": "spacy",
+    "n_triples": 1712,
+    "unique_entities_before": 208,
+    "unique_entities_after": 140,
+    "label_rewrites": 1468,
+    "rules": {
+      "glossary_or_hand": 3296,
+      "unchanged": 48,
+      "casefold_merge": 80
+    }
+  },
+  {
+    "extractor": "llm",
+    "n_triples": 12164,
+    "unique_entities_before": 5839,
+    "unique_entities_after": 5741,
+    "label_rewrites": 4753,
+    "rules": {
+      "unchanged": 5650,
+      "casefold_merge": 8590,
+      "glossary_or_hand": 10088
+    }
+  }
+]

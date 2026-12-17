@@ -1,5 +1,8 @@
 # Literature graph benchmark (L665 final project)
 
+**ACL paper:** `paper/paper.pdf` (sources in `paper/`; repo link is a title footnote).  
+**Lab notes:** `report.md` (longer working write-up; not the ACL layout).
+
 Our knowledge graphs are built from 363 research papers on dysarthria. A published exam tests
 textbook knowledge, so it cannot show what a graph built from papers is for. This benchmark asks
 instead what the papers themselves say, and tests three things a literature graph should do better
@@ -67,3 +70,19 @@ Write-up: `report.md` §3.4–3.6. Text RAG: `../assignment2/scripts/run_text_ra
 | `../assignment2/scripts/run_benchmark.py` | the evaluation script, with `paper_metadata.csv` and `fetch_paper_metadata.py` |
 | `../assignment2/evaluation/benchmark_results_summary.md` | scored results |
 | `report.md` | report (includes benchmark results) |
+
+
+## Entity normalization (final cleanup)
+
+Post-hoc label merge with `../assignment2/scripts/normalize_entities.py` (glossary + hand clusters).
+Outputs: `../assignment2/graphs/*_triples_n378_norm.jsonl`, `*_output_n378_norm.ttl`, merge maps under
+`../assignment2/evaluation/entity_merge_*`. Re-score graphs with:
+
+```bash
+cd ../assignment2/scripts
+python run_benchmark.py --tag n378_norm --systems graph_spacy graph_llm --out-prefix benchmark_results_norm
+# or: sbatch ../run_benchmark_norm.slurm
+```
+
+Paper example triples: `paper_examples/triples.md`. Figures: `figures/`.
+
