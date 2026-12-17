@@ -36,7 +36,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-If you build a knowledge graph from research papers, does it help a language model answer questions about those papers---or does the model already know enough from pretraining?
+If you build a knowledge graph from research papers, does it help a language model answer questions about those papers, or does the model already know enough from pretraining?
 We study that question on dysarthria research.
 We extract triples from 363 papers with two systems (spaCy rules over a domain NER model, and an LLM), store them in RDF with sentence evidence, and keep one frozen answer model (\texttt{qwen3.8-27b}) across every condition.
 We do not train a graph neural net and we do not fine-tune on the quizzes.
@@ -53,7 +53,7 @@ If you build a knowledge graph from research papers, does it actually help a lan
 
 Every paper in this project is about \textbf{dysarthria}: a motor speech disorder.
 Language can be intact, but speech movements are impaired (mumbled speech, uneven rate or rhythm, and related signs).
-Causes are neurological---Parkinson's disease, ALS, cerebral palsy, traumatic brain injury, and others---and different causes produce different subtypes (for example ataxic or hypokinetic).
+Causes are neurological (Parkinson's disease, ALS, cerebral palsy, traumatic brain injury, and others), and different causes produce different subtypes (for example ataxic or hypokinetic).
 That structure is exactly what a literature graph should hold: disorders, speech features, assessments, treatments, speech technology, and datasets, linked across papers.
 
 Why build a graph at all, instead of just asking the language model?
@@ -62,7 +62,7 @@ A literature knowledge graph is useful in three ways that beat the model's own m
 \begin{enumerate}
   \item \textbf{Grounding.}
   Retrieval lets the system answer from what the sources say.
-  A language model alone gives the most plausible answer---often a textbook answer, not the claim in the paper you actually have.
+  A language model alone gives the most plausible answer, often a textbook answer, not the claim in the paper you actually have.
   \item \textbf{Connecting facts.}
   Research questions often need more than one fact, inside one paper or across papers.
   Graph retrieval can walk from one node to the next.
@@ -72,7 +72,7 @@ A literature knowledge graph is useful in three ways that beat the model's own m
 \end{enumerate}
 
 This is the same idea as retrieval-augmented generation (RAG), but the retrieved objects are triples, not only passages.
-We use that motivation---retrieve structure, then answer---without claiming to implement a specific GraphRAG system such as STEM \citep{yu2026stem}.
+We use that motivation (retrieve structure, then answer) without claiming to implement a specific GraphRAG system such as STEM \citep{yu2026stem}.
 
 \paragraph{What we keep fixed.}
 One frozen model answers every question: \texttt{qwen3.8-27b}, temperature~0, on Indiana University REALLMS.
@@ -98,7 +98,7 @@ We labelled texts with spaCy rules from the glossary and trained a transformer N
 
 In Assignment~2 we built knowledge graphs from a \textbf{six-paper sample} with two extractors:
 spaCy rules on top of the NER model, and an LLM (\texttt{qwen3.8-27b}).
-Each statement uses one of five relations---\texttt{has\_feature}, \texttt{measures}, \texttt{treats}, \texttt{evaluated\_on}, \texttt{applied\_to}---and is stored in RDF with its source paper and supporting sentence.
+Each statement uses one of five relations (\texttt{has\_feature}, \texttt{measures}, \texttt{treats}, \texttt{evaluated\_on}, \texttt{applied\_to}) and is stored in RDF with its source paper and supporting sentence.
 Negated or hedged claims are marked with polarity and modality.
 
 For the final project we rebuilt both graphs on the full corpus.
@@ -132,14 +132,14 @@ Hedging and negation are first-class: for example, video-game therapy \texttt{ma
 Going from 6 to 363 papers is about a 60$\times$ increase in documents.
 Triple counts grow at almost the same rate per paper: spaCy stays near 5 triples per paper; the LLM stays near 33.
 The graph grows mainly by stacking each paper's triples.
-Entities merge across papers only when two papers use \emph{exactly} the same string---until we normalize later (Section~\ref{sec:norm}).
+Entities merge across papers only when two papers use \emph{exactly} the same string, until we normalize later (Section~\ref{sec:norm}).
 
 The full graphs are too dense to inspect by eye, so we follow the course Graph-query-1 pattern: search for a term in resource labels, keep every triple where that resource is subject or object, and expand one hop through blank nodes.
 We extract subgraphs for \textit{dysarthria}, \textit{cerebral palsy}, \textit{hypokinetic}, \textit{ataxic}, and \textit{intelligibility}.
 
 At six papers, the ataxic views are single stars: spaCy has 6 triples; the LLM has 16.
 Cross-paper links are almost absent.
-At 363 papers, spaCy's ataxic subgraph only grows to 17 triples---extra papers do not unlock much when patterns are sparse.
+At 363 papers, spaCy's ataxic subgraph only grows to 17 triples; extra papers do not unlock much when patterns are sparse.
 The LLM ataxic subgraph grows to about 118 triples and shows a second cluster (related ataxia conditions and features).
 Those multi-hop paths are what connecting questions need; they cannot exist in a six-paper graph.
 
@@ -150,7 +150,7 @@ Searching for ``dysarthria'' returns almost everything, so visualization uses na
 \label{sec:bench}
 
 A benchmark should match the intended use.
-A graph built from research papers is meant to support work with the literature, so we designed questions around the three jobs in Section~1---not around textbook exams alone.
+A graph built from research papers is meant to support work with the literature, so we designed questions around the three jobs in Section~1, not around textbook exams alone.
 
 \subsection{Why Quizlet alone is the wrong test}
 
@@ -166,7 +166,7 @@ Table~\ref{tab:bench} lists the 69 literature questions.
 They fall into three strengths:
 
 \begin{itemize}
-  \item \textbf{Grounding (49):} single fact (22), list from one paper (6), qualifier---negation, hedging, or attribution (11), and numbers outside our graph schema (10).
+  \item \textbf{Grounding (49):} single fact (22), list from one paper (6), qualifier (negation, hedging, or attribution; 11), and numbers outside our graph schema (10).
   \item \textbf{Connecting (14):} multi-hop (6) and lists across papers (8).
   \item \textbf{Honest gaps (6):} the correct answer is \texttt{NOT\_IN\_CORPUS}; nothing in the 378 texts supports an answer.
 \end{itemize}
@@ -277,7 +277,7 @@ We also compare the six-paper graphs to the 363-paper graphs on these 14 items (
 \toprule
 \textbf{System} & \textbf{Size} & \textbf{Corr.} & \textbf{Abs.} \\
 \midrule
-Closed-book & --- & 12/14 & 0 \\
+Closed-book & -- & 12/14 & 0 \\
 spaCy, 6 papers & 29 & 5/14 & 8 \\
 spaCy, 363 papers & 1{,}712 & 4/14 & 9 \\
 LLM, 6 papers & 186 & 2/14 & 9 \\
@@ -322,8 +322,8 @@ Closed-book wins on textbook items; the LLM graph wins when questions ask what o
 Closed-book & 9 & 10 & 13\% \\
 spaCy graph & 12 & 6 & 17\% \\
 LLM graph & 21 & 16 & 30\% \\
-Text RAG (holdout) & 6 & --- & 9\% \\
-Text RAG (graph docs) & 52 & --- & \textbf{75\%} \\
+Text RAG (holdout) & 6 & -- & 9\% \\
+Text RAG (graph docs) & 52 & -- & \textbf{75\%} \\
 LLM graph + norm & \textbf{25} & 14 & 36\% \\
 \bottomrule
 \end{tabular}
@@ -334,7 +334,7 @@ LLM graph + norm & \textbf{25} & 14 & 36\% \\
 \paragraph{By strength.}
 On grounding (49), the LLM graph is clearly ahead of closed-book (13 vs.\ 3 correct before normalization).
 Connecting (14) stays hard for everyone (LLM graph 2/14 before normalization).
-On honest gaps (6), \textbf{every} system abstains correctly on all six items---including closed-book, both graphs, and holdout text RAG.
+On honest gaps (6), \textbf{every} system abstains correctly on all six items, including closed-book, both graphs, and holdout text RAG.
 
 \paragraph{Where errors enter.}
 For the 63 questions with gold evidence, spaCy has the gold sentence in the graph for only \textbf{7/63}; the LLM has it for \textbf{33/63}.
@@ -354,11 +354,11 @@ Here the evidence is raw passages instead of triples (same model; about 1200-cha
   This is the fair open-book text arm.
   It beats both graphs.
   Grounding rises to 42/49.
-  Number questions go to 10/10---our schema has no numeric slots, so passages win there by design.
+  Number questions go to 10/10; our schema has no numeric slots, so passages win there by design.
   Connecting is still weak (4/14 for text vs.\ 2/14 for the LLM graph before normalization).
 \end{itemize}
 
-On Quizlet, text RAG over graph docs scores 7/14---the same as the LLM graph---while closed-book still leads at 12/14.
+On Quizlet, text RAG over graph docs scores 7/14 (the same as the LLM graph), while closed-book still leads at 12/14.
 
 So more papers fill coverage gaps, but they cannot recover facts an extractor never wrote.
 Passages keep numbers and wording that triple extraction drops.
@@ -409,7 +409,7 @@ Gold-in-graph stays 33/63 for the LLM: normalization cleans labels and can help 
   The graph helps, but it is not a full substitute for the passages.
 \end{enumerate}
 
-Next steps that matter are denser extraction, better multi-hop retrieval, and fuller entity resolution---not a bigger closed-book model.
+Next steps that matter are denser extraction, better multi-hop retrieval, and fuller entity resolution, not a bigger closed-book model.
 
 \section{Limitations}
 
